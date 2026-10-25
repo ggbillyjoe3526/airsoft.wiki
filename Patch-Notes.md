@@ -6,6 +6,17 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot looks like an airsoft site
+- Depot now looks like a real airsoft site instead of grey boxes, with temporary stand-ins until the final models arrive.
+- Painted shipping containers, plywood barricades, breeze-block walls, gabions and sandbag stacks fill the site.
+- Zone names are stencilled on the walls: HALL, STORES, WEST ROOM, DOCK, BOX, EAST YARD and CAR PARK.
+- The loading dock has a hazard-striped lip and a shade sail, and the watch tower has a camo net and flag.
+- Wrapped pallets, crates, gravel beds and a concrete slab with yellow bay lines make up the yards.
+- Container paints stay clear of the team colours, so they never read as a side.
+- By day the sky has cumulus clouds drifting over a soft haze.
+- The practice range in Depot gets the same look, with its layout unchanged.
+- Cover and paths are as before, and Low keeps the look, dropping only the fine surface relief.
+
 ### Practice on any map
 - Practice is now offered on every field, not just the range: no bots, no score, and you start at Alpha's first spawn.
 - The targets stand where the other team would play, worked out from the map itself: on lane points watching back down their lane, at the other team's spawns and along the lanes, crouched behind low cover, with steel plates, movers and swingers where they fit.
@@ -705,6 +716,9 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Depot looks like an airsoft site
+- Woodland and Neon Heights look the same as before. At night only the new surfaces change.
 
 #### Woodland checks
 - Bots hold their fire when a teammate could step into the shot before the BBs arrive: one turning a corner on its way, or one fighting near the enemy who might strafe or dash into the line. They also remember that a miss flies on: a teammate far beyond the enemy, still within a BB's carry, counts too.
