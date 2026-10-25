@@ -706,6 +706,10 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Woodland checks
+- Bots hold their fire when a teammate could step into the shot before the BBs arrive: one turning a corner on its way, or one fighting near the enemy who might strafe or dash into the line. They also remember that a miss flies on: a teammate far beyond the enemy, still within a BB's carry, counts too.
+- A vault begun right against a low wall no longer leaves you or a bot standing on top of it.
+
 #### Practice on any map
 - Practice on Woodland (Dev content) plays at night with your weapon torch.
 
