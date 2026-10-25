@@ -17,28 +17,27 @@ Bots know only what they see and hear:
 
 ## Difficulty
 
-The Match screen's **Bots** section has two rows, **Opponents** and **Teammates**, each Easy, Normal, Hard or Pro,
-with a line on how that level plays. Your teammates follow the opponents' level until you pick one (Normal against
-Easy); "Follow opponents" puts them back.
+The Match screen's **Bots** section has two rows, **Opponents** and **Teammates**, each Easy, Normal or Hard, with a
+line on how that level plays. A new player starts on Normal. Your teammates follow the opponents' level until you pick
+one; "Follow opponents" puts them back.
 
 | Level | How it plays |
 | --- | --- |
-| **Easy** | Reacts slower, aims shakier and flanks only if its personality is Flanker. |
-| **Normal** | The standard bot. |
-| **Hard** | Reacts faster, aims steadier, leads moving targets more, takes cover more and flanks more often. |
-| **Pro** | Careful, not twitchier: aims at the corners and doorways you would step out of, and plays as a team. |
+| **Easy** | A fair fight to learn on: its first BBs up close can miss. |
+| **Normal** | Reacts faster, aims steadier, leads moving targets more, takes cover more and flanks more often. |
+| **Hard** | Careful, not twitchier: aims at the corners and doorways you would step out of, and plays as a team. |
 
-**Pro bots** in more detail:
+**Hard bots** in more detail:
 
-- Step out right where a Pro bot is aiming and it shoots back faster; from anywhere else it is no faster than Hard.
+- Step out right where a Hard bot is aiming and it shoots back faster; from anywhere else it is no faster than Normal.
 - Near your side they walk instead of run, check each corner ahead and lean out past it.
 - When you duck out of a fight they watch that spot for a moment before coming after you, and low on BBs with you
   nearby they top up from cover.
-- When a teammate is hit, nearby Pro bots run to trade it. A Pro bot that hears you tells its team where.
-- Two Pro bots on one lane move in pairs, one covering while the other moves, and in Attack / Defend two defenders on
+- When a teammate is hit, nearby Hard bots run to trade it. A Hard bot that hears you tells its team where.
+- Two Hard bots on one lane move in pairs, one covering while the other moves, and in Attack / Defend two defenders on
   a lane set up a crossfire.
-- A Pro team that's behind with 30 seconds or less left stops holding and comes looking.
-- Against Pro bots the scoreboard shows a **Pro tip** each round.
+- A Hard team that's behind with 30 seconds or less left stops holding and comes looking.
+- Against Hard bots the scoreboard shows a **Pro tip** each round.
 
 The bots' level sets the XP a match pays ([Levels and Unlocks](Levels-and-Unlocks#earning-xp)).
 
@@ -66,15 +65,15 @@ in their hands exactly as in yours and show on their replicas. The same match se
 The percentages are how likely a bot on that level is to carry each kit before its personality leans it towards the
 kits that suit it.
 
-| Kit | Primary | Sidearm | Easy | Normal | Hard | Pro |
-|---|---|---|---|---|---|---|
-| **Factory** | AEG Rifle as it comes | GBB Pistol as it comes | 60 % | 30 % | 10 % | 0 % |
-| **Rifleman** | AEG Rifle with Red Dot, Vertical Grip | GBB Pistol as it comes | 20 % | 25 % | 20 % | 15 % |
-| **Marksman** | AEG Rifle with 2x Scope, Tight-Bore Barrel, Vertical Grip | GBB Pistol with Red Laser | 5 % | 10 % | 15 % | 20 % |
-| **Support** | AEG Rifle with Red Dot, Vertical Grip, Hi-Cap Magazine, 11.1 V LiPo Battery | GBB Pistol with Extended Magazine | 5 % | 10 % | 20 % | 20 % |
-| **Stealth** | AEG Rifle with Red Dot, Silencer, Low-Cap Magazine | GBB Pistol with Silencer | 5 % | 10 % | 15 % | 20 % |
-| **Pointman** | AEG Rifle with Red Dot, Angled Grip | GBB Pistol with Red Laser, Extended Magazine, Red Gas | 5 % | 15 % | 18 % | 23 % |
-| **Cyber** | Cyber Pistol as it comes | GBB Pistol with Red Laser | 0 % | 0 % | 2 % | 2 % |
+| Kit | Primary | Sidearm | Easy | Normal | Hard |
+|---|---|---|---|---|---|
+| **Factory** | AEG Rifle as it comes | GBB Pistol as it comes | 30 % | 10 % | 0 % |
+| **Rifleman** | AEG Rifle with Red Dot, Vertical Grip | GBB Pistol as it comes | 25 % | 20 % | 15 % |
+| **Marksman** | AEG Rifle with 2x Scope, Tight-Bore Barrel, Vertical Grip | GBB Pistol with Red Laser | 10 % | 15 % | 20 % |
+| **Support** | AEG Rifle with Red Dot, Vertical Grip, Hi-Cap Magazine, 11.1 V LiPo Battery | GBB Pistol with Extended Magazine | 10 % | 20 % | 20 % |
+| **Stealth** | AEG Rifle with Red Dot, Silencer, Low-Cap Magazine | GBB Pistol with Silencer | 10 % | 15 % | 20 % |
+| **Pointman** | AEG Rifle with Red Dot, Angled Grip | GBB Pistol with Red Laser, Extended Magazine, Red Gas | 15 % | 18 % | 23 % |
+| **Cyber** | Cyber Pistol as it comes | GBB Pistol with Red Laser | 0 % | 2 % | 2 % |
 
 Your teammates carry the AEG Rifle and the GBB Pistol as they come. Bots fire full auto wherever their replica has it.
 

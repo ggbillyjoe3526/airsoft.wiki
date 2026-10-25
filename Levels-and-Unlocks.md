@@ -39,7 +39,6 @@ A finished match pays:
 | Easy | ×0.5 |
 | Normal | ×1 |
 | Hard | ×1.5 |
-| Pro | ×2 |
 | Custom | ×1.5 |
 
 - **The bots' level multiplies the total:** the lower of your opponents' and your teammates' levels (the opponents'
@@ -48,7 +47,7 @@ A finished match pays:
 - **A shorter Custom match pays less:** Match played, Match won and each Round won are scaled by its rounds to win
   divided by 5 (never more than in full).
 - A first-to-5 match on Normal gives about 250 XP, so the first level comes after your first match and the top level
-  after about 25 matches on Normal (fewer on Hard or Pro).
+  after about 25 matches on Normal (fewer on Hard).
 - The [Practice Range](Practice-Range) gives no XP, and nor does a match played with Dev settings that change how it
   plays.
 
