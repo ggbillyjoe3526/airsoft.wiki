@@ -1,0 +1,774 @@
+# Patch Notes
+
+What changed in each version, newest first, in plain words. Downloads are on the [Releases page](https://github.com/ggbillyjoe3526/Airsoft-Next/releases), and what's planned next is on the [Roadmap](Roadmap). These notes are written from the same files as each release's notes.
+
+## Coming in 0.1 Dev 1
+
+Already built and on its way in the next download:
+
+### The game's wiki
+- Airsoft now has a wiki on GitHub: getting started, controls, how to play, every replica's and part's stats, levels and unlocks, maps, modes, bots, squad orders, the HUD, settings, accessibility, saving and bug reports, a FAQ, patch notes and the roadmap.
+- Its tables (stats, unlocks, maps, keys, graphics presets, bot kits, match rules) and its patch notes are read straight from the game's own files, and it is published again every time the game changes, so it always describes the game as it is being built.
+
+### Team sizes for each map
+- Skirmish plays the map's usual size. Under Custom rules the Team size row shows only the sizes the picked map offers, and your pick is kept when you switch maps and back.
+- Big matches load more smoothly: the loading bar keeps moving while the bots learn the map.
+
+### Nobody slides on spawn
+- Spawning on a slope or a stair edge no longer slides you a few centimetres.
+
+### Human figures
+- Everyone in a match is drawn as a human figure.
+
+### Puffs and dust
+- Gas pistols puff a short, faint cloud from the muzzle and a smaller one from the ejection port on each shot, for you and other players.
+- Electric and spring replicas don't puff, and neither do shooters more than 35 m away.
+- Sprinting kicks up a low, faint puff of dust at each footfall, and landings raise a bigger one.
+- Dust takes the colour of the ground and is lit by sun or shade. It stays below knee height, so it never hides anyone.
+- Dust is off when Wind dust is set to 0 %.
+- Wind specks glint in sunlight, vanish in shade and fade out near your eyes.
+- On Low graphics, where sun shadows are off, every player has a soft shadow under their feet.
+
+### Noisy props and loud ground
+- Running or sprinting into a noisy prop knocks it, with its own sound and a puff of dust.
+- Steel skips and containers carry furthest, then generators, IBC tanks, racks, plastic toilets, and wooden crates and wrapped pallets.
+- Walls, barriers, sandbags, plywood and floors stay silent; walking and crouching never knock anything.
+- Each prop knocks at most about once a second.
+- Bots hear a knock as footsteps from whoever made it, muffled by walls; an enemy's knock shows as a step on the sound cues and minimap.
+- A BB hitting steel hard makes it ring; the ring is faint and only turns an idle bot's head.
+- Running, sprinting and landing on gravel or steel is louder and carries further.
+
+### Skylines on Depot and the practice range
+- Depot has a skyline beyond its walls: a concrete watch tower to the north, and an old aircraft fuselage past the east wall with its fin showing.
+- Four light masts stand at the corners of Depot. They are not lit yet.
+- Chimneys, a crane, silos and sheds sit further out, faded toward the sky. You cannot reach them.
+- On Medium graphics and up, three chimneys smoke, and the smoke bends with the wind.
+- With Reduced motion on, the smoke hangs still.
+- The practice range has a skyline too: hills, sheds, a water tower and a power line.
+
+### Baked light in Depot
+- Depot has soft baked light on Medium graphics and up.
+- Corners, wall feet and the inside of the Box are shaded by the sky they can see.
+- Sunlit walls bounce a little warm light onto the ground beside them.
+- A new Baked light row on Settings › Graphics turns it on or off. It is off on Low.
+- You can switch Baked light on or off mid-match.
+
+### The Box, port walls and gravel on Depot
+- Depot's middle container is now the Box, a roofed container you can fight inside, with offset doors and ports.
+- Four plywood walls on Depot have a port at standing height: stand to see and shoot through, crouch and you're hidden. They can't be vaulted.
+- Gravel beds at the Office doors crunch underfoot.
+
+### Every bot is a rigged figure
+- Every bot now has a rigged human body, not a capsule stand-in.
+- The Dev › Rigged figures setting is gone; old saves that still hold it load fine.
+- Bot models load behind the loading screen, and every figure material is drawn once in the match's first frames to cut the hitch when a bot first appears.
+
+### Rigged figures reload
+- With Rigged figures on in Settings › Dev, the figures now reload their replicas.
+- The left hand pulls the old magazine out and throws it aside, then brings the new one to the replica.
+- Thrown magazines arc through the air, land on their side at the figure's feet and vanish after 3 seconds.
+- At most 12 thrown magazines lie on the field at once; the oldest goes first.
+- A figure hit mid-reload stops at once and throws nothing more.
+- Thrown magazines clear at each new round.
+- Known: the replica's own magazine never hides yet, so the new one seems to jump into place at the end.
+
+### Rigged figures hold their replicas
+- With Rigged figures on in Settings › Dev, the figures now hold their replica in their hands.
+- They aim it up and down where they look, and show a trigger press on every shot.
+- They swap between rifle and pistol, the replica changing hands mid-motion.
+- Holstered figures sling the rifle across the chest or back, and draw it back off the back.
+- A figure calling a hit lifts its left hand and lets the rifle hang from the other, muzzle forward.
+- Known: a holstered figure that vaults uses the vault's arms.
+- Known: swapping between two replicas of the same kind plays the rifle-to-pistol motion.
+
+### Hit flinch
+- A bot or teammate hit by a BB jolts its upper body the way the BB flew: sideways from the side, forward from behind.
+- A BB falling steeply jolts less.
+- The figure eases back upright in under half a second while its hand goes up to call the hit.
+- Both plain figures and rigged figures flinch.
+- When you are hit, your replica jolts and drops out of view over a quarter of a second instead of vanishing at once.
+- The camera never moves, so Reduced motion leaves this as it is.
+
+### Rigged figures move
+- With Rigged figures on in Settings › Dev, the figures now move their legs as they walk, run and sprint, and they step backwards too.
+- They crouch and crouch-walk, jump and vault.
+- A hit figure raises a hand to call the hit, then walks off with the hand still up.
+- At corners, the upper body leans just as far as a shot could hit it, and the same way.
+- Figures far away are animated less often, to save time.
+- Known: at a run and a sprint, the feet slide a little.
+
+### Rigged figures
+- Settings › Dev has a new Rigged figures switch. It is off by default, so nothing changes until you turn it on.
+- With it on, bots and other players are drawn as rigged human models instead of plain capsules. They stand still for now.
+- Team colours show on each figure's plate carrier.
+- Each human has one of four heads.
+- Figures far away are drawn with less detail.
+
+### The crash screen
+- If the game closes unexpectedly, the next start shows a crash screen once, before the title: "Sorry about that. Your save is fine."
+- It says what you were doing: the match, the round and the seed.
+- It shows the report, with a box for an optional note of up to 500 characters.
+- Report a Bug opens a filled-in public GitHub issue in your browser. Nothing is sent until you press Submit there.
+- Open log folder opens the folder that holds the game's logs.
+- Continue goes to the title. Esc is Continue only while the note box is empty.
+- Dev tab, Actions: Log a test error writes a test error to the log.
+- Dev tab, Actions: Crash the game now closes the game, after a confirm.
+
+### Report a bug
+- Report a Bug on the title screen and in the pause menu opens a panel where you can add a note of up to 500 characters.
+- Report on GitHub copies the whole report and opens a new public GitHub issue with it filled in. Nothing is sent until you press Submit there.
+- Copy report copies the whole report, so you can paste it anywhere else.
+- Back, or Esc, closes the panel.
+- The pause menu shows how many errors have happened in this match.
+
+### Bug report text
+- A bug report now lists the map, the mode and the rules, your system, your graphics preset and the settings you changed from the defaults.
+- It also lists the last shots and hits of everyone in the round, the round's start and end, and your reloads, draws and squad orders.
+- It notes frame timing for the play before it, and the recent errors, so a fix has more to go on.
+- A crash report keeps the errors from the run that crashed.
+- Personal details are taken out first: your user folder names, your computer's name, and any IP, MAC or e-mail address become placeholders.
+- A long report is cut to fit, and the cut is marked in the text, such as "(left out to fit)".
+
+### Save file tab
+- Settings has a new Save file tab for your save, your save folder and your restore points.
+- Your save is saved automatically. The tab shows when it last saved, and your level, XP, items unlocked, matches, saved loadouts and version.
+- Save folder shows the folder's path, with an Open folder button.
+- Restore points keep up to three days, each with a Restore button.
+- Undo takes back a restore or a delete.
+- Delete and start over clears your save. Undo can bring it back.
+- Restore, Undo and Delete ask first, showing what you have now beside what comes back. Then the game restarts.
+- From the pause menu these are greyed out. Leave the match to use them.
+- Dev › Reset the save is gone; Delete and start over (with Undo) replaces it.
+
+### The game remembers how each run ended
+- The game now notes whether it closed cleanly, and what you were playing: the map, the mode, the match seed and the round.
+- It keeps the last errors and warnings of each run, and can read the end of the last run's log.
+- In exported builds, a crash message now asks you to start the game again to report the bug.
+- A second copy of the game started beside a running one leaves the first one's record alone.
+- The crash screen and Report a Bug will use all of this, coming next.
+
+### Restore points for your save
+- The game keeps up to three restore points of your save, at most one a day. A point is taken at start-up when the save has changed.
+- The groundwork is in for Restore, Undo and "Delete and start over". If any part of one of these fails, everything is put back as it was.
+- A damaged save file is set aside, never destroyed.
+- A save from a newer version of the game is never overwritten.
+- The screen to use restore points, the Save file tab, comes next.
+
+### Screen reader messages
+- Settings › Accessibility › Screen reader messages is on by default. A screen reader such as NVDA on Windows or Orca on Linux reads out the match.
+- Hit calls from the hit feed are read, such as "Rook called HIT · You", and so is your own hit: "You're hit · Rook".
+- Each round's start is read, such as "Round 2 · Attack · Take the flag", half time included. Each round's end gives the winner, why and the score.
+- The match result is read at the end. Lines that come close together are read as one message.
+- Your hit and the match result interrupt; the rest wait their turn. Nothing new shows on screen.
+- Off, nothing is read. The setting applies at once, even from the pause menu. Squad orders and the menus are not read yet.
+
+### HUD size and reduced motion
+- Settings › HUD has a HUD size slider from 80 % to 150 %. The whole HUD grows or shrinks and keeps to the screen edges.
+- The crosshair, hit marker and sound cue ring keep their size. Markers over teammates, the flag and the Hold here spot stay on what they mark.
+- At large sizes the match summary is held smaller so it stays on screen. The HUD tab's preview shows the size, with dashed outlines at 100 %.
+- Settings › Accessibility › Reduced motion is On, Off or Follow system, which follows your computer's reduce-motion setting.
+- Reduced motion takes out the replica's sway and the wind dust, halves the kick and reload tilt, and softens lean and vault tilt to a quarter.
+- Reduced motion holds the flag warning steady instead of pulsing. Recoil climb stays the same, so aiming feels the same.
+- Both settings apply at once, even from the pause menu.
+
+### Sound cues
+- Settings › Accessibility › Sound cues (off by default) shows the sounds you hear as markers on a ring round the crosshair.
+- The other team's footsteps and vaults show as two dots, shots as an arrowhead pointing out, and hit calls as a HIT tag.
+- The ring turns with your view. Nearer sounds are stronger and far ones fainter; a silenced replica is heard half as far.
+- Your own sounds and your teammates' steps show nothing; teammates' shots and hit calls do.
+- Markers fade after about a second and a half, and a new round clears them.
+- Pick the markers' colour and size. The Accessibility tab shows a live sample and a key of the three icons.
+- Turning it off hides the ring at once, even mid-match.
+
+### Gauge patterns
+- Settings › Accessibility has Gauge patterns, on by default.
+- Beta's score pips, score block and flag gauge fill are striped. Alpha's stay solid, in both team colour sets.
+- Beta's score number gets a dark edge, so it stays readable on the stripes.
+- A low magazine turns yellow and striped.
+- The switch applies at once, even mid-match. The Accessibility tab shows a live sample.
+
+### Team colour sets
+- Settings › Accessibility has Team colours: Standard, or High contrast with light blue and dark orange, checked for colour blindness.
+- High contrast covers the figures, the flag and the whole HUD. Its figures glow faintly in daylight.
+- A new set shows from your next match. The Match page and HUD previews change at once.
+- Numbers on light team blocks turn dark, so they stay readable.
+- Plywood crates and racks are a duller tan, and the mustard generator, skip and container more yellow, so no prop reads as Beta.
+
+### Accessibility settings
+- Accessibility choices now have a place in your settings file, ready for the settings to come, and keep what you have already set.
+- A crosshair at its lowest opacity now stays there after a restart instead of going back to the default.
+
+### First start picks your graphics
+- The first start shows your graphics card, your screen and the preset picked for them, with OK or Graphics settings. It shows once.
+
+### Graphics step down when frames run slow
+- While graphics are on "For your card", slow frames in a match step the preset down one at the end of the round, never mid-round and never below Low.
+- The step is for this run only and isn't saved. A line under the score says "Set to Medium to keep the game smooth" for 5 seconds.
+- A preset you picked yourself never steps down.
+- Dev settings has "Pretend slow frames" to try the step on a fast machine.
+
+### Safe graphics
+- If your graphics card or driver lacks Vulkan or Direct3D 12, the game switches to a simpler renderer on its own and says so once on the title screen.
+- Settings › Graphics › Start-up › Renderer lets you pick Auto or Compatibility, taking effect from the next start.
+- Graphics choices the simpler renderer can't draw are greyed out, with the reason shown.
+- If the game closed while drawing its graphics, the next start restarts once on the simpler renderer and Low, then asks: Keep safe graphics or Try my settings again.
+- The Windows installer adds an "Airsoft (safe graphics)" shortcut that starts the game on the simpler renderer.
+
+### Window modes, monitors and frame rate
+- Settings › Display has Windowed, Borderless fullscreen and Exclusive fullscreen. The game opens in the mode you left.
+- F11 and Alt+Enter switch between Windowed and your last fullscreen mode. Exclusive keeps your desktop resolution.
+- With two screens or more, the Monitor row picks the screen the window opens on.
+- V-Sync is on by default. Frame rate can be left Unlimited or capped from 30 to 360 a second.
+- In the background the game drops to 30 frames a second, so a match on a second screen stays watchable.
+
+### Graphics presets
+- Settings › Graphics has Low, Medium, High, Ultra and Custom presets. The game starts on the one picked for your graphics card, marked "For your card".
+- Every row applies at once, even from the pause menu in the middle of a match.
+- Changing a row makes the preset Custom and marks the row you changed. Reset goes back to the pick for your card.
+- Low turns off sun shadows, ambient occlusion and wind dust for speed.
+- Choices your graphics card can't draw are greyed out.
+
+### Graphics presets picked for your card
+- The game picks a starting preset for your graphics card: Medium for built-in graphics, High for a separate card, Low on the simple renderer, never Ultra.
+- Your settings file keeps everything you have already set alongside the new graphics, window and frame-rate choices.
+
+### Field sounds
+- People nearby make kit rustle when they crouch or lean, so you can hear someone move in cover. Behind a wall the rustle is muffled.
+- Landing from a drop thuds, and the further you fall the harder and lower the thud. A big drop comes with a rustle too.
+- The referee's whistle now sounds: two short blasts start a round, one long blast ends it, and several long blasts end the match.
+- The range's Time is a long blast.
+- Each field has its own background calls that come from around you. Depot has birds, a crow and a dog.
+
+### The minimap
+- A minimap sits top left in a match: you are the white arrow and your teammates are dots in your team's colour, grey once hit.
+- The other team shows only as patches where your side heard them: a dashed ring for footsteps, a disc for a shot, fading after a few seconds.
+- The area you stand in is named at the panel's top left, and the map and round are under it.
+- In Attack / Defend the pole shows while the round is live, and so does your Hold here spot as a diamond.
+- Rotating (the default) turns the field so the way you look is up; Fixed keeps north up and turns your arrow. Settings › HUD › Minimap picks it.
+- What got you moves down under the minimap's caption, and the flag marker pinned to the left edge sits under the minimap, never behind it, and Hold here's marker pinned to a side stacks under it the same way. The card hides while Tab is held, and a hit feed in the bottom left shows fewer lines while the card is up.
+- Once you are out the minimap follows the teammate you watch.
+
+### Loadout from the range
+- On the practice range, press L (or pick Loadout in the pause menu) to open the Loadout on the replica in your hand. Swap or tune your replicas; the screen shows a FROM THE RANGE note.
+- Press L again, Esc, or BACK TO PRACTICE to go straight back. You are where you stood, looking the same way, crouched or holstered as before, now with your new replica. A timed challenge run in progress is dropped; the timed challenge switch stays as it was.
+- The first-shot readout shows "L Loadout · swap or tune your replica". The Loadout key can be rebound in Settings (LOADOUT (PRACTICE)); in a match it does nothing.
+- The pause menu's rows are 2 px taller.
+
+### Practice from the Match screen
+- The Match screen offers the Range as a map with a Practice mode. START PRACTICE opens it.
+- While Practice is picked, Team, Bots and Rules show NOT USED. Their settings are kept, and picking a field again brings back the mode you had.
+- Your last BB's readout names its target and distance, where it landed, or that it flew out ("Aim lower, or turn the hop-up down"). There is no hit marker: steel rings and figures fall.
+- Esc in practice opens a pause menu with a Timed challenge switch, remembered between launches. With it on, shoot the START plate for 3-2-1, GO!, then shows a bar with time and hits, then TIME! with hits, shots, misses and NEW BEST (or NOT KEPT when a developer setting was on). Your best is kept.
+- Practice gives no XP and no match record. Leaving practice returns you to the Match page.
+
+### Sounds muffled through walls
+- Shots, footsteps and other sounds from behind a wall sound duller and quieter. Behind a low barrier or round a corner they're only half muffled, so you can still tell where they are. A silenced shot behind a wall is quieter still.
+- BBs hitting something on the far side of a wall sound muffled too.
+- Your own sounds, your hit tick and the referee's whistles are never muffled. Once you're out and watching a teammate, you hear their sounds from where they stand.
+- Bots hear through walls by the same rule as before, so how they play doesn't change.
+
+### Order wheel and hold marker
+- Hold Z and a wheel opens round the crosshair: Follow Me, Hold Here, Regroup and Team Plan, each with its key. The slice you point at lights yellow, and the order in force wears a blue band and an ACTIVE tag.
+- An order that can't be given says so in the wheel's middle ("No teammates in play to order"): with the wheel open, or for two seconds in a see-through hub just after you pick on it, clear of your crosshair. There is no order text anywhere else; the radio click is the confirmation.
+- Hold Here puts a "HOLD · 18 M" marker over the spot your squad holds, with a dashed ring on the floor. Turn away and it slides to the screen edge with an arrow, below the flag marker if both are there. A hold where each stood has no marker, and neither does a hold that has ended.
+- Settings › Controls has a Squad orders section with Order wheel: Hover or Click.
+- The four squad keys now list in the order Follow, Hold, Regroup, Wheel.
+
+### Sound mix
+- When you're hit, the field's sound dips hard, then stays muffled and quieter until the next round, even while you watch a teammate.
+- Your own hit tick stays crisp.
+- Round and match ends dip the field gently for the whistle.
+- Busy fights stay readable: each sound has a limited number of voices.
+- Other players' footsteps are heard within 22 m, and field sounds within 60 m.
+- Repeated sounds vary a little in level and never play the same variant twice running.
+
+### Installed game starts matches again
+- The installed game no longer crashes when a match or the practice range starts, so it plays.
+
+### Squad orders on the keys
+- F tells your bot teammates to follow you, X to hold here, and V to regroup.
+- You hear a radio click when your team takes one of your orders. An order nobody takes is silent.
+- Hold Z to aim the order wheel with the mouse instead of turning your view. The wheel isn't drawn yet, so for now holding Z only freezes your view.
+- The four SQUAD rows in Settings › Controls can be rebound, including the order wheel key.
+
+### Opponents and teammates
+- The Match screen's Bots section has two rows, Opponents and Teammates, each set to Easy, Normal, Hard or Pro, with a line on how that level plays.
+- Your teammates follow the opponents' level (Normal against Easy) until you pick one; "Follow opponents" puts them back.
+- The XP line shows what the match will pay: the lower of the two levels, so Hard opponents with Normal teammates pay ×1; at most ×1.5 in a Custom match.
+- A Custom 1v1 greys out the Teammates row, as there are no teammates; your pick comes back at 2v2.
+- The summary line names your teammates' level when it differs from the opponents'.
+
+### Custom matches
+- Custom matches are here: a Custom rule set sits beside Skirmish, the match as you know it.
+- Set the team size (1v1, 2v2 or 3v3) and the rounds to win (first to 3, 5, 7 or 10).
+- Set the round time (1:30 to 5:00, in half-minute steps), friendly fire, and whether ricochets count.
+- Your Custom setup is saved and kept for next time.
+- Custom matches never go into the records, and their XP tops out at ×1.5: Pro bots pay like Hard, the other levels as before.
+- In a long match the ends swap one round before the win (first to 7: after round 6), so the deciding round is played in the second half.
+- The Match screen has a Rules section under the modes, where you pick Skirmish or Custom.
+- Skirmish shows its rules as chips, now including Friendly fire.
+- Custom shows a row for each switch, each with a line saying what it does, and saves as you change it.
+- The Elimination card and the summary line follow your Custom rules (for example "First to 7" and "Custom 2v2").
+
+### HUD tab in Settings
+- Settings has a HUD tab after Display, with a live preview of the crosshair as you change it.
+- Crosshair: shape (cross, cross and dot, circle or dot), colour (white, green, yellow, cyan, pink or red), size, thickness, gap and opacity.
+- Spread can be dynamic or static, and the crosshair can have an outline.
+- Hit marker: on or off, with its own colour and size.
+- Ammo counter: on or off. When off, no BB counts show, and each magazine box only shows whether it holds BBs.
+- Hit feed: top right or bottom left, with each line fading after a few seconds or, on Keep, the last 10 hits staying up all match.
+- HUD opacity sets how solid the navy panels are. Text stays solid.
+- What got you (Auto, On or Off) lives here.
+- Every choice saves with your settings and applies at once, in play and from the pause menu. The defaults keep the HUD as it was.
+
+### The match summary
+- The last round's table gives way to a match summary: a WON or LOST stamp in the winning team's colour, with the score, the map and the bots.
+- On the left is every player's numbers for the whole match, as on Tab. The XP card stays in the middle.
+- On the right are your records for this difficulty and mode. A new record gets a NEW RECORD tag, and a new best accuracy says what it was before.
+- Accuracy now counts from 30 BBs fired. A match that doesn't count for the records says "Not counted this match" beside the heading.
+- What got you lists the last five times you were hit, with the round, the shooter, their side and distance, and who got you most.
+- The Pro tip shows the next one from Tab's cycle, against Pro bots. The score bar, hit feed and replica panel step aside.
+
+### When the next match starts
+- The next match starts 15 seconds after the summary appears, or at once when you click. That click never fires a shot.
+
+### What got you
+- When your hit is called, a card on the left shows the shooter's name and side, how far away they were and a dial of the shot's line.
+- The card also says whether they held the angle, how long you were in their view and whether you were moving, when known, then that bot's personality note.
+- The HUD tab has a What got you setting: Auto, On or Off. Auto shows the card only against Pro bots.
+- The card goes when the next round starts. Your hit line stays framed in the feed until then.
+
+### Skip the rest of the round
+- Once you're out, hold Jump (Space by default) for half a second and the rest of the round plays at six times speed, with the HUD hidden.
+- A hint at the bottom reads "Hold Space to skip the round", using whatever key Jump is bound to. Holding it through the hit or a pause does not count.
+- The round's table shows as usual when the round ends.
+- The pause menu's Skip to next round shows while you can skip.
+
+### Scoreboard on Tab
+- Hold Tab in a match to see the scoreboard over the field; the match keeps playing.
+- The top line names the map, the mode, the bots' level and the size, such as "ELIMINATION · PRO BOTS · 3 V 3".
+- The round and its time left sit beside it; in Attack / Defend overtime the clock counts the overtime down.
+- Each team shows its score and how many of its players are still in play. Your team comes first, and you come first on it, in yellow.
+- Each player shows this round's hits, then the match's hits, times hit, BBs fired, accuracy (hits per BB) and time in play.
+- Players out this round are greyed out, with an OUT tag and a raised hand.
+- Against Pro bots, a Pro tip sits under the table, and a new one shows each round.
+- Teammate markers hide while Tab is held.
+- Tab can be rebound on the Controls screen (Scoreboard).
+- Pausing hides the board.
+
+### Round result and the round's table
+- When a round ends, the big banner says WON, LOST or DRAW from your side, in the winning team's colour (white for a draw).
+- Under it, "ROUND 4 · ALPHA TAKE THE ROUND" says who took the round. On Attack / Defend it also says how: "FLAG RAISED" or "DEFENDED · TIME'S UP".
+- Two seconds later the round's table slides in under the banner.
+- Each team shows its score. Your team comes first, and you come first on your team.
+- Each player shows hits, BBs fired, time in play and who hit them; "Still in" shows in green if nobody did.
+- Players who are out get an OUT tag with a raised hand.
+- The table stays until the next round starts. Click to start the next round sooner; that click never fires a shot.
+- After the match's last round the table says CLICK FOR THE RESULTS; the match's XP and the next match wait 4 seconds or until you click.
+- The match's last round keeps its "ALPHA WIN THE MATCH" banner.
+
+### Hit feed and teammate markers
+- A hit feed in the top right corner shows during a match, newest line on top.
+- Each line shows who fired, a BB trail, who was hit, and their red HIT call with a raised hand.
+- Names show in their team's colour, and the shooter's team colour runs down the left edge of each line.
+- Your own lines say "You" and are framed in yellow.
+- A line stays 6 seconds and fades over its last second; pausing holds it. At most 6 lines show.
+- Teammates have a chevron in your team's colour over their heads, seen through walls.
+- A teammate's chevron is solid when you can see them and hollow when cover hides them, even crouched behind low cover.
+- Once a teammate is hit, their marker turns grey with a raised hand while they walk off, then goes at the dead zone.
+- Markers never show over enemies and never show names; the same chevron sits by a teammate's name in the feed.
+
+### Attack / Defend in play
+- The team you pick attacks first, and sides swap at half time. The Match card says who attacks first.
+- A flagpole stands at the defenders' flag spot, with a ring on the ground showing its reach.
+- The ring is white with nobody on the rope, the attackers' colour as they raise, the defenders' as they pull down, and yellow when both are there.
+- The flag climbs the pole in the attackers' colour, and the rope ratchets as it goes up or down.
+- The HUD shows ATK and DEF tags over the scores, and a FLAG gauge with 12 notches that fill as the flag rises.
+- "OT" on the clock shows the overtime left once time runs out while attackers are on the rope.
+- "Their flag is going up!" pulses when you defend and are away from the rope. A "FLAG · 24 m" marker sits over the pole and hides within 5 m.
+- Rounds open with "ROUND 1 · ATTACK / TAKE THE FLAG" or "ROUND 1 · DEFEND / HOLD THE POLE".
+- Rounds end with "FLAG RAISED / ALPHA TAKE THE ROUND" or "DEFENDED / TIME'S UP · BETA HELD THE POLE".
+- Attack / Defend matches give XP and count for your records, as Elimination does.
+
+### Match numbers are kept
+- Each player's hits, times hit, BBs fired and time in play are now kept for every round and the whole match.
+- Each hit also records where it came from, how far away it was, and whether the bot was holding the angle. Nothing new shows on screen yet.
+- A round 1 draw that is played again no longer drops that round's hits and BBs from the match's XP and accuracy.
+
+### Defenders hold lanes side by side
+- In Attack / Defend, two defenders on the same lane now stand side by side, facing the enemy, instead of on one spot.
+- Pro defenders on a shared lane set up a crossfire: the second one moves round to cover the lane's next point from
+  another angle, and neither ducks into cover while they hold it.
+
+### Bots play Attack / Defend
+- Attacking bots walk their lanes to just past the middle, then make for the pole.
+- The nearest attacker raises the flag crouched at the rope while the others guard it from cover close by.
+- Defending bots hold the first or second point of their lane near the pole.
+- Defending bots go after only what they see or hear within 12 m of the pole, on its floor.
+- The two defenders nearest the pole run to pull the flag down once it is off the bottom.
+- An anchor holds by the pole on defence, like every defender.
+- Attack / Defend is not playable yet: the mode stays greyed out on the Match screen until the pole, HUD and Match card are built.
+
+### Bots have names and personalities
+- Every bot now has a name and a personality. A name always plays the same personality, and each team gets different ones while there are enough.
+- Rushers push in and run at where someone was.
+- Anchors hold their point short of the middle until late in the round, watching from cover, and only go after noises nearby on their own floor.
+- Flankers take a lane of their own and go round more often.
+- Careful bots pause longer and watch where you ducked out of sight.
+- Personalities change how a bot plays, never how well.
+- Bots' kits lean towards their personality.
+- Names show in the Dev tab's bot intentions and, while spectating, on a WATCHING line at the bottom of the screen. Never over heads.
+
+### Pro bots play as a team
+- A Pro match pays double XP and counts for your records.
+- When a teammate calls a hit, nearby Pro bots run to trade it, peeking from cover if there is some close by.
+- A Pro bot that hears you tells its teammates where it heard you.
+- Two Pro bots on one lane move in pairs, one covering while the other moves.
+- A team that's behind with 30 seconds or less left stops holding and comes looking.
+
+### Pro bots
+- Pick PRO on the Bots row of the Match screen.
+- Pro bots are careful, not twitchier: they aim at the corners and doorways you would step out of.
+- Step out right where they aim and they shoot back faster; from anywhere else they are no faster than Hard.
+- Near your side they walk instead of run, check each corner ahead and lean out past it.
+- When you duck out of a fight, they watch that spot for a moment before coming after you.
+- Low on BBs with you nearby, they top up from cover.
+- Easy, Normal and Hard play as before.
+
+### Bot difficulty
+- The BOTS row on the Match screen now offers Easy, Normal and Hard; Pro still says LATER.
+- Easy bots react slower, aim shakier and never flank.
+- Hard bots react faster, aim steadier, lead moving targets more, take cover more and flank more often.
+- Your teammates play at the other team's level, except against Easy, where they play Normal.
+- XP uses the lower of the two teams' multipliers: Easy ×0.5, Hard ×1.5.
+- Records count a match only when your teammates are at the other team's level or the one they follow by default.
+
+### Armory
+- The ARMORY tab shows your level out of 10, the XP bar and what the next level takes.
+- It shows the XP you have earned in all, and how many of the 19 items are unlocked.
+- It shows the next unlock with its picture, and how XP is earned with the difficulty multipliers.
+- Every level lists its items with their pictures, marked unlocked, next or locked.
+- With Disable levelling on, the Armory says everything is unlocked.
+- If your level or records file can't be read, the Armory says so at the top.
+
+### End-of-match XP
+- The XP from a match shows under the win banner, line by line, with the total.
+- A level-up card names what you unlocked, with its picture.
+- A match that gave no XP says why.
+- The card stays up until the next match starts.
+
+### Bots carry kits
+- The other team's bots now carry kits: Factory, Rifleman, Marksman, Support, Stealth, Pointman and Cyber, each with its own parts and power source.
+- Kit parts work as they do in your hands and show on the bots' figures: red dots, the 2x scope, grips, hi-cap magazines, LiPo batteries and the Silencer.
+- Each bot picks its kit by difficulty: Pro bots never carry the stock rifle, and the Cyber Pistol kit never appears at Normal.
+- The same match seed gives the same kits, so a replayed match plays out with the same loadouts.
+- Your teammates still carry the stock AEG and pistol.
+- Bots fire on full auto wherever their replica has it.
+- A row in the bot kit table that the game can't read is skipped, with a warning naming its line.
+
+### The Cyber Pistol
+- The Cyber Pistol unlocks at level 10: a futuristic electric pistol with semi, burst and auto.
+- It fires 14 BBs a second from 50-BB magazines, and you carry 3 of them, with almost no kick.
+- Its battery is built in, so no power source fits it.
+- It keeps its own white, cyan and magenta colours, and Realistic colours turns it plain grey with no glow.
+- It has its own shot, dry-click and magazine sounds.
+- The fire selector on the AEG Rifle and the Cyber Pistol now shows the mode you are in.
+
+### Levels and unlocks
+- You now have a level, from 1 to 10, shown in the top bar.
+- Matches give XP: for playing, for winning, for each round you won and took part in, and for each hit.
+- Shorter matches give less XP. Difficulty multiplies it: Easy is half, Hard is 1.5x, Pro is 2x.
+- Levels unlock replicas, power sources and parts. Locked items stay listed on the Loadout and Customise, greyed out with "LEVEL n".
+- Locked items can't be picked until you reach their level.
+- A new player starts with the AEG, the pistol, the Standard battery and Green Gas.
+- Records are kept: wins and losses per difficulty and mode, best accuracy and longest win streak, shown later on the Armory.
+- Settings › Dev has "Disable levelling", which unlocks everything and gives no XP, and "Reset level".
+- Progress and records save to their own files, so a crash won't lose them.
+
+### Parts you can see
+- The parts you pick on the Customise screen now show on the replica in your hands.
+- Red dots, 2x scopes, grips, hi-cap and low-cap magazines, long barrels, silencers and the pistol laser all appear.
+- The magazine moves with the reload, and menu pictures show the same parts.
+- With an optic fitted the iron sights fold down, and aiming looks through the optic.
+- The red dot is a lit dot on clear glass, with the view open round it.
+- The 2x scope shows its body round the glass and magnifies only inside the glass; the view round it stays normal, with nothing dark round it.
+- A silenced replica's shots sound muffled and quieter.
+- A long barrel or silencer moves where BBs leave the replica out to its end.
+
+### Part tabs on the Customise screen
+- The Customise screen has part tabs. On the AEG Rifle pick an optic (red dot or 2x scope), a grip, a barrel, a muzzle part and a magazine.
+- On the GBB Pistol pick a laser, a silencer and the extended magazine.
+- A tab the replica can't take shows greyed out, with the mount it needs.
+- Each card shows the part's picture and what it changes against the replica, better in green and worse in red.
+- The replica's picture shows the parts fitted.
+- The Performance sheet adds Zoom aimed, Aim in and a Rattles warning for hi-cap magazines.
+- Parts don't show on the replica in your hands yet; that comes next with looking through the sights.
+
+### Parts that change how a replica plays
+- Replica parts now change how a replica plays. You can't pick them on screen yet; the Customise part tabs come next.
+- The AEG Rifle's red dot (1.25x zoom) and 2x scope (2x zoom, slower to raise) change how you aim.
+- A vertical grip is slower to bring up but steadier after a sprint. An angled grip is quicker but shakier.
+- Hi-cap magazines hold twice the BBs in fewer magazines, but they rattle, so bots close by hear you even when you walk.
+- Low-cap magazines hold fewer BBs but change and draw quicker. The pistol's extended magazine holds more.
+- A tight-bore barrel gives tighter groups. A long barrel gives more energy but is front-heavy.
+- A silencer means bots hear your shots from half as far, with a little less energy.
+- The pistol's red laser gives tighter groups.
+- Barrels and silencers count toward the field's energy limit.
+- A replica with no parts plays exactly as before. Bots carry their replicas as they come.
+
+### Loadout and Customise screens
+- The LOADOUT tab opens with your saved loadouts. Press keys 1 to 5 to pick one, then make a new one, rename, duplicate, replace or remove it.
+- The LOADOUT tab also shows the two replicas you carry, and every replica you can carry.
+- The Performance sheet compares your setup with the replica as it comes: better in green, worse in red.
+- The Performance sheet says when the field's chrono limit capped the energy.
+- CUSTOMISE changes one replica's colour: eight bold schemes, four plain ones, and a Realistic colours switch.
+- CUSTOMISE sets its BB weight and hop-up, with a picture of the BB's flight, and its power source.
+- Optics, grips and other parts show greyed out, as coming later.
+- Replica pictures are drawn from the models in your colours, true to size with each other.
+- Edits apply at once, with no Save button.
+
+### Replica colours
+- Your replica wears the colours picked in your loadout, in your hands.
+- Bots hold their replicas too: Alpha's rifle is Cobalt and its pistol Onyx, Beta's rifle is Signal and its pistol Coral.
+- The Cyber Pistol keeps its own colours.
+- Realistic colours shows every bold scheme as its plain colour, yours and the bots', from the next match.
+
+### Your loadout goes into the match
+- Your loadout now carries into the match, so the replicas you set up are the ones you play with.
+- The game keeps up to five named loadouts, with one carried into each match.
+- Each replica can have its own BB weight (0.20 to 0.30 g), hop-up dial setting, colour and power source.
+- A battery changes the AEG Rifle's rate of fire; gas changes the GBB Pistol's power and kick, capped at the field's chrono limit.
+- New players start with the AEG Rifle and GBB Pistol, as before.
+- Bots keep their replicas as they come.
+
+### Match screen with map cards
+- Pick your team, ALPHA or BETA, and you really play as the team you pick, at its end.
+- The rules show as chips: 3 v 3, first to 5, round time, ends swap and ricochets.
+- Your picks stay while the game is open.
+- PLAY shows a loading screen with the map's picture, name and a progress bar until the match is ready.
+- The pause menu is restyled: PAUSED, the map, mode and round, RESUME, SETTINGS, QUIT MATCH and the match's seed.
+
+### HUD matches the menus
+- The match HUD now uses the menus' navy and yellow look.
+- The top bar shows each team's score as pips filling toward the win, the round clock, the round number and FIRST TO 5.
+- Big slanted banners call the round start, half time with the ends swapped, and who took the round or the match.
+- The bottom right replica panel shows your BB count and the fire-mode chips (S, B, A), with the current one lit.
+- Magazine boxes show the loaded one first, then the fullest spare.
+- HOLSTERED, RELOADING, LAST MAG or OUT OF BBS appear when they apply.
+- A low magazine turns yellow.
+
+### New title screen and menus
+- A new title screen shows the AIRSOFT wordmark and "Call your hit. Go again." over a blurred view of Depot.
+- A big yellow START opens the menus. The version, Licences and Quit sit in the bottom right corner.
+- A top bar holds Match, Loadout and Armory (greyed out, marked LATER), Settings, and your level chip, which reads LVL 1.
+- The menus, Settings and the credits share one look: navy panels, yellow for the main button and the selected item, and capital headings.
+- Main buttons are slanted. The menus grow with a big window, up to 1.5 times the size at 4K.
+- Enter starts the game from the title screen, and still works after you close the licences.
+
+### Dev tab
+- Settings has a Dev settings box. Tick it to show a Dev tab. Its switches only apply while it is ticked.
+- The Dev tab has Game speed, from 25% to 200%.
+- Bottomless magazines, Ghost (BBs pass through you), Bots hold fire and Retro pixels (chunky pixels and a small dithered palette).
+- Spectate any bot: your view follows a bot, and the fire key moves on to the next one.
+- Bot intentions puts a label over each bot saying what it is doing.
+- End the round now is in the pause menu during a match. Reset the save asks first.
+- A match with any cheat on, or on a dev map, is kept out of your records.
+
+### Debug views while playing
+- Press F4 to show every BB's flight path in the world, so you can see the hop-up lift and the drop.
+- Press F5 to show the hit areas on every character, visible through walls.
+- Both views are off by default and cost nothing while off.
+- The F3 performance readout now also shows the match seed, your position and how many things are in the world.
+- Every Play starts a fresh random match seed.
+- Launch with `-- --seed 1234` to replay the exact same match.
+- F3, F4 and F5 are reserved, so Settings won't let you bind them.
+
+### Settings screen
+- Open Settings from the title screen or the pause menu, which now reads Resume, Settings and Leave.
+- Controls: hip and aimed sensitivity, and sensitivity as cm per 360 turn at your mouse DPI.
+- Invert vertical look, and set crouch and aim to hold (the default) or toggle.
+- Two keys per action, named on your own keyboard layout. Taking a key already in use swaps the two.
+- Fire and the move keys can never be left without a key.
+- Audio: master, effects, power source (the motor or gas part of a shot), ambience and interface volumes.
+- Display: window mode (windowed, borderless fullscreen or fullscreen), V-Sync, field of view and a Show FPS counter.
+- Every change applies at once and is saved. A damaged settings file falls back to the defaults, with a message.
+- The "Space to vault" prompt names whatever key Jump is bound to.
+
+### Pause menu in the middle
+- The pause menu now sits in the middle of the screen, not the top-left corner.
+
+### Bots vault low walls
+- Bots now vault low walls the way you do, pressing Jump to go over.
+- Bots go over a low wall when that saves them a long walk round it.
+- On Depot, bots now come over the office hall's low wall in both directions.
+- A bot held up at a wall goes round for a few seconds instead.
+- Players walking off after being hit still go on foot and never vault.
+
+### Holster your replica
+- Press 3 to holster your replica. It drops out of view, the panel says "Holstered" and the crosshair goes.
+- Holstered, you run a bit faster than with the replica out, but never faster than a sprint. Walking and crouching are no faster.
+- A fresh trigger pull, aim, reload or slot key (1, 2 or the wheel) draws it again. Drawing takes longer than a normal switch.
+- A trigger or aim you were already holding when you holstered doesn't draw it.
+- Bots holster too, on long calm runs in their own half. They draw as soon as there's a threat, a reload or they cross halfway.
+
+### Smoother lean and vault
+- A lean that a wall cuts short now eases back instead of snapping, and never shows inside the wall.
+- A vault dips and tips your view as you go over.
+- "Space to vault" shows under the crosshair whenever Jump would vault.
+- A holster or hop-up dial press made mid-vault now counts once you land. The dial turn used to be lost.
+
+### A breeze in every match
+- Each match has a light breeze, from calm to about 2 m/s with gusts, and a new one each match.
+- The wind pushes BBs, never players. BBs drift downwind, lighter BBs and longer shots drift more.
+- Specks of dust in the air drift with the wind, so you can read it.
+
+### Hop-up dial
+- Press 4 (less) or 5 (more), or Page Down and Page Up, to turn your replica's hop-up dial during a match.
+- The replica panel briefly shows the setting and how far a level shot stays flat, or where an over-hopped BB starts to climb.
+- Each replica keeps its own setting until the match ends. Bots keep their factory dials.
+
+### Ricochets
+- BBs bounce off concrete and steel containers. Crates and the ground stop them.
+- By default a bounced BB that hits you doesn't count. You hear a tick, see "Ricochet: play on" and keep playing.
+- A match rule makes ricochets count, so a bounce can take out anyone, its shooter included. There is no menu for it yet.
+
+### Magazine gauges and the pistol's slide lock
+- The replica panel shows a small gauge for each magazine you carry: the loaded one first, then your spares, fullest first.
+- Each gauge fills by the BBs left in it. An empty magazine shows dark, so you can read them without colour.
+- The loaded gauge turns orange when it runs low, like the BB count.
+- The GBB Pistol's slide locks back when you fire its last BB and stays back while you reload.
+- The slide closes as the new magazine seats, near the end of the reload. The AEG has no slide lock.
+
+### Crouch is held
+- Crouch works while you hold C or Ctrl, the same as aiming with right mouse.
+- Let go of C or Ctrl to stand up.
+
+### Bots and elimination rounds
+- Alpha plays with two bot teammates against three bots on Depot, in Elimination rounds, first to five wins.
+- Bots walk the lanes, hold corners, hunt, fight, take cover behind crates and sandbags, and sometimes flank.
+- Bots peek over low cover and lean out round tall corners, and search where they last saw or heard you.
+- Bots only know what they see (a 120 degree view, no seeing through walls) or hear, and walls muffle sound.
+- Walking and moving crouched are silent, so sneak up on them if you can.
+- Bots react after a moment, their aim settles, and they never shoot with a teammate in the way.
+- Bots call their hits honestly, the same as you.
+
+### Lean and vault
+- Hold Q or E to lean left or right round a corner. You slow to a walk while leaning.
+- Press Jump at a low wall to vault over it.
+- Bots don't vault yet.
+
+### Dead zone
+- When you're hit, you walk off to the dead zone round cover instead of through it.
+- In the dead zone you watch the round through a teammate's eyes.
+
+### Not yet
+- Only one bot difficulty, Normal, is in.
+
+### First playable: Depot
+- Press Play Depot on the title screen to start on Depot, the greybox field, in first person on the Alpha side.
+- You start with the AEG Rifle and the GBB Pistol. Switch between them with 1, 2 or the mouse wheel.
+- Walk (Shift), run, sprint (Alt), crouch (C or Ctrl) and jump (Space).
+- Aim down sights with right mouse, fire with left mouse, reload with R and change fire mode with B.
+- Pause with Esc. Alt-tabbing pauses too.
+- BBs fly visibly from the muzzle and puff on what they hit, in its colour: metal, wood, concrete or ground.
+- The Beta side is four orange stand-in figures at their spawns. Hit one and you hear the tick, see the hit marker, and it raises an arm with "HIT!", walks off and fades.
+- A round ends when one side is out. A match ends and rematches after 8 seconds.
+- A first HUD shows the score, round clock, magazine, spares and fire mode, and a crosshair that opens with your spread. Round banners appear.
+- Depot has sun, sky, shadows, positional sound and an ambience loop.
+- Not yet: bots, lean and vault. The stand-ins never shoot, so you can't be hit yet.
+
+### The game's rules, underneath
+- BBs fly with drag, gravity and hop-up lift: the AEG Rifle stays on target to about 38 m, the GBB Pistol to about 26 m.
+- One hit and you're out: hand up, then a walk off to the dead zone, unable to shoot or be hit.
+- Elimination rounds against the clock, first to 5, ends swapped at half time.
+- The AEG Rifle and GBB Pistol fire, reload and handle by their stats in `data/stats.md`.
+- Nothing is drawn or playable yet: the next build puts it on Depot.
+
+### Models, sounds and maps from the browser game
+- Every sound from the browser game (shots, reloads, footsteps, impacts, the hit tick and the ambience of each field) is now a sound file in the game.
+- The Inter font is in for the menus and HUD; Credits now lists its licence.
+
+### A fresh start in Godot
+- The game is now an installable desktop game built with Godot, starting again at 0.1 Dev 1.
+- It opens on a title screen showing its version, with a Credits screen listing the licences of everything it ships.
+- Press F3 for a performance overlay (frame rate, frame time, draw calls).
+
+### In development
+
+Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Glowing BBs
+- Customise › BBs has a Glowing BBs row under BB weight: At Night (the default), Always or Off, for each replica, kept with your loadout.
+- A glowing BB is drawn green, a little larger at range, with a longer green streak, so you can follow a shot all the way; white BBs look as they did.
+- Every bot loads glowing BBs at night. They fly exactly like white BBs: only how they look changes.
+
+#### Weapon torch
+- Customise has a Light slot: fit the Weapon Torch to any replica. It's kept with your loadout, and only fitted on a field played at night.
+- T switches it on and off with a click (rebind it under Settings › Controls › Keys). It goes out when you holster, switch to a replica without one, are hit, and at the start of each round.
+- On Medium and up your torch is a real light from the rail, with shadows on High and Ultra while sun shadows are on; on Low it is a soft haze.
+- Everyone else's lit torch shows as a pale beam, a glare at the lens and a lit spot where it lands.
+- Every bot carries one at night and switches it on in a close fight and at the end of a search, never flickering it.
+- Bots see anyone standing in a lit beam from about 40 m, and anyone pointing a lit torch near them from as far: a torch lights the way and gives you away.
+
+#### Bots by night
+- At night bots see only as far as the light lets them: about 40 m if you stand in the light of a fire or lantern, 25 m in the open under the moon, 15 m indoors and only 10 m under the trees. This counts on any map played at night, Neon Heights by night as well as Woodland (dev content).
+- Bots on Normal and up keep out of the light pools when they hold a spot or hunt for you. Easy bots stand wherever their lane takes them, light or not.
+
+#### Woodland's bushes
+- Bushes on Woodland now hide you and stop BBs. You walk straight through them, but bots can't see you through more than about half a metre of leaves.
+- A BB that pushes 0.6 m into a bush stops there. One that clips an edge flies on, slower and thrown off its line, so a shot through the edge of a bush is a gamble.
+- Bots hold fire when more than a quarter metre of leaves is in the way. Easy bots fire into bushes anyway.
+- A BB in the leaves rustles and throws a green puff and a few leaves. One through an edge rustles more quietly and knocks off a leaf or two.
+- "Leaves in the way · step clear to shoot" shows when your own BB stops in leaves right in front of you.
+- Bushes are marked on the minimap.
+
+#### Woodland's look
+- Every pine on Woodland has a crown over your head. It is only for looks, so you see and shoot under it as before.
+- A forest and treelines stand beyond the fence and fade into the sky.
+- From Medium detail: grass tufts in the meadow, puddles and mud that look wet, leaves by the trunks, fallen branches and twigs, and moss on the logs.
+- At night fireflies hang by the logs and the water, and specks drift in the air. The Wind dust setting sets how many, and Reduced motion holds them still.
+- Woodland's ground is drawn in pieces, so the parts you can't see cost nothing.
+
+#### Night play
+- Woodland is played at night: a low moon, stars, haze and a dim fill, with fires and lanterns lighting the ground round them. Fires flicker.
+- Neon Heights offers Day or Night on the Match screen. Settings › Dev › Time of day plays any map by day or by night; a Dev night match stays out of your records.
+- Depot by night keeps its baked shade, and the light masts round the site glow.
+- Figures, logs and the ground stay readable at night in both team colour sets.
+
+#### Team sizes for each map
+- Each map has its own team sizes. Depot plays 1v1 to 3v3 and Neon Heights 1v1 to 5v5.
+- Woodland plays 5v5, or 6v6 under Custom rules.
+
+#### Woodland, a rolling wood
+- Woodland plays now. It is a Dev map, so it shows on the Match page only with Settings › Dev › Dev content on.
+- Its ground rolls, with hills, a knoll and a ravine. You can walk, run and crouch up and down the slopes, and stand still on them.
+- Footsteps on Woodland sound like grass or leaf litter. A BB that hits the ground puffs like earth and never bounces.
+- Bots play Woodland. They walk every lane and hunt over the whole wood.
+
+#### Field sounds
+- Neon Heights has traffic, drones, chimes, pigeons and a horn.
+
+#### The minimap
+- The field is drawn once a match, and on Neon Heights only the storey you stand on; a teammate on another storey is an arrow up or down.
+
+#### Attack / Defend in play
+- Attack / Defend can be picked on the Match screen on Depot or Neon Heights; a map without a flagpole says it needs one.
+
+#### Bots carry kits
+- Dev gear appears in a bot kit only while Dev content is on.
+
+#### Part tabs on the Customise screen
+- The light waits for night fields.
+
+#### Match screen with map cards
+- The Match screen replaces the map list: pick a map from picture cards. Depot is there, and with Dev content on, Neon Heights too.
+- Woodland and the practice range are greyed out for now, and so are Attack / Defend and the other bot levels.
+
+#### Dev tab
+- Dev content shows maps that are still being built.
+
+#### Map choice
+- The title screen has a Map choice: Depot, plus Woodland and Neon Heights while Dev content is on.
+
+#### Models, sounds and maps from the browser game
+- Depot, Woodland, Neon Heights and the practice range are in as map layouts, ready to be built.
