@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### The overtime flag on screen and in sound (in development)
+- When Elimination's overtime flag goes up, three quick whistle blasts sound and a banner says OVERTIME · TOUCH THE FLAG for a couple of seconds.
+- The flag rises out of the ground at its spot: a chequered off-white and dark cloth on a short pole, always turned to face you, with a ring on the floor a metre round it. It is only drawn: BBs pass through. With Reduced motion on it is simply there.
+- The clock and the scoreboard's heading read OT and the flag's time left. A FLAG marker with a chequered flag and the distance sits over it, seen through cover and pinned under the minimap when it is off screen, and the minimap shows the chequered flag at its spot.
+- The ring turns yellow while both teams are at it. Once a team touches the flag its cloth and ring take that team's colour, and the round ends FLAG TOUCHED with that team's line; the round's table counts the overtime played.
+- With Screen reader messages on, the overtime and a round won at the flag are read out.
+
 ### Bots go for the overtime flag (in development)
 - When Elimination's overtime flag goes up, every bot now sets off to touch it a moment after the clock runs out: about a second on Easy, half a second on Normal, a third of a second on Hard. Anyone it sees on the way still comes first.
 - Anchors and careful bots first watch the flag from cover close by, aiming at it (an anchor about 12 s, a careful bot 5 s), then go in; every bot goes in for the overtime's last 10 s, and the last of a team goes at once. A flanker far out may come at it round one side.
@@ -14,7 +21,7 @@ Already built and on its way in the next download:
 ### Elimination's overtime flag (in development)
 - When an Elimination round's clock runs out with players left on both sides, it now goes to overtime: a flag goes up near the middle of the map, and the first team with a player within a metre of its foot wins the round at once.
 - Players of both teams at the flag hold each other off, and a team knocked out while it is up still loses. Untouched for 30 s, the round is a draw, played again as before.
-- Nothing shows or sounds when the flag goes up yet. Dev settings › End the round now ends an overtime as a draw, unless a team has a hand on the flag at that moment: then that team wins.
+- Dev settings › End the round now ends an overtime as a draw, unless a team has a hand on the flag at that moment: then that team wins.
 
 ### Callouts in the hit feed
 - Your teammates' calls now show in the hit feed with the hits, newest on top: their chevron and name in your team's colour, a radio and the words ("Rook: Two, Crate yard!"). A call stays as long as a hit line and fades the same way; on Keep the hits stay and the calls still go: a call shows on top and the oldest hit comes back into view when it goes.
