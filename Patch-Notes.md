@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Magazine hand-off (in development)
+- Running low on BBs, you can ask the nearest teammate within 30 m who has a magazine to spare for one, and toss one of yours to a teammate who asked you from within 6 m. A tossed magazine flies a moment and lands in their pouch; it is lost if they are hit or the round ends first. The key and the screen come next.
+
 ### Links use the new repository name
 - The game's GitHub links now point to the renamed repository, ggbillyjoe3526/airsoft: the bug report's link to open an issue, the installer's publisher and support and updates links, and the wiki.
 - Nothing in play changes.
