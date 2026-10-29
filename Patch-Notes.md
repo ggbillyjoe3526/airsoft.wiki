@@ -6,6 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Playtest fixes: firing on the run, walls and seeing your BBs
+- Firing while you sprint brings your replica up out of the carry at once, pointing where you aim; it drops back a
+  moment after your last shot.
+- Holstered, your sprint is a little faster than with your replica out (a tenth), for bots too.
+- Your replica no longer sinks into a wall you stand against: it draws over the wall, and aimed, the sight stays at
+  your eye.
+- White BBs are easier to see: a little larger at range, with a darker edge and a faint short trail.
+- Your own BB no longer seems to go into a wall up close: it is drawn leaving from beside the barrel, never ahead of
+  where it really is, so it vanishes at the wall's face.
+
 ### Fixes before 0.1 Dev 1
 - The Match screen opens on the map and team you last played, even after quitting the game.
 - A middle click while the order wheel is open no longer drops a ping where you were looking before you opened it.
