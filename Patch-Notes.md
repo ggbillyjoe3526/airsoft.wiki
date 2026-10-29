@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Dev tab always there
+- The Dev settings box under the Settings tabs is gone: the Dev tab is always there, and each of its switches works as soon as you turn it on. Every switch starts off, so the game plays as before until you change one, and a match with a cheat on still stays out of your records and gives no XP.
+- A save from before with the box unticked comes back with every Dev switch off, so nothing set long ago suddenly applies.
+- Bot callouts, Elimination's overtime flag, pings and the magazine hand-off are no longer in development: they are part of the game, each with its own switch in Settings › HUD.
+- A bug report's Dev settings line lists the switches you changed, or "none".
+
 ### Bots share magazines
 - A bot running low on BBs now asks the nearest teammate with a magazine to spare ("Need a mag!"), and a bot asked comes over and tosses it ("Mag coming!"), sprinting while far off; the catcher may say thanks.
 - A fight or cover comes first, then bringing a magazine, then a squad order. A bot never gives away its last full spare of the replica it fights with, but hands over its unused pistol's.
@@ -19,33 +25,33 @@ Already built and on its way in the next download:
 - A night match on Woodland counts towards your records.
 - Your other records are kept as they were.
 
-### Magazine hand-off (in development)
+### Magazine hand-off
 - Running low on BBs, you can ask the nearest teammate within 30 m who has a magazine to spare for one, and toss one of yours to a teammate who asked you from within 6 m. A tossed magazine flies a moment and lands in their pouch; it is lost if they are hit or the round ends first. The key and the screen come next.
 
 ### Links use the new repository name
 - The game's GitHub links now point to the renamed repository, ggbillyjoe3526/airsoft: the bug report's link to open an issue, the installer's publisher and support and updates links, and the wiki.
 - Nothing in play changes.
 
-### Pings (in development)
+### Pings
 - Press the middle mouse button (Squad: ping a spot in Settings › Controls) to mark where your crosshair meets the field, up to 120 m away, for your bot teammates. An opponent you can see under the crosshair is marked as a contact instead; the sky marks nothing.
 - Your teammates take a ping as somewhere worth a look for 20 s: one sets off to check it the way it plays, or watches it when it is under your order or holding a post, and one of them answers in the feed ("Going to your ping", "Watching your ping"). A teammate in a fight carries on.
 - One ping each at a time, a double click is one ping, and pings clear each round. They do nothing while you are out or on the range. A teammate calling Contact may also mark that enemy for you.
 - A ping shows as a ring in your team's colour with "PING · 9 M" under it, with a soft pip in your ear; a teammate's Contact mark is a diamond in the other team's colour over where the enemy was seen, and it never follows them. Markers pop in, stay 7 seconds and fade over the last one, sit under the minimap when off screen, and show on the minimap too.
 - Settings › HUD › Ping markers (On by default) hides the markers only: pings, the pip and the answers go on.
 
-### The overtime flag on screen and in sound (in development)
+### The overtime flag on screen and in sound
 - When Elimination's overtime flag goes up, three quick whistle blasts sound and a banner says OVERTIME · TOUCH THE FLAG for a couple of seconds.
 - The flag rises out of the ground at its spot: a chequered off-white and dark cloth on a short pole, always turned to face you, with a ring on the floor a metre round it. It is only drawn: BBs pass through. With Reduced motion on it is simply there.
 - The clock and the scoreboard's heading read OT and the flag's time left. A FLAG marker with a chequered flag and the distance sits over it, seen through cover and pinned under the minimap when it is off screen, and the minimap shows the chequered flag at its spot.
 - The ring turns yellow while both teams are at it. Once a team touches the flag its cloth and ring take that team's colour, and the round ends FLAG TOUCHED with that team's line; the round's table counts the overtime played.
 - With Screen reader messages on, the overtime and a round won at the flag are read out.
 
-### Bots go for the overtime flag (in development)
+### Bots go for the overtime flag
 - When Elimination's overtime flag goes up, every bot now sets off to touch it a moment after the clock runs out: about a second on Easy, half a second on Normal, a third of a second on Hard. Anyone it sees on the way still comes first.
 - Anchors and careful bots first watch the flag from cover close by, aiming at it (an anchor about 12 s, a careful bot 5 s), then go in; every bot goes in for the overtime's last 10 s, and the last of a team goes at once. A flanker far out may come at it round one side.
 - A bot you gave an order keeps to it, as at Attack / Defend's pole. On each team the bot nearest the flag calls it in the feed, naming where it stands.
 
-### Elimination's overtime flag (in development)
+### Elimination's overtime flag
 - When an Elimination round's clock runs out with players left on both sides, it now goes to overtime: a flag goes up near the middle of the map, and the first team with a player within a metre of its foot wins the round at once.
 - Players of both teams at the flag hold each other off, and a team knocked out while it is up still loses. Untouched for 30 s, the round is a draw, played again as before.
 - Depot's flag stands by the Box's east wall and Woodland's in the east meadow, each about as far from both ends' spawns. Attack / Defend and practice have none.
@@ -712,7 +718,7 @@ Already built and on its way in the next download:
 - Enter starts the game from the title screen, and still works after you close the licences.
 
 ### Dev tab
-- Settings has a Dev settings box. Tick it to show a Dev tab. Its switches only apply while it is ticked.
+- Settings has a Dev tab, always there, with every switch off until you turn it on.
 - The Dev tab has Game speed, from 25% to 200%.
 - Bottomless magazines, Ghost (BBs pass through you), Bots hold fire and Retro pixels (chunky pixels and a small dithered palette).
 - Spectate any bot: your view follows a bot, and the fire key moves on to the next one.
