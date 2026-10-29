@@ -1,10 +1,14 @@
 # Patch Notes
 
-What changed in each version, newest first, in plain words. Downloads are on the [Releases page](https://github.com/ggbillyjoe3526/Airsoft-Next/releases), and what's planned next is on the [Roadmap](Roadmap). These notes are written from the same files as each release's notes.
+What changed in each version, newest first, in plain words. Downloads are on the [Releases page](https://github.com/ggbillyjoe3526/airsoft/releases), and what's planned next is on the [Roadmap](Roadmap). These notes are written from the same files as each release's notes.
 
 ## Coming in 0.1 Dev 1
 
 Already built and on its way in the next download:
+
+### Links use the new repository name
+- The game's GitHub links now point to the renamed repository, ggbillyjoe3526/airsoft: the bug report's link to open an issue, the installer's publisher and support and updates links, and the wiki.
+- Nothing in play changes.
 
 ### Pings (in development)
 - Press the middle mouse button (Squad: ping a spot in Settings › Controls) to mark where your crosshair meets the field, up to 120 m away, for your bot teammates. An opponent you can see under the crosshair is marked as a contact instead; the sky marks nothing.

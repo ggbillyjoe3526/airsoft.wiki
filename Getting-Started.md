@@ -3,7 +3,7 @@
 ## Download
 
 Every version is posted on the
-[Releases page](https://github.com/ggbillyjoe3526/Airsoft-Next/releases), with its [Patch Notes](Patch-Notes).
+[Releases page](https://github.com/ggbillyjoe3526/airsoft/releases), with its [Patch Notes](Patch-Notes).
 No download is out yet: the first, **0.1 Dev 1**, is on its way.
 
 Each release has three downloads, named after the version (here `0.1-dev.1`):
