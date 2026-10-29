@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### New first-start settings
+- The game now launches in exclusive fullscreen, on the screen it opens on.
+- V-Sync and edge smoothing are off to begin with, on every graphics preset. Turn either on in Settings if you want it.
+- The title and menus draw no more frames than your screen's refresh rate, so they stay cool and quiet with V-Sync off.
+- New volumes: master 100 %, effects 70 %, power source 100 %, ambience 30 %, interface 40 %.
+- If you already have a save, any of these you never changed moves to the new value once. Anything you set yourself stays as it is.
+
 ### Dev tab always there
 - The Dev settings box under the Settings tabs is gone: the Dev tab is always there, and each of its switches works as soon as you turn it on. Every switch starts off, so the game plays as before until you change one, and a match with a cheat on still stays out of your records and gives no XP.
 - A save from before with the box unticked comes back with every Dev switch off, so nothing set long ago suddenly applies.
