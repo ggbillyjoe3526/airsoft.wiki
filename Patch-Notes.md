@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Hit call and banners
+- When you are hit, "HIT!" and the walk-off line no longer cover the score bar and the clock, even when your hit ends
+  the round and LOST or WON shows with it.
+- HIT!, the walk-off line and the round banners now sit just under the score bar and stack neatly at every window size
+  and HUD size, and the banner stays still when the hit call ends.
+
 ### Bots' replicas stay out of walls
 - A bot or teammate standing at a wall, a stack of crates or other cover lifts its replica muzzle up, both hands
   still on it, and brings it back level as it steps away: the barrel no longer pushes through the wall. It still aims
