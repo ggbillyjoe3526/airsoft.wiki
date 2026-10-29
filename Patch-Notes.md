@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Magazine hand-off
+- A bot bringing a magazine no longer stops short where something at head height, like the top of a window, blocks its toss: it keeps walking up until it can throw. A bot waiting for yours does the same.
+
 ### Menu fixes from the first playtest
 - Pressing an On / Off switch in Settings no longer moves or resizes anything around it, and the Graphics tab's preset line keeps its height when a switch turns the preset to Custom.
 - The "For your card" tag on the Graphics tab is no longer cut off by the preset button beside it.
