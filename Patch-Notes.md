@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Neon Heights removed, Woodland public
+- Neon Heights is gone from the game. The fields are Depot and Woodland.
+- Woodland is on the Match screen for everyone, beside Depot, and plays by night.
+- A night match on Woodland counts towards your records.
+- Your other records are kept as they were.
+
 ### Magazine hand-off (in development)
 - Running low on BBs, you can ask the nearest teammate within 30 m who has a magazine to spare for one, and toss one of yours to a teammate who asked you from within 6 m. A tossed magazine flies a moment and lands in their pouch; it is lost if they are hit or the round ends first. The key and the screen come next.
 
@@ -35,6 +41,7 @@ Already built and on its way in the next download:
 ### Elimination's overtime flag (in development)
 - When an Elimination round's clock runs out with players left on both sides, it now goes to overtime: a flag goes up near the middle of the map, and the first team with a player within a metre of its foot wins the round at once.
 - Players of both teams at the flag hold each other off, and a team knocked out while it is up still loses. Untouched for 30 s, the round is a draw, played again as before.
+- Depot's flag stands by the Box's east wall and Woodland's in the east meadow, each about as far from both ends' spawns. Attack / Defend and practice have none.
 - Dev settings › End the round now ends an overtime as a draw, unless a team has a hand on the flag at that moment: then that team wins.
 
 ### Callouts in the hit feed
@@ -54,6 +61,7 @@ Already built and on its way in the next download:
 ### Three bot levels
 - The bots now come in three levels, Easy, Normal and Hard, and Pro is gone: each level moved up a name.
 - Easy bots play as Normal bots did, Normal bots as Hard bots did, and Hard bots as Pro bots did: they hold angles, clear corners, trade hits and play as a team.
+- The old Easy is gone, with its habits of shooting into bushes and standing in the light at night.
 - XP stays with the names: Easy ×0.5, Normal ×1, Hard ×1.5. A new player still starts on Normal.
 - The Pro tips on the scoreboard and the What got you card on Auto now come with Hard bots.
 - Your teammates follow the opponents' level at every level, Easy included.
@@ -69,12 +77,18 @@ Already built and on its way in the next download:
 - By day the sky has cumulus clouds drifting over a soft haze.
 - The practice range in Depot gets the same look, with its layout unchanged.
 - Cover and paths are as before, and Low keeps the look, dropping only the fine surface relief.
+- Woodland looks the same as before. At night only the new surfaces change.
+
+### Woodland checks
+- Bots hold their fire when a teammate could step into the shot before the BBs arrive: one turning a corner on its way, or one fighting near the enemy who might strafe or dash into the line. They also remember that a miss flies on: a teammate far beyond the enemy, still within a BB's carry, counts too.
+- A vault begun right against a low wall no longer leaves you or a bot standing on top of it.
 
 ### Practice on any map
 - Practice is now offered on every field, not just the range: no bots, no score, and you start at Alpha's first spawn.
 - The targets stand where the other team would play, worked out from the map itself: on lane points watching back down their lane, at the other team's spawns and along the lanes, crouched behind low cover, with steel plates, movers and swingers where they fit.
 - The timed challenge works there too: its START plate stands a few metres ahead of you, it lights only targets you can see (none past 50 m), and each map keeps its own best. A run with a play-changing Dev setting is still never a best.
 - On a field the readout says how far from you a BB landed, and the minimap reads "Practice" instead of a round.
+- Practice on Woodland plays at night with your weapon torch.
 
 ### The range moves into Depot
 - The practice range is now part of the Depot site: Depot's masts, watch tower, cranes, sheds, water tower and chimneys stand round it instead of hills and pines. Its lanes, plates, figures, movers, swingers and timed challenge are exactly as before, and your best carries over.
@@ -83,9 +97,55 @@ Already built and on its way in the next download:
 - Airsoft now has a wiki on GitHub: getting started, controls, how to play, every replica's and part's stats, levels and unlocks, maps, modes, bots, squad orders, the HUD, settings, accessibility, saving and bug reports, a FAQ, patch notes and the roadmap.
 - Its tables (stats, unlocks, maps, keys, graphics presets, bot kits, match rules) and its patch notes are read straight from the game's own files, and it is published again every time the game changes, so it always describes the game as it is being built.
 
+### Glowing BBs
+- Customise › BBs has a Glowing BBs row under BB weight: At Night (the default), Always or Off, for each replica, kept with your loadout.
+- A glowing BB is drawn green, a little larger at range, with a longer green streak, so you can follow a shot all the way; white BBs look as they did.
+- Every bot loads glowing BBs at night. They fly exactly like white BBs: only how they look changes.
+
+### Weapon torch
+- Customise has a Light slot: fit the Weapon Torch to any replica. It's kept with your loadout, and only fitted on a field played at night.
+- T switches it on and off with a click (rebind it under Settings › Controls › Keys). It goes out when you holster, switch to a replica without one, are hit, and at the start of each round.
+- On Medium and up your torch is a real light from the rail, with shadows on High and Ultra while sun shadows are on; on Low it is a soft haze.
+- Everyone else's lit torch shows as a pale beam, a glare at the lens and a lit spot where it lands.
+- Every bot carries one at night and switches it on in a close fight and at the end of a search, never flickering it.
+- Bots see anyone standing in a lit beam from about 40 m, and anyone pointing a lit torch near them from as far: a torch lights the way and gives you away.
+
+### Bots by night
+- At night bots see only as far as the light lets them: about 40 m if you stand in the light of a fire or lantern, 25 m in the open under the moon, 15 m indoors and only 10 m under the trees. This counts on any map played at night.
+- Bots on Normal and up keep out of the light pools when they hold a spot or hunt for you. Easy bots stand wherever their lane takes them, light or not.
+
+### Woodland's bushes
+- Bushes on Woodland now hide you and stop BBs. You walk straight through them, but bots can't see you through more than about half a metre of leaves.
+- A BB that pushes 0.6 m into a bush stops there. One that clips an edge flies on, slower and thrown off its line, so a shot through the edge of a bush is a gamble.
+- Bots hold fire when more than a quarter metre of leaves is in the way. Easy bots fire into bushes anyway.
+- A BB in the leaves rustles and throws a green puff and a few leaves. One through an edge rustles more quietly and knocks off a leaf or two.
+- "Leaves in the way · step clear to shoot" shows when your own BB stops in leaves right in front of you.
+- Bushes are marked on the minimap.
+
+### Woodland's look
+- Every pine on Woodland has a crown over your head. It is only for looks, so you see and shoot under it as before.
+- A forest and treelines stand beyond the fence and fade into the sky.
+- From Medium detail: grass tufts in the meadow, puddles and mud that look wet, leaves by the trunks, fallen branches and twigs, and moss on the logs.
+- At night fireflies hang by the logs and the water, and specks drift in the air. The Wind dust setting sets how many, and Reduced motion holds them still.
+- Woodland's ground is drawn in pieces, so the parts you can't see cost nothing.
+
+### Night play
+- Woodland is played at night: a low moon, stars, haze and a dim fill, with fires and lanterns lighting the ground round them. Fires flicker.
+- Settings › Dev › Time of day plays any map by day or by night; a Dev night match stays out of your records.
+- Depot by night keeps its baked shade, and the light masts round the site glow.
+- Figures, logs and the ground stay readable at night in both team colour sets.
+
 ### Team sizes for each map
+- Each map has its own team sizes. Depot plays 1v1 to 3v3.
+- Woodland plays 5v5, or 6v6 under Custom rules.
 - Skirmish plays the map's usual size. Under Custom rules the Team size row shows only the sizes the picked map offers, and your pick is kept when you switch maps and back.
 - Big matches load more smoothly: the loading bar keeps moving while the bots learn the map.
+
+### Woodland, a rolling wood
+- Woodland plays now, beside Depot on the Match page.
+- Its ground rolls, with hills, a knoll and a ravine. You can walk, run and crouch up and down the slopes, and stand still on them.
+- Footsteps on Woodland sound like grass or leaf litter. A BB that hits the ground puffs like earth and never bounces.
+- Bots play Woodland. They walk every lane and hunt over the whole wood.
 
 ### Nobody slides on spawn
 - Spawning on a slope or a stair edge no longer slides you a few centimetres.
@@ -311,9 +371,11 @@ Already built and on its way in the next download:
 - The referee's whistle now sounds: two short blasts start a round, one long blast ends it, and several long blasts end the match.
 - The range's Time is a long blast.
 - Each field has its own background calls that come from around you. Depot has birds, a crow and a dog.
+- Woodland has birds and creaking pines by day, and owls by night.
 
 ### The minimap
 - A minimap sits top left in a match: you are the white arrow and your teammates are dots in your team's colour, grey once hit.
+- The field is drawn once a match.
 - The other team shows only as patches where your side heard them: a dashed ring for footsteps, a disc for a shot, fading after a few seconds.
 - The area you stand in is named at the panel's top left, and the map and round are under it.
 - In Attack / Defend the pole shows while the round is live, and so does your Hold here spot as a diamond.
@@ -452,6 +514,7 @@ Already built and on its way in the next download:
 - Markers never show over enemies and never show names; the same chevron sits by a teammate's name in the feed.
 
 ### Attack / Defend in play
+- Attack / Defend can be picked on the Match screen on Depot or Woodland; a map without a flagpole says it needs one.
 - The team you pick attacks first, and sides swap at half time. The Match card says who attacks first.
 - A flagpole stands at the defenders' flag spot, with a ring on the ground showing its reach.
 - The ring is white with nobody on the rope, the attackers' colour as they raise, the defenders' as they pull down, and yellow when both are there.
@@ -572,6 +635,7 @@ Already built and on its way in the next download:
 - The Customise screen has part tabs. On the AEG Rifle pick an optic (red dot or 2x scope), a grip, a barrel, a muzzle part and a magazine.
 - On the GBB Pistol pick a laser, a silencer and the extended magazine.
 - A tab the replica can't take shows greyed out, with the mount it needs.
+- The light waits for night fields.
 - Each card shows the part's picture and what it changes against the replica, better in green and worse in red.
 - The replica's picture shows the parts fitted.
 - The Performance sheet adds Zoom aimed, Aim in and a Rattles warning for hi-cap magazines.
@@ -615,6 +679,8 @@ Already built and on its way in the next download:
 - Bots keep their replicas as they come.
 
 ### Match screen with map cards
+- The Match screen replaces the map list: pick a map from picture cards. Depot and Woodland are there.
+- Woodland and the practice range are greyed out for now, and so are Attack / Defend and the other bot levels.
 - Pick your team, ALPHA or BETA, and you really play as the team you pick, at its end.
 - The rules show as chips: 3 v 3, first to 5, round time, ends swap and ricochets.
 - Your picks stay while the game is open.
@@ -646,6 +712,9 @@ Already built and on its way in the next download:
 - Bot intentions puts a label over each bot saying what it is doing.
 - End the round now is in the pause menu during a match. Reset the save asks first.
 - A match with any cheat on, or on a dev map, is kept out of your records.
+
+### Map choice
+- The title screen has a Map choice: Depot or Woodland.
 
 ### Debug views while playing
 - Press F4 to show every BB's flight path in the world, so you can see the hop-up lift and the drop.
@@ -759,6 +828,7 @@ Already built and on its way in the next download:
 
 ### Models, sounds and maps from the browser game
 - Every sound from the browser game (shots, reloads, footsteps, impacts, the hit tick and the ambience of each field) is now a sound file in the game.
+- Depot, Woodland and the practice range are in as map layouts, ready to be built.
 - The Inter font is in for the menus and HUD; Credits now lists its licence.
 
 ### A fresh start in Godot
@@ -770,94 +840,11 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
-#### Elimination's overtime flag (in development)
-- Depot's flag stands by the Box's east wall, Neon Heights' on Neon Avenue and Woodland's in the east meadow, each about as far from both ends' spawns. Attack / Defend and practice have none.
-
-#### Three bot levels
-- The old Easy is gone, with its habits of shooting into bushes and standing in the light at night.
-
-#### Depot looks like an airsoft site
-- Woodland and Neon Heights look the same as before. At night only the new surfaces change.
-
-#### Woodland checks
-- Bots hold their fire when a teammate could step into the shot before the BBs arrive: one turning a corner on its way, or one fighting near the enemy who might strafe or dash into the line. They also remember that a miss flies on: a teammate far beyond the enemy, still within a BB's carry, counts too.
-- A vault begun right against a low wall no longer leaves you or a bot standing on top of it.
-
-#### Practice on any map
-- Practice on Woodland (Dev content) plays at night with your weapon torch.
-
-#### Glowing BBs
-- Customise › BBs has a Glowing BBs row under BB weight: At Night (the default), Always or Off, for each replica, kept with your loadout.
-- A glowing BB is drawn green, a little larger at range, with a longer green streak, so you can follow a shot all the way; white BBs look as they did.
-- Every bot loads glowing BBs at night. They fly exactly like white BBs: only how they look changes.
-
-#### Weapon torch
-- Customise has a Light slot: fit the Weapon Torch to any replica. It's kept with your loadout, and only fitted on a field played at night.
-- T switches it on and off with a click (rebind it under Settings › Controls › Keys). It goes out when you holster, switch to a replica without one, are hit, and at the start of each round.
-- On Medium and up your torch is a real light from the rail, with shadows on High and Ultra while sun shadows are on; on Low it is a soft haze.
-- Everyone else's lit torch shows as a pale beam, a glare at the lens and a lit spot where it lands.
-- Every bot carries one at night and switches it on in a close fight and at the end of a search, never flickering it.
-- Bots see anyone standing in a lit beam from about 40 m, and anyone pointing a lit torch near them from as far: a torch lights the way and gives you away.
-
-#### Bots by night
-- At night bots see only as far as the light lets them: about 40 m if you stand in the light of a fire or lantern, 25 m in the open under the moon, 15 m indoors and only 10 m under the trees. This counts on any map played at night, Neon Heights by night as well as Woodland (dev content).
-- Bots on Normal and up keep out of the light pools when they hold a spot or hunt for you. Easy bots stand wherever their lane takes them, light or not.
-
-#### Woodland's bushes
-- Bushes on Woodland now hide you and stop BBs. You walk straight through them, but bots can't see you through more than about half a metre of leaves.
-- A BB that pushes 0.6 m into a bush stops there. One that clips an edge flies on, slower and thrown off its line, so a shot through the edge of a bush is a gamble.
-- Bots hold fire when more than a quarter metre of leaves is in the way. Easy bots fire into bushes anyway.
-- A BB in the leaves rustles and throws a green puff and a few leaves. One through an edge rustles more quietly and knocks off a leaf or two.
-- "Leaves in the way · step clear to shoot" shows when your own BB stops in leaves right in front of you.
-- Bushes are marked on the minimap.
-
-#### Woodland's look
-- Every pine on Woodland has a crown over your head. It is only for looks, so you see and shoot under it as before.
-- A forest and treelines stand beyond the fence and fade into the sky.
-- From Medium detail: grass tufts in the meadow, puddles and mud that look wet, leaves by the trunks, fallen branches and twigs, and moss on the logs.
-- At night fireflies hang by the logs and the water, and specks drift in the air. The Wind dust setting sets how many, and Reduced motion holds them still.
-- Woodland's ground is drawn in pieces, so the parts you can't see cost nothing.
-
-#### Night play
-- Woodland is played at night: a low moon, stars, haze and a dim fill, with fires and lanterns lighting the ground round them. Fires flicker.
-- Neon Heights offers Day or Night on the Match screen. Settings › Dev › Time of day plays any map by day or by night; a Dev night match stays out of your records.
-- Depot by night keeps its baked shade, and the light masts round the site glow.
-- Figures, logs and the ground stay readable at night in both team colour sets.
-
-#### Team sizes for each map
-- Each map has its own team sizes. Depot plays 1v1 to 3v3 and Neon Heights 1v1 to 5v5.
-- Woodland plays 5v5, or 6v6 under Custom rules.
-
-#### Woodland, a rolling wood
-- Woodland plays now. It is a Dev map, so it shows on the Match page only with Settings › Dev › Dev content on.
-- Its ground rolls, with hills, a knoll and a ravine. You can walk, run and crouch up and down the slopes, and stand still on them.
-- Footsteps on Woodland sound like grass or leaf litter. A BB that hits the ground puffs like earth and never bounces.
-- Bots play Woodland. They walk every lane and hunt over the whole wood.
-
-#### Field sounds
-- Neon Heights has traffic, drones, chimes, pigeons and a horn.
-
-#### The minimap
-- The field is drawn once a match, and on Neon Heights only the storey you stand on; a teammate on another storey is an arrow up or down.
-
-#### Attack / Defend in play
-- Attack / Defend can be picked on the Match screen on Depot or Neon Heights; a map without a flagpole says it needs one.
+#### Neon Heights removed, Woodland public
+- The Weapon Torch is no longer Dev content: anyone can fit it in Customise's Light slot, and bots carry it at night.
 
 #### Bots carry kits
 - Dev gear appears in a bot kit only while Dev content is on.
 
-#### Part tabs on the Customise screen
-- The light waits for night fields.
-
-#### Match screen with map cards
-- The Match screen replaces the map list: pick a map from picture cards. Depot is there, and with Dev content on, Neon Heights too.
-- Woodland and the practice range are greyed out for now, and so are Attack / Defend and the other bot levels.
-
 #### Dev tab
 - Dev content shows maps that are still being built.
-
-#### Map choice
-- The title screen has a Map choice: Depot, plus Woodland and Neon Heights while Dev content is on.
-
-#### Models, sounds and maps from the browser game
-- Depot, Woodland, Neon Heights and the practice range are in as map layouts, ready to be built.

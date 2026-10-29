@@ -8,7 +8,7 @@ there are no microtransactions, loot boxes or paid advantages.
 
 | Level | XP for this level | XP in all | Unlocks |
 |---|---|---|---|
-| **0** (start) | 0 | 0 | GBB Pistol, AEG Rifle, Standard Battery, Green Gas |
+| **0** (start) | 0 | 0 | GBB Pistol, AEG Rifle, Standard Battery, Green Gas, Weapon Torch |
 | **1** | 100 | 100 | Red Dot |
 | **2** | 300 | 400 | Vertical Grip, Red Laser |
 | **3** | 400 | 800 | Hi-Cap Magazine, Extended Magazine |

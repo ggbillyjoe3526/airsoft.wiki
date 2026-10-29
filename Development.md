@@ -68,11 +68,7 @@ on dev content, stays out of the records and gives no XP.
 Every map and item is tagged public or dev in the data tables. Dev content is invisible with the switch off, not
 even greyed out, and becomes public when its tag changes after a playtest. Today the switch shows:
 
-| Content | Kind | About |
-|---|---|---|
-| **Woodland** | Map | A wide wood with a hill, at night. |
-| **Neon Heights** | Map | A neon city block on three floors. |
-| **Weapon Torch** | Light | – |
+_Nothing is dev content today._
 
 ## Versions and releases
 

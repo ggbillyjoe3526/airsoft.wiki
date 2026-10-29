@@ -26,6 +26,7 @@ so W A S D stays W A S D on any keyboard layout.
 | Replica 1 | **1** |
 | Replica 2 | **2** |
 | Holster | **3** |
+| Weapon torch | **T** |
 | Next replica | **Wheel down** |
 | Previous replica | **Wheel up** |
 | Hop-up less | **4** or **Page Down** |
