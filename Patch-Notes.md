@@ -6,6 +6,21 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Compact, steady menus
+- Every menu is tighter: buttons, choices and switches share one height and one type size, and the long lines of help under rows, bot levels, modes, maps, the replica list and the Performance panel are now tooltips (rest the pointer on them). Help a player needs to get by stays on screen.
+- An On / Off setting is a switch: a pill that turns yellow with the knob at the right. Clicking any switch or choice, anywhere, no longer moves or resizes anything else on the screen.
+- Holding the mouse down on Customise's **LOADOUT** button no longer cuts it to "LOADOU", and no other button cuts its words when pressed, hovered or greyed.
+- The Graphics tab's **FOR YOUR CARD** tag sits above its preset instead of over it.
+- The bots' XP multiplier shows after **OPPONENTS**; Attack / Defend's "attacks first" line no longer pushes the bots down; **PLAY** keeps one width when it becomes **PRACTICE**.
+- The Match screen reads as one screen: the maps in a row across the top, and Mode, Rules, Your team and Bots in columns under them; the modes are short buttons like the rest, the team buttons smaller and **PLAY** narrower.
+- On a 4K screen the menus draw exactly as on a 1080p one, twice the size, instead of smaller with most of the screen empty.
+- Customise's BBs page, the Armory's XP panel, the order wheel and the Dev tab keep their explanations in tooltips; the Graphics tab heads its squares **GPU COST**.
+- Settings says less: the line under Graphics' preset, the squares' key, the render scale's size and Display's F11 / Alt+Enter hint are tooltips now, and the renderer just says **Applies on restart**. The squares explain themselves when you point at them.
+- **Show FPS** puts the figure in the bottom-right corner, where it covers neither the level chip in the menus nor anything in a match.
+- Five saved loadouts with long names fit the Loadout screen: a long name ends in "…" and shows whole when you point at it.
+- Dragging the BB weight no longer makes the Performance panel grow and shrink: what got better and worse is its tooltip. The save folder's path on Save File shows whole, however long.
+- The Armory's starting kit wraps onto a second line instead of running off the right of the screen, and the Loadout's Performance panel no longer runs down onto **CUSTOMISE**.
+
 ### Leaving a match, the score bar and the sight
 - Leaving a match or the range takes you back to the Match page with Play ready, not the title screen. Click AIRSOFT
   for the title.
@@ -469,7 +484,7 @@ Already built and on its way in the next download:
 - The pause menu's rows are 2 px taller.
 
 ### Practice from the Match screen
-- The Match screen offers the Range as a map with a Practice mode. START PRACTICE opens it.
+- The Match screen offers the Range as a map with a Practice mode. PRACTICE opens it.
 - While Practice is picked, Team, Bots and Rules show NOT USED. Their settings are kept, and picking a field again brings back the mode you had.
 - Your last BB's readout names its target and distance, where it landed, or that it flew out ("Aim lower, or turn the hop-up down"). There is no hit marker: steel rings and figures fall.
 - Esc in practice opens a pause menu with a Timed challenge switch, remembered between launches. With it on, shoot the START plate for 3-2-1, GO!, then shows a bar with time and hits, then TIME! with hits, shots, misses and NEW BEST (or NOT KEPT when a developer setting was on). Your best is kept.
