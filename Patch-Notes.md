@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Manual reloads
+- Your replica no longer reloads by itself when its magazine runs dry: a trigger pull only clicks, and a small RELOAD prompt with your Reload key (R unless you rebound it) shows under the crosshair until you reload.
+- Prefer the old way? Settings › Controls › Reload: Automatic reloads on an empty trigger pull, as before. Bots reload just as they did.
+
 ### Hit call and banners
 - When you are hit, "HIT!" and the walk-off line no longer cover the score bar and the clock, even when your hit ends
   the round and LOST or WON shows with it.
