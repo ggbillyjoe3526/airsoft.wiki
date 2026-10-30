@@ -4,7 +4,7 @@
 
 Every version is posted on the
 [Releases page](https://github.com/ggbillyjoe3526/airsoft/releases), with its [Patch Notes](Patch-Notes).
-No download is out yet: the first, **0.1 Dev 1**, is on its way.
+The latest download is **0.1 Dev 1 (2026-10-30)**.
 
 Each release has three downloads, named after the version (here `0.1-dev.1`):
 
