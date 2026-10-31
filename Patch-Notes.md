@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland in the new look
+- Woodland now wears the new art direction: soft stylised light, a bright palette of greens, and clean ground
+  with no floor grid.
+- The truck is violet and the crates are teal, so the cover and the sites read at a glance.
+- The Range loses its floor grid too.
+- Leaf litter on the ground is darker, so logs and fences read clearly against it.
+
 ### A new look, starting with Depot
 - Depot now wears the game's new art direction: clean painted surfaces, a soft stylised light with cool violet shade
   and a warm rim on edges, and a vibrant palette of crimson, violet, yellow, teal, green and cream spread over the hall.
