@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot's props
+- Depot's drums, barrels, sofa and racking are real models now, all free CC0 models by Kenney, recoloured for the game.
+- Teal drums stand four to a pallet, raspberry steel barrels stand in pairs, and the Lounge's sofa faces the hall.
+- The tall racking is lined with stocked shelving: green frames, cartons and boxes over a dark back, so you never see through a rack a BB can't pass.
+- Every prop stands exactly where its old block did, so cover, movement and bot routes are the same as before.
+
 ### Two flags on Depot in Attack / Defend
 - Depot's Attack / Defend has two flagpoles, A on A site and B on B site. The attackers win the round by raising their flag on either one.
 - Each pole works on its own: attackers raise, defenders pull down, and both teams at one pole hold it still. The clock goes into overtime while attackers work either rope.
@@ -40,7 +46,6 @@ Already built and on its way in the next download:
 - Each spawn room opens through two crate chicanes, so nobody can see into a spawn from outside it.
 - Steel drums and plastic barrels are noisy: bump into one and bots hear it.
 - In overtime, bots that flank the flag now find a way round the huts and pillars instead of walking straight in.
-- Props are coming next.
 
 ### Smoke and flash bombs
 - You carry one smoke bomb and one flash bomb each round. Press G to throw smoke and Y to throw a flash (both rebindable in Settings › Controls).
