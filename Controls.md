@@ -32,11 +32,13 @@ so W A S D stays W A S D on any keyboard layout.
 | Hop-up less | **4** or **Page Down** |
 | Hop-up more | **5** or **Page Up** |
 | Scoreboard | **Tab** |
+| Map (hold) | **M** |
 | Squad: follow me | **F** |
 | Squad: hold here | **X** |
 | Squad: regroup | **V** |
 | Squad: order wheel (hold) | **Z** |
 | Squad: ping a spot | **Middle mouse** |
+| Squad: go there | **Mouse 4** |
 | Squad: need a mag | **H** |
 | Throw smoke | **G** |
 | Throw flash | **Y** |

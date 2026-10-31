@@ -6,6 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Full-screen map and Go there
+- Hold M to open a full-screen map of the whole field, north up.
+- The map shows what the minimap shows: you, your team, the flag, your team's pings, and enemies only where your side heard them.
+- The named areas show on the map too.
+- While the map is open, the mouse moves a pointer. A click sends your squad there, and the ping key pings the spot under the pointer.
+- New squad order, Go there: press Mouse 4, pick it from the order wheel (six items now), or click a spot on the map.
+- Your bots walk side by side to the spot, then hold there, looking the way they went.
+- Go there given with your view stops at the first thing you look at. A wall stops it with its foot on your side.
+- The marker reads "Go · 30 m" while they're on the way.
+
 ### Doors on Depot
 - Depot has 15 green hinged doors in its plywood rooms and huts. Some start each round open and some shut, the same every round.
 - Press U (Open / shut door, rebindable in Settings › Controls) by a door to open or shut it. A line under the crosshair says which.
