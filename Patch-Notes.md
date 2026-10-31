@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A new look, starting with Depot
+- Depot now wears the game's new art direction: clean painted surfaces, a soft stylised light with cool violet shade
+  and a warm rim on edges, and a vibrant palette of crimson, violet, yellow, teal, green and cream spread over the hall.
+- The ceiling is lit, its lamps glow, and the racking is steel grey so no one colour takes over.
+- The look is shared: Woodland's props already use its light, and Woodland's ground and trees move onto it next.
+- Settings › Graphics has a new Light effects section: Bounce light, Reflections, Glow and Volumetric haze.
+- Ultra now goes much further: bounce light from the whole field, screen-space reflections, volumetric haze and
+  contact-hardening soft shadows. Low draws none of these and keeps no sun shadows, so it stays fast.
+
 ### Woodland's new look
 - Woodland's tree trunks, spruce thickets, fallen logs, log stacks, teal crates, tyre stacks and the violet truck now replace its grey boxes.
 - You can't walk into a spruce thicket or see through it.
