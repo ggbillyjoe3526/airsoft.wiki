@@ -4,11 +4,11 @@ Every field in Airsoft is built like a real airsoft site: cover to move between,
 and short sightlines, and a spawn and a dead zone at each end. Pick a map on the **Match** screen from its picture
 card.
 
-| Map | Kind | Team sizes | About |
-|---|---|---|---|
-| **[Depot](Maps#depot)** | Field | 5v5 to 6v6 (usual 5v5) | An indoor airsoft hall: three lanes, two dark tunnels. |
-| **[Woodland](Maps#woodland)** | Field | 5v5 to 6v6 (usual 5v5) | A big open wood over a dry stream, by day or night. |
-| **[Range](Maps#range)** | Practice range | solo | Targets 10 to 60 m. No bots, no score. |
+| Map | Kind | Team sizes | Round | About |
+|---|---|---|---|---|
+| **[Depot](Maps#depot)** | Field | 5v5 to 6v6 (usual 5v5) | 2:30 | An indoor airsoft hall: three lanes, two dark tunnels. |
+| **[Woodland](Maps#woodland)** | Field | 5v5 to 6v6 (usual 5v5) | 3:00 | A big open wood over a dry stream, by day or night. |
+| **[Range](Maps#range)** | Practice range | solo | – | Targets 10 to 60 m. No bots, no score. |
 
 **Team sizes** are the players a side the map offers. [Skirmish](Modes#skirmish-and-custom) plays the usual size;
 under Custom rules you pick any size the map offers. Fields are greybox for now: plain blocks and colours, with the
@@ -54,7 +54,7 @@ The minimap names the area you stand in. Depot's areas:
 
 ### Doors
 
-Depot has 15 hinged doors, painted green so they stand out from the plywood. Every round starts with the same doors
+Depot has 15 hinged doors and Woodland's huts 8, painted green so they stand out from the plywood. Every round starts with the same doors
 open and the same ones shut. Press **Open / shut door** (U, [Controls](Controls)) within reach of one to open or shut
 it; a line under the crosshair tells you which.
 
@@ -84,16 +84,18 @@ over the Culvert to the Log stacks and the Sawmill. Attackers start in the west 
   Clearing; the Badger run, a log-lined run through the Knoll between the middle and the south; and the Culvert, the
   stream bed under the road. Crouch to go through; inside you stay down until you're out, and bots crouch through
   too. The stream bed under the North bridge is crouch height as well, a fourth low way along the bed.
-- **The huts:** the Cabin, the two huts of Hut row and the Box on A site have windows and doorways; the Tower is a
-  platform 3.4 m up a stair, the Sawmill an open shed.
+- **The huts:** the Cabin, the two huts of Hut row and the Box on A site have windows and two green [doors](#doors)
+  each. The door facing the other team's end starts each round shut and the one facing your own end open, so a hut
+  is walked into from its own side and opened, loudly, from the other. The Tower is a platform 3.4 m up a stair, the
+  Sawmill an open shed.
 - **Night** is the Time of day setting's (day by default): a low moon, stars and haze, with fires and lanterns at the
   camps, the huts, the Clearing, the Fort, the Sawmill, the Truck bend and the North bridge. Bots see you from about
   40 m in their light, 25 m under the moon and 10 m under the trees ([Bots](Bots#at-night)); by day they see 60 m.
   At night, fit a [weapon torch](Parts-and-Power#lights) and load [glowing BBs](Loadout#customise).
 - Footsteps sound like grass, leaf litter, gravel or boards, and a BB that hits the ground puffs like earth. Owls and
   creaking branches call from the wood.
-- **Attack / Defend** puts a flagpole in the Fort ([Modes](Modes#attack--defend)); in Elimination's overtime the flag
-  stands in the Clearing.
+- **Attack / Defend** puts flag **A** in the Fort and flag **B** at the Sawmill ([Modes](Modes#attack--defend)); in
+  Elimination's overtime the flag stands in the Clearing.
 
 ### Areas
 

@@ -23,8 +23,8 @@ touched, its cloth and ring take that team's colour and the banner says **FLAG T
 ## Attack / Defend
 
 One team attacks, the other defends a flagpole at the defenders' end. The team you pick attacks first, and the sides
-swap at half time; the Match card says who attacks first. Depot has two poles, **A** and **B**, one on each site: the
-attackers win by raising their flag on either, and each pole's flag goes up and down on its own.
+swap at half time; the Match card says who attacks first. Depot and Woodland have two poles, **A** and **B**, one on
+each site: the attackers win by raising their flag on either, and each pole's flag goes up and down on its own.
 
 - **Attackers** win the round by raising their flag: stand at the pole, on the rope, for **5 seconds**.
 - **Defenders** win by holding out until the clock runs out, or by taking out every attacker. Defenders at the pole
@@ -48,14 +48,15 @@ A map needs a flagpole for Attack / Defend; the Match screen says when one hasn'
 
 Under the modes, the **Rules** section picks the rules:
 
-- **Skirmish** is the standard match, shown as chips on the Match card.
+- **Skirmish** is the standard match, shown as chips on the Match card. A map may run longer rounds (the Round
+  column on [Maps](Maps)); a Custom match plays its own round time on any map.
 - **Custom** lets you set every switch yourself. Your Custom setup is saved for next time.
 
 | Rule | Skirmish | Custom |
 |---|---|---|
 | Team size | the map's usual size | the sizes the map offers ([Maps](Maps)) |
 | Rounds to win | first to 5 | first to 3, 5, 7 or 10 |
-| Round time | 2:30 | 1:30 to 5:00, in 30 s steps |
+| Round time | 2:30, or the map's own ([Maps](Maps)) | 1:30 to 5:00, in 30 s steps |
 | Friendly fire | On | On or Off |
 | Ricochets knock you out | Off | On or Off |
 | Ends swap | after round 4 | one round before the win |

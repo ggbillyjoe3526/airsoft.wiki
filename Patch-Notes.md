@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland's huts, flags and round times
+- Woodland's huts (the Cabin, the two huts in the Hut row and the Box) have eight noisy doors.
+- The door facing the other team's end starts each round shut.
+- Attack / Defend on Woodland has two flags: A at the Fort and B at the Sawmill.
+- Skirmish on Woodland now plays 3:00 rounds. Depot stays at 2:30.
+- Custom rules keep their own round time.
+- The wiki's Maps table shows each map's round length.
+
 ### Crouch through Woodland's tunnels
 - Crouched players, bots and eliminated players walking off now fit through Woodland's three low tunnels: the Crawl box, the Badger run and the Culvert.
 - The stream bed under the North bridge is passable while crouched.
