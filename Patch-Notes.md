@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Crouch through Woodland's tunnels
+- Crouched players, bots and eliminated players walking off now fit through Woodland's three low tunnels: the Crawl box, the Badger run and the Culvert.
+- The stream bed under the North bridge is passable while crouched.
+- Inside a tunnel you stay crouched until you are out the other end.
+- Bots crouch before they go into a tunnel.
+- The Badger run's cutting now ramps down at both ends, with no pit and no wall.
+
 ### Woodland rebuilt as an open wood
 - Woodland is rebuilt as a much bigger wood, 176 by 120 metres, with gentle slopes. You play it 5v5 or 6v6.
 - A dry stream runs down the middle, with a bridge in the north and a road over a culvert in the south to cross it.
