@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Doors on Depot
+- Depot has 15 green hinged doors in its plywood rooms and huts. Some start each round open and some shut, the same every round.
+- Press U (Open / shut door, rebindable in Settings › Controls) by a door to open or shut it. A line under the crosshair says which.
+- A shut door stops BBs, bombs, sight and bodies. An open one folds flat against its wall.
+- Doors are loud: the creak and bang carry 20 metres, even through walls, and show on the other team's minimap.
+- A door takes a moment to swing and won't shut on someone standing in the doorway.
+- Bots open shut doors on their way, and so does anyone walking off after a hit.
+
 ### Depot rebuilt as an indoor airsoft hall
 - Depot is a new map: a 108 by 72 metre hall under one roof, much bigger than the old yard. You play it 5v5 or 6v6.
 - Three lanes bend from end to end between plywood rooms and racking: the Shoot House and the Lounge in the north, the open Chrono hall in the middle, and the Huts and the Box yard in the south.
@@ -16,7 +24,7 @@ Already built and on its way in the next download:
 - Each spawn room opens through two crate chicanes, so nobody can see into a spawn from outside it.
 - Steel drums and plastic barrels are noisy: bump into one and bots hear it.
 - In overtime, bots that flank the flag now find a way round the huts and pillars instead of walking straight in.
-- Doors, a second flag for Attack / Defend and props are coming next.
+- A second flag for Attack / Defend and props are coming next.
 
 ### Smoke and flash bombs
 - You carry one smoke bomb and one flash bomb each round. Press G to throw smoke and Y to throw a flash (both rebindable in Settings › Controls).
