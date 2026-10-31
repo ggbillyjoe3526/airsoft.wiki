@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland's new look
+- Woodland's tree trunks, spruce thickets, fallen logs, log stacks, teal crates, tyre stacks and the violet truck now replace its grey boxes.
+- You can't walk into a spruce thicket or see through it.
+- Each prop still stops BBs and bodies at its block, so a round trunk can catch a BB a little wide of the bark.
+- The Match page's Woodland card shows the new look.
+
 ### Woodland's huts, flags and round times
 - Woodland's huts (the Cabin, the two huts in the Hut row and the Box) have eight noisy doors.
 - The door facing the other team's end starts each round shut.
