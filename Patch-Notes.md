@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bot teammates ask for you
+- Your bot teammates now ask for you when they need you, with a callout you hear and a marker you can follow.
+- "Need help" puts a HELP marker where the bot is when it is fighting two or more enemies, or defending the flag pole as the other team starts raising it.
+- "Go round" puts a GO marker to one side of an enemy, on your side, when the bot has been trading looks with that one enemy for a while.
+- "Cover me" puts a COVER marker on the pole when your team starts raising the flag in Attack / Defend.
+- They only ask while you are in play and more than 15 m away, at most once every 30 seconds and three times a round.
+- Only your team asks, and asking never changes how the bots play.
+
 ### A more detailed full-screen map
 - The hold-M map now fills the screen, with a key to its marks down the right.
 - The header says what your side must do this round: attack A or B, defend them, or knock out the other team.
@@ -53,7 +61,7 @@ Already built and on its way in the next download:
 - On the Match screen, the Day / Night row has more room under Ricochets and Friendly fire.
 
 ### Go there goes quiet, and bots see through glass
-- Your teammates give up a Go there spot after 30 seconds with no enemy seen, heard or fought within 30 m, and go back to the team plan.
+- Your teammates give up a Go there spot after 30 seconds with no enemy in sight and nothing heard or fought within 30 m, then go back to the team plan.
 - When that happens, the order wheel says "All quiet: back to the team plan".
 - Sending the squad to the same spot again restarts the wait. Hold here never lapses.
 - Bots see you through the glass in The Street's House windows and bus shelter, just as you can, and no longer treat glass as cover.
