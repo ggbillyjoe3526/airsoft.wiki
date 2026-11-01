@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### See-through railings
+- The Street's waist-high metal railings are real bars now, so you can see through them.
+- BBs fly through the gaps and only stop or ping off when they hit a bar or rail, so about three shots in four get through.
+- A railing is no longer cover: bots see you through railings and will shoot through them, but never pick one to hide behind.
+- You still can't walk through a railing, or throw a smoke or flash through one.
+- The tall wooden garden fences stay solid.
+
 ### Performance and sound fixes
 - Later matches load a little faster: the night sky, dust, light pools, torch beams and Woodland grass and air are now set up once per run of the game.
 - The crosshair is redrawn only when it changes, not every frame, for slightly smoother play on slower computers.
