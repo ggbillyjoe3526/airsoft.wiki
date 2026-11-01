@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Performance and sound fixes
+- Later matches load a little faster: the night sky, dust, light pools, torch beams and Woodland grass and air are now set up once per run of the game.
+- The crosshair is redrawn only when it changes, not every frame, for slightly smoother play on slower computers.
+- A BB hitting a thin wall now sounds muffled when you are on the other side of it, instead of sounding as if it hit your side.
+
 ### Menu and save fixes
 - The end-of-match XP card now says what set its difficulty multiplier: the bots, your teammates or Custom rules.
 - On the crash screen, Tab moves between the note, the buttons, the report and Copy instead of typing a tab into the note.
