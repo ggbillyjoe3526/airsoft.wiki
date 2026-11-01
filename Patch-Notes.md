@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### The Street is dressed
+- On The Street, parked cars, vans and box lorries are now proper models, painted in the street's own colours, never a team colour.
+- Bins, skips, street lamps and trees now fill The Street.
+- The House has settees, a dining table, kitchen units and a fridge.
+- Each new model fills the same space as the block it replaces, so what you see is what stops a BB.
+- Railings, fences, hedges, kiosks, the bus shelter and the roadworks are still plain coloured blocks.
+
 ### The Street
 - A third map, The Street: a terraced street, 104 by 162 m, by day or night, 5v5 or 6v6, with 3-minute rounds.
 - Defenders start on the railway embankment to the north, attackers on the Bottom street to the south.
@@ -17,7 +24,6 @@ Already built and on its way in the next download:
 - Flag B sits on car park B's island.
 - Railings and window sills are 1 m high, too high to vault.
 - Every street lamp lights a pool of light at night.
-- For now, cars, bins, trees, railings and lamps are plain coloured blocks.
 
 ### Woodland in the new look
 - Woodland now wears the new art direction: soft stylised light, a bright palette of greens, and clean ground
