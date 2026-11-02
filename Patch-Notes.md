@@ -6,6 +6,24 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A new look for the Armory
+- A level panel shows your LEVEL number and XP lines, with a note on how XP is earned.
+- A row of dots runs from KIT to the top level. Click a dot to jump to that level.
+- Four level cards start at your level. The next level has a teal edge, and locked levels are dimmed.
+- Hover an item on a card to see what it does.
+- Use the arrows to browse the level cards.
+
+### Settings in the new look
+- The page title is SETTINGS, in the pause menu's Settings too.
+- The Settings tabs are a row of rounded buttons, and the open tab is white.
+- Each row of choices is one dark bar, and the picked choice shows as a white pill.
+- The same choice bars now appear on Match's Custom rules, Customise's view buttons and Glowing BBs.
+
+### A cleaner HUD
+- Your smoke and flash bombs show as icons with how many are left; the one in your hand is larger, and a bomb you have none of dims.
+- The replica panel is a rounded panel with your replica's name beside its fire modes.
+- The score is one rounded bar, and each hit feed line is a rounded pill.
+
 ### Turn the replica in Customise
 - The replica stands on a turntable. Drag with either mouse button to turn and tilt it, scroll to zoom, or pick 3/4, Left, Right or Top.
 - R puts the view back to 3/4.
