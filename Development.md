@@ -75,6 +75,7 @@ even greyed out, and becomes public when its tag changes after a playtest. Today
 | **M130 Spring** | Power source | – |
 | **M140 Spring** | Power source | – |
 | **M150 Spring** | Power source | – |
+| **Variable Scope** | Optic | – |
 
 ## Versions and releases
 

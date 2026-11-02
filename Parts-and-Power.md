@@ -33,10 +33,10 @@ An optic on the top rail. With one fitted the iron sights fold down and aiming l
 dot on clear glass, with the view open round it. The 2x scope magnifies only inside its glass: the view round it
 stays as it is, with nothing dark round the edge.
 
-|  | Fits | Unlocks | Zoom | Raise time | In the glass |
-|---|---|---|---|---|---|
-| **Red Dot** | AEG Rifle | level 1 | ×1.25 | – | no |
-| **2x Scope** | AEG Rifle | level 5 | ×2 | ×1.6 | yes |
+|  | Fits | Unlocks | Zoom | Raise time | In the glass | Zoom to |
+|---|---|---|---|---|---|---|
+| **Red Dot** | AEG Rifle | level 1 | ×1.25 | – | no | ×1.25 |
+| **2x Scope** | AEG Rifle | level 5 | ×2 | ×1.6 | yes | ×2 |
 
 - **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye.
 
