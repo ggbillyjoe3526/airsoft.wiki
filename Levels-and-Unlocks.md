@@ -13,9 +13,8 @@ there are no microtransactions, loot boxes or paid advantages.
 | **2** | 300 | 400 | Vertical Grip, Red Laser |
 | **3** | 400 | 800 | Hi-Cap Magazine, Extended Magazine |
 | **4** | 500 | 1300 | Silencer |
-| **5** | 600 | 1900 | Red Gas, Tight-Bore Barrel |
-| **6** | 700 | 2600 | Angled Grip, Low-Cap Magazine |
-| **7** | 800 | 3400 | 2x Scope |
+| **5** | 600 | 1900 | Tight-Bore Barrel, 2x Scope |
+| **6** | 700 | 2600 | Angled Grip, Low-Cap Magazine, Red Gas |
 | **8** | 900 | 4300 | 11.1 V LiPo Battery |
 | **9** | 1000 | 5300 | Long Barrel, Black Gas |
 | **10** | 1200 | 6500 | Cyber Pistol |

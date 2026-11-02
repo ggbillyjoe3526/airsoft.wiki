@@ -69,7 +69,12 @@ intentions, Time of day or Disable levelling changed, or on dev content, stays o
 Every map and item is tagged public or dev in the data tables. Dev content is invisible with the switch off, not
 even greyed out, and becomes public when its tag changes after a playtest. Today the switch shows:
 
-_Nothing is dev content today._
+| Content | Kind | About |
+|---|---|---|
+| **Sniper Rifle** | Replica | – |
+| **M130 Spring** | Power source | – |
+| **M140 Spring** | Power source | – |
+| **M150 Spring** | Power source | – |
 
 ## Versions and releases
 

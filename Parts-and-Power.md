@@ -24,7 +24,7 @@ and a stronger gas kicks harder too. Energy still stops at the [site limit](Repl
 | **Standard Battery** | AEG Rifle (battery) | from the start | – | – | – |
 | **11.1 V LiPo Battery** | AEG Rifle (battery) | level 8 | – | +15 % | – |
 | **Green Gas** | GBB Pistol (gas) | from the start | – | – | – |
-| **Red Gas** | GBB Pistol (gas) | level 5 | +10 % | – | +10 % |
+| **Red Gas** | GBB Pistol (gas) | level 6 | +10 % | – | +10 % |
 | **Black Gas** | GBB Pistol (gas) | level 9 | +20 % | – | +20 % |
 
 ## Optics
@@ -36,7 +36,7 @@ stays as it is, with nothing dark round the edge.
 |  | Fits | Unlocks | Zoom | Raise time | In the glass |
 |---|---|---|---|---|---|
 | **Red Dot** | AEG Rifle | level 1 | ×1.25 | – | no |
-| **2x Scope** | AEG Rifle | level 7 | ×2 | ×1.6 | yes |
+| **2x Scope** | AEG Rifle | level 5 | ×2 | ×1.6 | yes |
 
 - **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye.
 
