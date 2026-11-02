@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot starts on single shots
+- On Depot, the AEG Rifle and Cyber Pistol now start each round on single shots, so full auto is no longer the first setting indoors.
+- Switching to auto during a round still works as before.
+- Bots on Depot fire single shots too. Now and then a bot switches to full auto, but only at someone out in the open down a long sight line.
+- Other maps are unchanged.
+
 ### New menu look
 - The menus sit on frosted-glass panels over a blurred view of the field you picked.
 - One teal accent now runs through the menus. Headings are in condensed capitals; numbers stay in the plain face.

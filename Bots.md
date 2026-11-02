@@ -94,7 +94,7 @@ kits that suit it.
 | **Pointman** | AEG Rifle with Red Dot, Angled Grip | GBB Pistol with Red Laser, Extended Magazine, Red Gas | 15 % | 18 % | 23 % |
 | **Cyber** | Cyber Pistol as it comes | GBB Pistol with Red Laser | 0 % | 2 % | 2 % |
 
-Your teammates carry the AEG Rifle and the GBB Pistol as they come. Bots fire full auto wherever their replica has it.
+Your teammates carry the AEG Rifle and the GBB Pistol as they come. Bots fire full auto wherever their replica has it, except on an indoor field (Depot, [no full auto indoors](Maps#depot)): there they fire single shots and only now and then switch to full auto, at someone out in the open down a long sight line.
 
 ## Bots in Attack / Defend
 

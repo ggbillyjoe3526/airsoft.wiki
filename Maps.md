@@ -4,12 +4,12 @@ Every field in Airsoft is built like a real airsoft site: cover to move between,
 and short sightlines, and a spawn and a dead zone at each end. Pick a map on the **Match** screen from its picture
 card.
 
-| Map | Kind | Team sizes | Round | About |
-|---|---|---|---|---|
-| **[Depot](Maps#depot)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | An indoor airsoft hall: three lanes, two dark tunnels. |
-| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | A big open wood over a dry stream, by day or night. |
-| **[The Street](Maps#the-street)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | A terraced street: front gardens, a back lane, a house to take. |
-| **[Range](Maps#range)** | Practice range | solo | – | Targets 10 to 60 m. No bots, no score. |
+| Map | Kind | Team sizes | Round | Selectors start on | About |
+|---|---|---|---|---|---|
+| **[Depot](Maps#depot)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | Semi (no full auto) | An indoor airsoft hall: three lanes, two dark tunnels. |
+| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | As they come | A big open wood over a dry stream, by day or night. |
+| **[The Street](Maps#the-street)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | As they come | A terraced street: front gardens, a back lane, a house to take. |
+| **[Range](Maps#range)** | Practice range | solo | – | As they come | Targets 10 to 60 m. No bots, no score. |
 
 **Team sizes** are the players a side the map offers. [Skirmish](Modes#skirmish-and-custom) plays the usual size,
 6v6 on every field; under Custom rules you pick any size the map offers, 5v5 to 8v8. Fewer players make a slower,
@@ -29,6 +29,9 @@ end and Beta in the west in Elimination, and the teams swap ends at half time.
 - **Links** join the lanes: open cuts and galleries, two tight alleys, and two **tunnels**, one in each half. The
   tunnels are unlit and bend twice: dark, but never pitch black.
 - **The roof:** a violet ceiling on crimson trusses, with rows of glowing lamps. A BB fired up stops at the ceiling.
+- **No full auto indoors:** as at a real indoor site, every replica that can fire full auto starts each round on
+  single shots here, bots' too. Press **B** to switch to auto during the round if you want it. Bots switch only now
+  and then, at someone out in the open down one of Depot's long sight lines.
 - **Long sight lines** down the Chrono hall and the yards: bots on Depot see 55 metres, further than on other fields.
 - **The Box** sits in the Box yard: a roofed container you can fight inside, and container rows with ports guard
   B site.
