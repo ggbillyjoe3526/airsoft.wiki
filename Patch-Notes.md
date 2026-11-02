@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Railings follow-up
+- The Street's metal railings no longer muffle sound: footsteps, shots and BB hits behind them sound open.
+- A ping or a Hold order aimed through a railing lands on the ground beyond it.
+- Bots treat railings as see-through when holding angles, checking corners, picking crossfire and cover spots, and
+  deciding whether to flash a spot.
+
 ### See-through railings
 - The Street's waist-high metal railings are real bars now, so you can see through them.
 - BBs fly through the gaps and only stop or ping off when they hit a bar or rail, so about three shots in four get through.
