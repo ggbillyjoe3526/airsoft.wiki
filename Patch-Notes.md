@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots
+- A BB that lands by a bot, or hits its teammate close to it, gives the shooter away: for a few seconds the bot can see
+  them out to 70 m, so a long shot from beyond its sight no longer goes unanswered.
+
+### Maps
+- The Street: wheelie bins put out halfway down the Path's long straight give attackers somewhere to stop on it.
+
 ### Fixes
 - With Settings open from the pause menu, Tab no longer reaches Resume or Quit Match hidden under them.
 - The pause menu's Loadout key shows a key you just rebound in its Settings.
@@ -356,6 +363,8 @@ Already built and on its way in the next download:
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
 #### Sniper Rifle
+- Sniper bots see further through a raised scope, aim steadier through it, and wait for their aim to settle before
+  their one shot.
 - A Practice challenge run with dev gear, such as the Sniper Rifle or the Variable Scope, is no longer kept as a best.
 - After a Sniper Rifle shot, the pistol you switch to fires as soon as it is up; the bolt keeps cycling on the sling,
   and switching back never skips it.
