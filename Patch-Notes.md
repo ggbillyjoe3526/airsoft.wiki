@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### HUD
+- The magazine boxes now sit at the left of the replica panel, in line with your replica's name.
+- HUD opacity (Settings › HUD) now fades the ammo and bomb panel and the minimap, words included, and nothing else. It goes down to 20 %.
+
 ### Fixes
 - Aimed through a scope, the mouse turn now follows the scope's own zoom, so the view no longer swings too fast.
 - The replica panel in the bottom right no longer jumps when a note and the bomb row show together.
