@@ -6,6 +6,21 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Fixes
+- Aimed through a scope, the mouse turn now follows the scope's own zoom, so the view no longer swings too fast.
+- The replica panel in the bottom right no longer jumps when a note and the bomb row show together.
+- The HUD preview in Settings › HUD fits at 150 % and shows one of each bomb, not blank icons.
+- Choice tracks in Match › Custom rules and Time of day now stop at their buttons, not across the whole row.
+- The Armory's NEXT card points to the next level with something to show, not an empty one.
+- A notice waiting for your answer, such as the graphics question after a crash, keeps the keyboard: Enter can't start
+  a match past it.
+- Under Settings, a waiting notice steps aside so you can reach BACK, and comes back when you leave Settings.
+- Fire rates on the Loadout card and performance sheet show decimals where they have them; the Energy and Zoom bars
+  reach further, so stronger power sources and scopes read apart.
+- Indoors, a bot that chose full auto at someone in the open can choose it again when they step back into the open
+  after a moment out of sight, and never fires as it changes mode.
+- Bot teammates following you no longer put their replica away when you take a bomb in hand.
+
 ### A new look for the Armory
 - A level panel shows your LEVEL number and XP lines, with a note on how XP is earned.
 - A row of dots runs from KIT to the top level. Click a dot to jump to that level.
@@ -327,6 +342,22 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Fixes
+- Turning Dev content on or off in Settings now updates the Loadout page straight away.
+
+#### Sniper Rifle
+- After a Sniper Rifle shot, the pistol you switch to fires as soon as it is up; the bolt keeps cycling on the sling,
+  and switching back never skips it.
+- A click once the bolt handle is home fires as the cycle ends instead of being lost; a double click still fires once.
+- The rifle's rate reads 0.8 BBs/s (0.76 and 0.73 with the stronger springs), not 1.
+- A new spring-powered Sniper Rifle, like the AEG Rifle with a longer barrel.
+- Single shot: you cock it after every shot, and hear the handle drawn back and snapped home.
+- It comes with the 2x Scope fitted. Take it off or swap it in Customise.
+- It shoots further and flatter than the AEG Rifle, but from the hip its BBs spread wide until the sight is up.
+- Three springs unlock like the gases: M130 Spring (as it comes), M140 Spring and M150 Spring for more power, cocking a little slower.
+- The Sniper Rifle and the M130 Spring unlock at level 5, the M140 Spring at level 7 and the M150 Spring at level 9.
+- Bots can carry it in a Sniper kit and raise the scope to fight.
+
 #### Variable Scope
 - A new Variable Scope: the 2x Scope, a little longer, with a zoom ring. It fits the AEG Rifle and the Sniper Rifle.
 - Aim through it and the mouse wheel zooms from 2× to 6×, one step a notch. Wheel up zooms in.
@@ -335,15 +366,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - It is a little slower to raise than the 2x Scope.
 - It unlocks at level 8.
 - It only shows with Settings › Dev › Dev content on, until it goes public.
-
-#### Sniper Rifle
-- A new spring-powered Sniper Rifle, like the AEG Rifle with a longer barrel.
-- Single shot: you cock it after every shot, and hear the handle drawn back and snapped home.
-- It comes with the 2x Scope fitted. Take it off or swap it in Customise.
-- It shoots further and flatter than the AEG Rifle, but from the hip its BBs spread wide until the sight is up.
-- Three springs unlock like the gases: M130 Spring (as it comes), M140 Spring and M150 Spring for more power, cocking a little slower.
-- The Sniper Rifle and the M130 Spring unlock at level 5, the M140 Spring at level 7 and the M150 Spring at level 9.
-- Bots can carry it in a Sniper kit and raise the scope to fight.
 
 ## 0.1 Dev 1 (2026-10-30)
 
