@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Fixes
+- With Settings open from the pause menu, Tab no longer reaches Resume or Quit Match hidden under them.
+- The pause menu's Loadout key shows a key you just rebound in its Settings.
+- With QUIT GAME? asking, the Loadout page's number keys no longer switch your loadout behind it.
+- Going from Settings to the Armory by the side rail leaves the keyboard somewhere to start from.
+- The crosshair no longer flares wide as a scope comes up or goes down.
+- Need a Mag says "Nobody near has a spare mag that fits" when nobody can help, which is true whether teammates are out
+  of spares or carry mags for another replica.
+
 ### HUD
 - The magazine boxes now sit at the left of the replica panel, in line with your replica's name.
 - HUD opacity (Settings › HUD) now fades the ammo and bomb panel and the minimap, words included, and nothing else. It goes down to 20 %.
@@ -346,10 +355,8 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
-#### Fixes
-- Turning Dev content on or off in Settings now updates the Loadout page straight away.
-
 #### Sniper Rifle
+- A Practice challenge run with dev gear, such as the Sniper Rifle or the Variable Scope, is no longer kept as a best.
 - After a Sniper Rifle shot, the pistol you switch to fires as soon as it is up; the bolt keeps cycling on the sling,
   and switching back never skips it.
 - A click once the bolt handle is home fires as the cycle ends instead of being lost; a double click still fires once.
@@ -361,6 +368,9 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Three springs unlock like the gases: M130 Spring (as it comes), M140 Spring and M150 Spring for more power, cocking a little slower.
 - The Sniper Rifle and the M130 Spring unlock at level 5, the M140 Spring at level 7 and the M150 Spring at level 9.
 - Bots can carry it in a Sniper kit and raise the scope to fight.
+
+#### Fixes
+- Turning Dev content on or off in Settings now updates the Loadout page straight away.
 
 #### Variable Scope
 - A new Variable Scope: the 2x Scope, a little longer, with a zoom ring. It fits the AEG Rifle and the Sniper Rifle.
