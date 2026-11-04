@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A bit more motor on the Cyber Pistol
+- The Cyber Pistol's shot has a little more of its motor whirr, with a faint electric-motor whine under it.
+
 ### Hits land where the figure is
 - A BB now counts where it meets the figure you see, in every pose: standing, crouched, crouch-walking, running, leaning, vaulting, and aiming up or down.
 - Before, up to a third of BBs that visibly struck a crouched, running or vaulting player flew on through them, and some just beside a figure counted.
