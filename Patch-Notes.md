@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A more detailed AEG Rifle
+- The AEG Rifle is a new, more detailed model, built from the owner's photos: a short carbine with a quad-rail handguard, an A-frame front sight, a flip-up rear sight, a raked grip, an adjustable stock and a curved magazine.
+- It is about 67 cm long with the stock in, shorter than before, with a shorter magazine (its stats are unchanged).
+- With an optic fitted, its iron sights come off, so they never block the view.
+- Long barrels, the silencer and the torch fit the new AEG Rifle.
+
 ### More recorded sounds: whistle, steps and flag rope
 - The referee's whistle is now a real recording, with short and long blasts.
 - Footsteps on metal and grass are now recorded.
@@ -432,6 +438,9 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### A more detailed AEG Rifle
+- The Sniper Rifle is rebuilt from the new AEG Rifle and keeps its old length.
 
 #### Sniper Rifle
 - Sniper bots see further through a raised scope, aim steadier through it, and wait for their aim to settle before
