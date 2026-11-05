@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Power source pictures
+- The Standard Battery, the 11.1 V LiPo, the gas bottles and the springs have new, detailed models in the menus, made from real airsoft kit.
+- The gas bottle is a tall can with a ribbed screw cap; its cap and shoulder are the gas's colour (Green, Red or Black Gas).
+- The springs are painted rifle springs, tightly wound at one end, in each spring's colour.
+
 ### AEG Rifle fixes
 - The AEG Rifle's trigger faces the right way and sits in the middle of its guard.
 - Its charging handle is bigger, sits higher behind the receiver and slides back over the stock when you inspect the rifle.
