@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A more detailed GBB Pistol
+- The GBB Pistol is a new, more detailed model, built from the owner's photos: a compact striker pistol with a squared slide, a railed dust cover, a raked grip with stippled panels and finger grooves, and a thumb rest.
+- Its sights sit a little lower on the slide, as in the photos; its stats are unchanged.
+- The laser, torch, silencer and extended magazine fit the new pistol.
+
 ### A more detailed AEG Rifle
 - The AEG Rifle is a new, more detailed model, built from the owner's photos: a short carbine with a quad-rail handguard, an A-frame front sight, a flip-up rear sight, a raked grip, an adjustable stock and a curved magazine.
 - It is about 67 cm long with the stock in, shorter than before, with a shorter magazine (its stats are unchanged).
