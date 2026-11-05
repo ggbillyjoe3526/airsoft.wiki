@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots wear new head gear
+- Bots wear new head gear modelled on real kit: a high-cut helmet, a full-cut helmet, a coyote cap or an olive boonie.
+- Helmets and caps keep their team patch.
+- Masks, goggles and glasses sit with the gear, and their lenses are clear with a slight tint, so a bot's eyes show.
+
 ### Smoke and flash bombs you can see
 - The smoke bomb is a grey canister with a green stripe, a black head with a notched lever down its side and a pull ring.
 - The flash bomb is a slim olive tube with a violet band round its top and a pull ring hanging from the rim.
