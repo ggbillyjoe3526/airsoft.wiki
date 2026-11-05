@@ -6,6 +6,17 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### New attachment models
+- The red dot is now a compact closed sight on a low riser.
+- The 2x scope is a magnifier on a hinged mount.
+- The short vertical grip has a flared top and stippled sides.
+- The angled handstop sweeps forward and has serrations.
+- The rifles' silencer is a long black tube.
+- The GBB Pistol's silencer is short and stout, with a knurled collar.
+- The GBB Pistol's red laser is knurled and sits in a rail block.
+- The weapon torch is a compact pistol light with a polished reflector and an LED. It fits the GBB Pistol, the Cyber Pistol and the AEG's right-side rail.
+- Aiming the red dot holds the replica a little further from your eye, so the smaller window shows in full.
+
 ### A more detailed Cyber Pistol
 - The Cyber Pistol is a new, more detailed model with the same shape and colours as before: a front block with teeth along its foot and glowing slashes, a muzzle block with the barrel standing out of it, a slide with a glowing pink core behind bars on its sides and top, a rear block with a hex plate and a finned cap, an angular trigger guard, a fire-mode slider with three lights, and a ribbed power cell showing through the grip.
 - Its stats, sights, sounds and torch are unchanged.
