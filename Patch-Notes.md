@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots throw bombs overhand
+- It pulls the pin with its left hand, swings its arm back by its head, then brings the bomb over beside its head, elbow leading, and lets it go out ahead.
+- It follows through with the arm before its replica comes back up.
+- Before, a bot's arms hung at its sides and the bomb appeared in the air at its eyes.
+- Your own view is unchanged for now: the bomb shows without arms until the first-person arms arrive.
+
 ### Bots wear new head gear
 - Bots wear new head gear modelled on real kit: a high-cut helmet, a full-cut helmet, a coyote cap or an olive boonie.
 - Helmets and caps keep their team patch.
