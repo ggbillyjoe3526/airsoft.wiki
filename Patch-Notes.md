@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Round BBs
+- BBs in flight, white and glowing, are now drawn as proper round BBs instead of rough eight-sided balls.
+- Up close, a BB leaving your muzzle now looks round.
+- How BBs fly, their size, colours and trails are unchanged.
+- Tracers are still the Glowing BBs option, now the same round model in a glowing colour.
+
 ### Power source pictures
 - The Standard Battery, the 11.1 V LiPo, the gas bottles and the springs have new, detailed models in the menus, made from real airsoft kit.
 - The gas bottle is a tall can with a ribbed screw cap; its cap and shoulder are the gas's colour (Green, Red or Black Gas).
