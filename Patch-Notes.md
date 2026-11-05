@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bug fixes (before 0.1 Dev 2)
+- Closing the Switch Replica list with the keyboard puts you back on Switch Replica, and Tab or the arrows can no
+  longer reach the buttons hidden behind the list.
+- Standing on a roof right beside a flag pole no longer raises or lowers its flag: you have to be at its foot.
+- The game is a little smaller: a few sounds it never played are gone.
+
 ### Running figures
 - Players' and bots' figures run, walk, sprint, strafe, back-pedal and crouch-walk with new animations: feet plant on
   the ground without sliding, roll heel to toe, and keep pace with the speed they move at instead of skating.
