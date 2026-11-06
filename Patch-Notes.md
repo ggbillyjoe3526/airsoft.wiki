@@ -6,9 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Your arms throw the bomb
+- Your left hand now comes up and pulls the pin out of a smoke or flash before you throw it, taking the pin and ring away with it.
+- Your right arm swings the bomb back, over the top and out ahead as you throw, then the hand opens and follows through out of view.
+- The throw takes the same time as before.
+
 ### Your arms hold the smoke and flash bombs
 - Taking a smoke or flash in hand now shows your gloved right hand closed round it, the lever under the palm, instead of the bomb floating on its own.
-- Each bomb has its own grip, fitted to its model. Your hand comes up with it as your replica goes down, lifts it as you pull the pin, and goes back down empty once it is thrown.
+- Each bomb has its own grip, fitted to its model. Your hand comes up with it as your replica goes down, and goes back down with it if you put it back.
 - The bomb sits a little nearer and higher in the view than before, so it shows above the bottom edge.
 
 ### First-person arms
