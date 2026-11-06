@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Your hand works the Sniper Rifle's bolt
+- After each Sniper Rifle shot your right hand takes the bolt's knob, draws it back and pushes it home, then returns to the grip.
+- The GBB Pistol's trigger finger now rests nearly straight on the trigger.
+
 ### Your arms throw the bomb
 - Your left hand now comes up and pulls the pin out of a smoke or flash before you throw it, taking the pin and ring away with it.
 - Your right arm swings the bomb back, over the top and out ahead as you throw, then the hand opens and follows through out of view.
