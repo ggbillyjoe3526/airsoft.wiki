@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots have real faces behind their goggles
+- Through a bot's clear lenses you now see modelled eyes: eyeballs, eyelids, brows and the bridge of the nose, framed
+  by the balaclava's rolled eye opening, in place of a flat painted strip.
+- Bots wear one of four looks, each with its own skin tone and eye colour, so teammates under the same helmet look
+  different.
+
 ### Inspect your replica
 - Press Y (rebindable in Settings › Controls) to turn your replica side on and look it over.
 - An AEG's charging handle draws back, its dust cover opens and the hop-up dial turns.
