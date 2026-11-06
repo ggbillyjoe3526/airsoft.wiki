@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Detailed magazines
+- The Hi-Cap and Low-Cap magazines for the AEG Rifle are new, detailed models, built from the rifle's standard magazine: the Hi-Cap is about a third longer, with a knurled winding wheel under its base plate.
+- The Low-Cap is shorter than the standard magazine.
+- The Extended magazine for the GBB Pistol is new and detailed: it sticks out 3.5 cm below the grip, with holes down its back and a base pad in the pistol's frame colour.
+
 ### Grenade sounds
 - The smoke and flash bombs now sound like the owner's recordings: the ring pull rings out, a bomb lands with a whole
   tin can clattering and rattling (not just its first knock), the pin is a clean click instead of hiss, a smoke bomb hisses as it goes off without the deep

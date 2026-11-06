@@ -74,6 +74,8 @@ magazine holds and **Carried** adds magazines to the replica's own (you always c
 | **Low-Cap Magazine** | AEG Rifle | level 6 | ×0.5 | +2 | ×0.75 | ×0.9 | no |
 | **Extended Magazine** | GBB Pistol | level 3 | ×1.5 | – | – | ×1.35 | no |
 
+- **Looks:** each is its replica's own magazine at another length. The hi-cap is a third longer, with a winding wheel
+  under its base; the low-cap is short; the pistol's extended magazine sticks out below the grip, holes down its back.
 - **Rattles:** the loose BBs in a hi-cap rattle as you move, so bots close by hear you even walking.
 - The hi-cap carries as many BBs in all in fewer, rattling changes; the low-cap carries fewer BBs in all for a quick
   change and draw. The pistol's extended magazine holds half as many again, for a slower draw.
