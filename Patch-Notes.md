@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bug fixes from the second bug pass
+- Holding the trigger after the pull that throws a bomb in hand no longer fires your replica when it comes back up; let go and pull again.
+- Your torch comes back on when you put a bomb in hand back with a replica key or a reload.
+- The Loadout page's carried cards show your own keys for Primary and Secondary when you rebind them.
+
 ### Bots' hands on their replicas
 - Bots now hold their replicas the way your own first-person hands do: the right hand high on the grip, fingers wrapped round it, index finger on the trigger and thumb along the grip's left side.
 - Bots hold a pistol in one hand, as you do.
