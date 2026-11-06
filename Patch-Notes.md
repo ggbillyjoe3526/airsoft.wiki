@@ -6,6 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Cyber Pistol resized
+- The Cyber Pistol is now the same size as the GBB Pistol: shorter, slimmer and lower, with a shorter grip, so it sits in your hand like the GBB.
+- Its trigger sits nearer the grip, so your finger reaches it about as easily as the GBB's, and its trigger guard is shorter.
+- Its iron sights show when you aim: the front sight and its glowing dot sit in the rear notch with light either side.
+- It keeps its own look: the white slab, glowing slashes, pink core, finned rear cap and fire-mode lights.
+
+### Knee and elbow pads
+- Players and bots wear new black knee and elbow pads: a hard shell with vents and rivets over a padded cushion, held on by two elastic straps with triangle buckles.
+- The pads stay rigid when a player crouches or kneels, as real hard-shell pads do.
+
 ### Detailed magazines
 - The Hi-Cap and Low-Cap magazines for the AEG Rifle are new, detailed models, built from the rifle's standard magazine: the Hi-Cap is about a third longer, with a knurled winding wheel under its base plate.
 - The Low-Cap is shorter than the standard magazine.
