@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### First-person arms
+- You now see your own arms in dark olive gloves and sleeves holding the replica in your hands: both hands on the AEG Rifle, the right hand on the GBB Pistol and the Cyber Pistol.
+- The arms follow the replica as it sways, kicks, reloads and drops.
+- Pistols sit higher and nearer the middle of the screen at the hip, your hand and wrist in view, and come a little closer when you aim.
+
 ### Sharper attachments
 - Every attachment has more detail: smoother curves, softer edges, and finer knurling, stippling and ribs.
 - The red dot, both scopes, both grips, the silencers, the laser and the weapon torch all got the new detail.
