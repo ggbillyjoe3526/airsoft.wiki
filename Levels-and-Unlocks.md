@@ -13,10 +13,11 @@ there are no microtransactions, loot boxes or paid advantages.
 | **2** | 300 | 400 | Vertical Grip, Red Laser |
 | **3** | 400 | 800 | Hi-Cap Magazine, Extended Magazine |
 | **4** | 500 | 1300 | Silencer |
-| **5** | 600 | 1900 | Tight-Bore Barrel, 2x Scope |
+| **5** | 600 | 1900 | Tight-Bore Barrel, Sniper Rifle, M130 Spring, 2x Scope |
 | **6** | 700 | 2600 | Angled Grip, Low-Cap Magazine, Red Gas |
-| **8** | 900 | 4300 | 11.1 V LiPo Battery |
-| **9** | 1000 | 5300 | Long Barrel, Black Gas |
+| **7** | 800 | 3400 | M140 Spring |
+| **8** | 900 | 4300 | 11.1 V LiPo Battery, Variable Scope |
+| **9** | 1000 | 5300 | Long Barrel, Black Gas, M150 Spring |
 | **10** | 1200 | 6500 | Cyber Pistol |
 
 Locked items stay listed in the [Loadout](Loadout), greyed out with **LEVEL n**, so you can see what's coming. The

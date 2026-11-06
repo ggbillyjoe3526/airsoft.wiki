@@ -17,7 +17,8 @@ A replica with no parts plays exactly as it comes, and bots on the other team ca
 ## Power sources
 
 What drives the replica. A **battery** sets an electric replica's rate of fire; **gas** sets a gas replica's energy,
-and a stronger gas kicks harder too. Energy still stops at the [site limit](Replicas#site-limits).
+and a stronger gas kicks harder too. A **spring** sets the Sniper Rifle's energy: a stronger one
+shoots and kicks harder and cycles a little slower. Energy still stops at the [site limit](Replicas#site-limits).
 
 The menus show each one as it looks at the field: the **Standard Battery** a red NiMH brick pack, the **11.1 V LiPo**
 a black stick pack with its balance lead, the gases one 1 litre can whose cap and shoulder are the gas's colour, and
@@ -30,17 +31,23 @@ the springs a painted rifle spring in each spring's colour.
 | **Green Gas** | GBB Pistol (gas) | from the start | – | – | – |
 | **Red Gas** | GBB Pistol (gas) | level 6 | +10 % | – | +10 % |
 | **Black Gas** | GBB Pistol (gas) | level 9 | +20 % | – | +20 % |
+| **M130 Spring** | Sniper Rifle (spring) | level 5 | – | – | – |
+| **M140 Spring** | Sniper Rifle (spring) | level 7 | +10 % | -5 % | +10 % |
+| **M150 Spring** | Sniper Rifle (spring) | level 9 | +20 % | -10 % | +20 % |
 
 ## Optics
 
 An optic on the top rail. With one fitted the iron sights come off and aiming looks through it. The red dot is a
 compact sight on a low riser: a lit dot on clear glass, with the view open round it. The 2x scope is a magnifier on a
 hinged mount; it magnifies only inside its glass: the view round it stays as it is, with nothing dark round the edge.
+The Variable Scope is the 2x Scope a little longer, with a zoom ring: aimed through it, the mouse wheel turns its zoom
+from 2x to 6x a step at a time (the HUD shows it), and it keeps that zoom through the match.
 
 |  | Fits | Unlocks | Zoom | Raise time | In the glass | Zoom to |
 |---|---|---|---|---|---|---|
-| **Red Dot** | AEG Rifle | level 1 | ×1.25 | – | no | ×1.25 |
-| **2x Scope** | AEG Rifle | level 5 | ×2 | ×1.6 | yes | ×2 |
+| **Red Dot** | AEG Rifle, Sniper Rifle | level 1 | ×1.25 | – | no | ×1.25 |
+| **2x Scope** | AEG Rifle, Sniper Rifle | level 5 | ×2 | ×1.6 | yes | ×2 |
+| **Variable Scope** | AEG Rifle, Sniper Rifle | level 8 | ×2 | ×1.9 | yes | ×6 |
 
 - **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye.
 
@@ -50,8 +57,8 @@ A grip under the rail. **Shake** is how long the wobble of a sprint or a landing
 
 |  | Fits | Unlocks | Handling | Shake |
 |---|---|---|---|---|
-| **Vertical Grip** | AEG Rifle | level 2 | ×1.25 | ×0.6 |
-| **Angled Grip** | AEG Rifle | level 6 | ×0.8 | ×1.3 |
+| **Vertical Grip** | AEG Rifle, Sniper Rifle | level 2 | ×1.25 | ×0.6 |
+| **Angled Grip** | AEG Rifle, Sniper Rifle | level 6 | ×0.8 | ×1.3 |
 
 A vertical grip is slower to bring up but steadier after a sprint; an angled grip is quicker but shakier.
 
@@ -96,7 +103,7 @@ the flash hider or silencer out to its end.
 
 |  | Fits | Unlocks | Energy | Handling | Heard from |
 |---|---|---|---|---|---|
-| **Silencer** | GBB Pistol, AEG Rifle | level 4 | -5 % | ×1.1 | ×0.5 |
+| **Silencer** | GBB Pistol, AEG Rifle, Sniper Rifle | level 4 | -5 % | ×1.1 | ×0.5 |
 
 **Heard from** is how far away its shots are heard, by bots, on the minimap and on the sound cues: ×0.5 is half as
 far. Silenced shots also sound muffled and quieter.
@@ -105,7 +112,7 @@ far. Silenced shots also sound muffled and quieter.
 
 |  | Fits | Unlocks | Reach (m) | Beam (°) | Spill (°) |
 |---|---|---|---|---|---|
-| **Weapon Torch** | GBB Pistol, AEG Rifle, Cyber Pistol | from the start | 40 | 14 | 28 |
+| **Weapon Torch** | GBB Pistol, AEG Rifle, Cyber Pistol, Sniper Rifle | from the start | 40 | 14 | 28 |
 
 A **weapon torch** fits any replica in the Light slot. It is fitted only on a field played at night (by day it does
 nothing and isn't there), and **T** switches it on and off (rebind it in Settings › Controls). It goes out when you

@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Sniper Rifle
+- The Sniper Rifle, its M130, M140 and M150 Springs and the Variable Scope are now open to everyone: the rifle and the
+  M130 at level 5, the M140 at 7, the Variable Scope at 8 and the M150 at 9, and bots on the other team can carry the Sniper Rifle.
+
 ### Rifles held in the shoulder
 - Bots, and your own figure, now hold a rifle with its stock resting in the shoulder by the armpit, lower and closer to
   the body, with the head bowed onto the stock to look down the sights, instead of up by the face. Pistols are held
@@ -27,6 +31,8 @@ Already built and on its way in the next download:
 - Firing, aiming, reloading, switching, holstering, sprinting or being hit stops it at once.
 
 ### Bots hold the real replicas
+- Bots now hold proper versions of the AEG Rifle, the GBB Pistol, the Cyber Pistol and the Sniper Rifle, made from
+  the models in your hands, instead of plain blocky shapes.
 - The parts a bot has fitted show on its replica: optics (with the iron sights taken off), silencers, grips, torches,
   the laser and the bigger magazines, and it reloads the magazine it has fitted.
 
@@ -35,7 +41,7 @@ Already built and on its way in the next download:
 
 ### One dry click and a street-day range
 - Every replica that fires empty now gives the GBB Pistol's recorded dry click, so an empty AEG Rifle no longer whirs its motor.
-- The practice range now sounds like The Street by day.
+- The practice range now sounds like a quiet street by day.
 
 ### Barrels you can see
 - The Tight-Bore Barrel shows a polished steel inner barrel seated in its hop-up unit, with a rotary dial and red rubber bucking, on the Customise screen.
@@ -131,6 +137,11 @@ Already built and on its way in the next download:
 - How BBs fly, their size, colours and trails are unchanged.
 - Tracers are still the Glowing BBs option, now the same round model in a glowing colour.
 
+### Sniper Rifle model
+- The Sniper Rifle has its own model, from the owner's photo: a bolt-action spring rifle in a grey chassis, with a long barrel, an M-LOK forend, a top rail, a short box magazine and a stock with a cheek piece.
+- After each shot you work its bolt: the handle lifts, the bolt slides back and home, and the handle turns down.
+- Its flip-up iron sights stand on the rail's ends and hide while a scope or red dot is fitted.
+
 ### Power source pictures
 - The Standard Battery, the 11.1 V LiPo, the gas bottles and the springs have new, detailed models in the menus, made from real airsoft kit.
 - The gas bottle is a tall can with a ribbed screw cap; its cap and shoulder are the gas's colour (Green, Red or Black Gas).
@@ -151,6 +162,7 @@ Already built and on its way in the next download:
 - The AEG Rifle is a new, more detailed model, built from the owner's photos: a short carbine with a quad-rail handguard, an A-frame front sight, a flip-up rear sight, a raked grip, an adjustable stock and a curved magazine.
 - It is about 67 cm long with the stock in, shorter than before, with a shorter magazine (its stats are unchanged).
 - With an optic fitted, its iron sights come off, so they never block the view.
+- The Sniper Rifle is rebuilt from the new AEG Rifle and keeps its old length.
 - Long barrels, the silencer and the torch fit the new AEG Rifle.
 
 ### More recorded sounds: whistle, steps and flag rope
@@ -178,7 +190,6 @@ Already built and on its way in the next download:
 
 ### Map backgrounds
 - The Depot sounds like a big indoor hall now, not the outdoor yard.
-- The Street has its own background sound by day and by night.
 - Woodland's background sound is a stand-in for now.
 
 ### A bit more motor on the Cyber Pistol
@@ -228,8 +239,9 @@ Already built and on its way in the next download:
 - A BB that lands by a bot, or hits its teammate close to it, gives the shooter away: for a few seconds the bot can see
   them out to 70 m, so a long shot from beyond its sight no longer goes unanswered.
 
-### Maps
-- The Street: wheelie bins put out halfway down the Path's long straight give attackers somewhere to stop on it.
+### Sniper Rifle
+- Sniper bots see further through a raised scope, aim steadier through it, and wait for their aim to settle before
+  their one shot.
 
 ### Fixes
 - With Settings open from the pause menu, Tab no longer reaches Resume or Quit Match hidden under them.
@@ -239,6 +251,9 @@ Already built and on its way in the next download:
 - The crosshair no longer flares wide as a scope comes up or goes down.
 - Need a Mag says "Nobody near has a spare mag that fits" when nobody can help, which is true whether teammates are out
   of spares or carry mags for another replica.
+
+### Practice
+- A Practice challenge run with dev gear is no longer kept as a best.
 
 ### HUD
 - The magazine boxes now sit at the left of the replica panel, in line with your replica's name.
@@ -258,6 +273,12 @@ Already built and on its way in the next download:
 - Indoors, a bot that chose full auto at someone in the open can choose it again when they step back into the open
   after a moment out of sight, and never fires as it changes mode.
 - Bot teammates following you no longer put their replica away when you take a bomb in hand.
+
+### Sniper Rifle
+- After a Sniper Rifle shot, the pistol you switch to fires as soon as it is up; the bolt keeps cycling on the sling,
+  and switching back never skips it.
+- A click once the bolt handle is home fires as the cycle ends instead of being lost; a double click still fires once.
+- The rifle's rate reads 0.8 BBs/s (0.76 and 0.73 with the stronger springs), not 1.
 
 ### A new look for the Armory
 - A level panel shows your LEVEL number and XP lines, with a note on how XP is earned.
@@ -283,6 +304,14 @@ Already built and on its way in the next download:
 - Fitting a part, changing its paint or switching tabs never moves or resizes the replica, so you can see each change.
 - The replica's name is now the page's title, with the way back to LOADOUT beside it.
 
+### Variable Scope
+- A new Variable Scope: the 2x Scope, a little longer, with a zoom ring. It fits the AEG Rifle and the Sniper Rifle.
+- Aim through it and the mouse wheel zooms from 2× to 6×, one step a notch. Wheel up zooms in.
+- Only the view inside the scope's glass zooms. From the hip, the mouse wheel still switches replicas and bombs.
+- The zoom stays where you leave it for the rest of the match.
+- It is a little slower to raise than the 2x Scope.
+- It unlocks at level 8.
+
 ### A new Loadout page
 - LOADOUT sits at the top, with your loadout's name and its replicas beside it. Your saved loadouts are listed underneath.
 - The Primary card is big, with the replica drawn large. CUSTOMISE is on the card.
@@ -291,13 +320,21 @@ Already built and on its way in the next download:
 - The Performance sheet is on the right.
 - Every replica is drawn to true size against the others, whichever slot it sits in.
 
+### Sniper Rifle
+- A new spring-powered Sniper Rifle, like the AEG Rifle with a longer barrel.
+- Single shot: you cock it after every shot, and hear the handle drawn back and snapped home.
+- It comes with the 2x Scope fitted. Take it off or swap it in Customise.
+- It shoots further and flatter than the AEG Rifle, but from the hip its BBs spread wide until the sight is up.
+- Three springs unlock like the gases: M130 Spring (as it comes), M140 Spring and M150 Spring for more power, cocking a little slower.
+- The Sniper Rifle and the M130 Spring unlock at level 5, the M140 Spring at level 7 and the M150 Spring at level 9.
+- Bots can carry it in a Sniper kit and raise the scope to fight.
+
 ### Unlock levels
 - The 2x Scope now unlocks at level 5 (was 7), and Red Gas at level 6 (was 5).
 - The level-up card no longer names gear that isn't in the game yet.
 
 ### A new Match page
 - Fields are listed on the left. Each one has a small picture taken at eye height and a one-line description.
-- Woodland and The Street have new pictures.
 - The modes sit under the fields, each with a line on how it plays.
 - The rules are in the middle. Your team and the bots are on the right.
 - A card at the foot shows the field you picked, your other picks and a big PLAY button.
@@ -324,19 +361,16 @@ Already built and on its way in the next download:
 - The HUD uses the teal accent for highlights, such as your own lines in the hit feed, where it used to be yellow.
 
 ### Bigger teams
-- Every map now plays 6v6 by default: Depot, Woodland and The Street.
 - Under Custom rules the Team size row offers 5v5, 6v6, 7v7 and 8v8 on every map. Fewer players make a slower, more
   careful match; more make a faster, busier one.
 - Every map's starts and dead zones have room for eight a side.
 
 ### Railings follow-up
-- The Street's metal railings no longer muffle sound: footsteps, shots and BB hits behind them sound open.
 - A ping or a Hold order aimed through a railing lands on the ground beyond it.
 - Bots treat railings as see-through when holding angles, checking corners, picking crossfire and cover spots, and
   deciding whether to flash a spot.
 
 ### See-through railings
-- The Street's waist-high metal railings are real bars now, so you can see through them.
 - BBs fly through the gaps and only stop or ping off when they hit a bar or rail, so about three shots in four get through.
 - A railing is no longer cover: bots see you through railings and will shoot through them, but never pick one to hide behind.
 - You still can't walk through a railing, or throw a smoke or flash through one.
@@ -435,28 +469,8 @@ Already built and on its way in the next download:
 - Your teammates give up a Go there spot after 30 seconds with no enemy in sight and nothing heard or fought within 30 m, then go back to the team plan.
 - When that happens, the order wheel says "All quiet: back to the team plan".
 - Sending the squad to the same spot again restarts the wait. Hold here never lapses.
-- Bots see you through the glass in The Street's House windows and bus shelter, just as you can, and no longer treat glass as cover.
 - A bot that can see you through glass but can't shoot through it goes round to get at you, instead of staring.
 - Flash bombs dazzle through glass too. BBs still stop on glass.
-
-### The Street is dressed
-- On The Street, parked cars, vans and box lorries are now proper models, painted in the street's own colours, never a team colour.
-- Bins, skips, street lamps and trees now fill The Street.
-- The House has settees, a dining table, kitchen units and a fridge.
-- Each new model fills the same space as the block it replaces, so what you see is what stops a BB.
-- Railings, fences, hedges, kiosks, the bus shelter and the roadworks are still plain coloured blocks.
-
-### The Street
-- A third map, The Street: a terraced street, 104 by 162 m, by day or night, 5v5 or 6v6, with 3-minute rounds.
-- Defenders start on the railway embankment to the north, attackers on the Bottom street to the south.
-- Three lanes: the left road behind the west terrace's back gardens, the Path between railed front gardens, and the back lane with the right road.
-- Most front gates on the Path are shut; three open pockets let you through.
-- The lanes link through the Lane, the Pend (a covered passage under a terrace), the arch and the open Field.
-- Flag A is in the House's living room, reached by its back door, front door, a hall and a kitchen.
-- You can see through every window of the House, but only the open half of the front window lets a BB through.
-- Flag B sits on car park B's island.
-- Railings and window sills are 1 m high, too high to vault.
-- Every street lamp lights a pool of light at night.
 
 ### Woodland in the new look
 - Woodland now wears the new art direction: soft stylised light, a bright palette of greens, and clean ground
@@ -580,45 +594,50 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
-#### Bots hold the real replicas
-- Bots now hold proper versions of the AEG Rifle, the GBB Pistol, the Cyber Pistol and the Sniper Rifle, made from
-  the models in your hands, instead of plain blocky shapes.
+#### The Street
+- The Street is now dev content: it shows on the Match page only with Settings › Dev › Dev content on, and a match there
+  gives no XP and stays out of your records.
+- A third map, The Street: a terraced street, 104 by 162 m, by day or night, 5v5 or 6v6, with 3-minute rounds.
+- Defenders start on the railway embankment to the north, attackers on the Bottom street to the south.
+- Three lanes: the left road behind the west terrace's back gardens, the Path between railed front gardens, and the back lane with the right road.
+- Most front gates on the Path are shut; three open pockets let you through.
+- The lanes link through the Lane, the Pend (a covered passage under a terrace), the arch and the open Field.
+- Flag A is in the House's living room, reached by its back door, front door, a hall and a kitchen.
+- You can see through every window of the House, but only the open half of the front window lets a BB through.
+- Flag B sits on car park B's island.
+- Railings and window sills are 1 m high, too high to vault.
+- Every street lamp lights a pool of light at night.
 
-#### Sniper Rifle model
-- The Sniper Rifle (Dev content) has its own model, from the owner's photo: a bolt-action spring rifle in a grey chassis, with a long barrel, an M-LOK forend, a top rail, a short box magazine and a stock with a cheek piece.
-- After each shot you work its bolt: the handle lifts, the bolt slides back and home, and the handle turns down.
-- Its flip-up iron sights stand on the rail's ends and hide while a scope or red dot is fitted.
+#### Map backgrounds
+- The Street has its own background sound by day and by night.
 
-#### A more detailed AEG Rifle
-- The Sniper Rifle is rebuilt from the new AEG Rifle and keeps its old length.
-
-#### Sniper Rifle
-- Sniper bots see further through a raised scope, aim steadier through it, and wait for their aim to settle before
-  their one shot.
-- A Practice challenge run with dev gear, such as the Sniper Rifle or the Variable Scope, is no longer kept as a best.
-- After a Sniper Rifle shot, the pistol you switch to fires as soon as it is up; the bolt keeps cycling on the sling,
-  and switching back never skips it.
-- A click once the bolt handle is home fires as the cycle ends instead of being lost; a double click still fires once.
-- The rifle's rate reads 0.8 BBs/s (0.76 and 0.73 with the stronger springs), not 1.
-- A new spring-powered Sniper Rifle, like the AEG Rifle with a longer barrel.
-- Single shot: you cock it after every shot, and hear the handle drawn back and snapped home.
-- It comes with the 2x Scope fitted. Take it off or swap it in Customise.
-- It shoots further and flatter than the AEG Rifle, but from the hip its BBs spread wide until the sight is up.
-- Three springs unlock like the gases: M130 Spring (as it comes), M140 Spring and M150 Spring for more power, cocking a little slower.
-- The Sniper Rifle and the M130 Spring unlock at level 5, the M140 Spring at level 7 and the M150 Spring at level 9.
-- Bots can carry it in a Sniper kit and raise the scope to fight.
+#### Maps
+- The Street: wheelie bins put out halfway down the Path's long straight give attackers somewhere to stop on it.
 
 #### Fixes
 - Turning Dev content on or off in Settings now updates the Loadout page straight away.
 
-#### Variable Scope
-- A new Variable Scope: the 2x Scope, a little longer, with a zoom ring. It fits the AEG Rifle and the Sniper Rifle.
-- Aim through it and the mouse wheel zooms from 2× to 6×, one step a notch. Wheel up zooms in.
-- Only the view inside the scope's glass zooms. From the hip, the mouse wheel still switches replicas and bombs.
-- The zoom stays where you leave it for the rest of the match.
-- It is a little slower to raise than the 2x Scope.
-- It unlocks at level 8.
-- It only shows with Settings › Dev › Dev content on, until it goes public.
+#### A new Match page
+- Woodland and The Street have new pictures.
+
+#### Bigger teams
+- Every map now plays 6v6 by default: Depot, Woodland and The Street.
+
+#### Railings follow-up
+- The Street's metal railings no longer muffle sound: footsteps, shots and BB hits behind them sound open.
+
+#### See-through railings
+- The Street's waist-high metal railings are real bars now, so you can see through them.
+
+#### Go there goes quiet, and bots see through glass
+- Bots see you through the glass in The Street's House windows and bus shelter, just as you can, and no longer treat glass as cover.
+
+#### The Street is dressed
+- On The Street, parked cars, vans and box lorries are now proper models, painted in the street's own colours, never a team colour.
+- Bins, skips, street lamps and trees now fill The Street.
+- The House has settees, a dining table, kitchen units and a fridge.
+- Each new model fills the same space as the block it replaces, so what you see is what stops a BB.
+- Railings, fences, hedges, kiosks, the bus shelter and the roadworks are still plain coloured blocks.
 
 ## 0.1 Dev 1 (2026-10-30)
 

@@ -8,8 +8,8 @@ and call their hits honestly, by the same rules as you.
 
 Bots know only what they see and hear:
 
-- They see in a **120° view** in front of them, never through walls, but through glass as you do (The Street's
-  windows and bus shelter). Glass still stops BBs, so a bot that sees you through it with no shot goes round to you.
+- They see in a **120° view** in front of them, never through walls, but through glass as you do. Glass still
+  stops BBs, so a bot that sees you through it with no shot goes round to you.
 - They hear running, sprinting, vaults, landings, knocked props, shots, and a [flash's bang or a smoke's
   pop](Grenades). Walls muffle what they hear. **Walking and
   moving crouched are silent**, so you can sneak up on a bot that hasn't seen you.
@@ -96,6 +96,7 @@ kits that suit it.
 | **Stealth** | AEG Rifle with Red Dot, Silencer, Low-Cap Magazine | GBB Pistol with Silencer | 10 % | 15 % | 20 % |
 | **Pointman** | AEG Rifle with Red Dot, Angled Grip | GBB Pistol with Red Laser, Extended Magazine, Red Gas | 15 % | 18 % | 23 % |
 | **Cyber** | Cyber Pistol as it comes | GBB Pistol with Red Laser | 0 % | 2 % | 2 % |
+| **Sniper** | Sniper Rifle as it comes | GBB Pistol as it comes | 3 % | 6 % | 8 % |
 
 Your teammates carry the AEG Rifle and the GBB Pistol as they come. Bots fire full auto wherever their replica has it, except on an indoor field (Depot, [no full auto indoors](Maps#depot)): there they fire single shots and only now and then switch to full auto, at someone out in the open down a long sight line.
 

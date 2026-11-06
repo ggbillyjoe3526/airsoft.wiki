@@ -71,11 +71,7 @@ even greyed out, and becomes public when its tag changes after a playtest. Today
 
 | Content | Kind | About |
 |---|---|---|
-| **Sniper Rifle** | Replica | – |
-| **M130 Spring** | Power source | – |
-| **M140 Spring** | Power source | – |
-| **M150 Spring** | Power source | – |
-| **Variable Scope** | Optic | – |
+| **The Street** | Map | A terraced street: front gardens, a back lane, a house to take. |
 
 ## Versions and releases
 

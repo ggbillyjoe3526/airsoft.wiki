@@ -11,21 +11,21 @@ You carry two at once, a primary and a sidearm, picked in your [Loadout](Loadout
 The numbers below are read from the game's own stats file, so they are always the numbers you play with. They are
 each replica as it comes, before [parts and power sources](Parts-and-Power).
 
-|  | GBB Pistol | AEG Rifle | Cyber Pistol |
-|---|---|---|---|
-| **Class** | pistol | rifle | pistol |
-| **Unlocks** | from the start | from the start | level 10 |
-| **Muzzle energy** | 0.52 J | 0.97 J | 1.0 J |
-| **Factory BB weight** | 0.2 g | 0.25 g | 0.25 g |
-| **Muzzle speed** | 72 m/s | 88 m/s | 89 m/s |
-| **Fire rate** | 7 BBs/s | 13 BBs/s | 14 BBs/s |
-| **Magazine** | 18 BBs | 60 BBs | 50 BBs |
-| **Magazines carried** | 4 | 4 | 3 |
-| **Reload** | 1.2 s | 1.8 s | 1.1 s |
-| **Draw** | 0.3 s | 0.45 s | 0.28 s |
-| **Spread from the hip** | 0.8° | 0.45° | 0.3° |
-| **Recoil per shot** | 0.5° | 0.18° | 0.06° |
-| **Site limit** | 1.0 J | 1.2 J | 1.0 J |
+|  | GBB Pistol | AEG Rifle | Cyber Pistol | Sniper Rifle |
+|---|---|---|---|---|
+| **Class** | pistol | rifle | pistol | sniper |
+| **Unlocks** | from the start | from the start | level 10 | level 5 |
+| **Muzzle energy** | 0.52 J | 0.97 J | 1.0 J | 1.9 J |
+| **Factory BB weight** | 0.2 g | 0.25 g | 0.25 g | 0.3 g |
+| **Muzzle speed** | 72 m/s | 88 m/s | 89 m/s | 113 m/s |
+| **Fire rate** | 7 BBs/s | 13 BBs/s | 14 BBs/s | 0.8 BBs/s |
+| **Magazine** | 18 BBs | 60 BBs | 50 BBs | 25 BBs |
+| **Magazines carried** | 4 | 4 | 3 | 4 |
+| **Reload** | 1.2 s | 1.8 s | 1.1 s | 2.2 s |
+| **Draw** | 0.3 s | 0.45 s | 0.28 s | 0.65 s |
+| **Spread from the hip** | 0.8° | 0.45° | 0.3° | 0.1° |
+| **Recoil per shot** | 0.5° | 0.18° | 0.06° | 0.4° |
+| **Site limit** | 1.0 J | 1.2 J | 1.0 J | 2.3 J |
 
 - **Muzzle energy** is how hard the replica pushes its BB, the way an airsoft site's chrono rates it. With the BB
   weight it sets the **muzzle speed**: more speed means a flatter, quicker shot that the wind pushes less.
@@ -71,6 +71,19 @@ It is the same size in your hand as the GBB Pistol. It wears its own white, cyan
 glowing slashes, a pink core behind bars in its slide, a finned rear cap and three fire-mode lights; with
 **Realistic colours** on it turns plain grey with no glow. It has its own shot and magazine sounds.
 
+## Sniper Rifle
+
+A spring-powered bolt-action rifle, unlocked at level 5. It fires **single shots** only: after every shot you hear the
+bolt drawn back over the spring and snapped home before the next one is ready. It shoots harder and
+further than the AEG Rifle, from small magazines, and has its own [site limit](#site-limits).
+
+It comes with the **2x Scope** fitted; take it off or swap it for another optic in the Loadout. It is made to be aimed:
+from the hip its shots scatter widely, and the spread closes as the sight comes up. The spring you fit sets its energy
+([Parts and Power](Parts-and-Power#power-sources)). It takes the AEG Rifle's optics, grips and muzzle parts, but no
+barrels or other magazines. It is a long rifle in a grey chassis: a plain barrel with a thread cap, a slotted forend,
+a black receiver with a top rail, a short box magazine, a vertical grip and a stock with a cheek piece and a rubber
+butt pad.
+
 ## How they sound
 
 Every replica's shots and magazines are made from real recordings: a gas pistol, an electric motor's whirr and hands
@@ -94,6 +107,7 @@ long barrel) stop at the limit, and the Loadout's Performance sheet says when a 
 |---|---|---|
 | Rifle | 1.2 J | AEG Rifle |
 | Pistol | 1.0 J | GBB Pistol, Cyber Pistol |
+| Sniper | 2.3 J | Sniper Rifle |
 
 ## Colours
 
