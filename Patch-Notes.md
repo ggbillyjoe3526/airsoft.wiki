@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### GBB Pistol slide and AEG Rifle sights
+- The GBB Pistol's slide always rests forward. It only runs back as you fire or when the magazine is empty, and only the slide moves: the barrel stays and shows in front of it.
+- The GBB Pistol's slide now has lines at the front and the back, a chamfered nose and rounded edges.
+- The AEG Rifle's iron sights are smaller and lower, with a small ring at the back that is quick to line up and leaves the target in view.
+- Fitting any optic now removes a replica's iron sights completely, so nothing gets in the optic's way.
+- The AEG Rifle's stock has flat sides; the half-round tubes along them are gone.
+- The AEG Rifle's charging handle sits a little lower, tucked under the rail, and still pulls straight back clear.
+
 ### Hit call arm
 - A hit player's raised hand goes straight up, the elbow nearly straight and the wrist in line with the arm, as they
   call the hit and walk off (it was bent out to the side, the wrist cocked back).
@@ -30,7 +38,7 @@ Already built and on its way in the next download:
 ### Inspect your replica
 - Press Y (rebindable in Settings › Controls) to turn your replica side on and look it over.
 - An AEG's charging handle draws back, its dust cover opens and the hop-up dial turns.
-- A GBB Pistol's slide eases back; a Cyber Pistol's battery slides out of the grip and back.
+- A GBB Pistol's slide stays home; a Cyber Pistol's battery slides out of the grip and back.
 - Small plastic clicks go with each part.
 - Firing, aiming, reloading, switching, holstering, sprinting or being hit stops it at once.
 
