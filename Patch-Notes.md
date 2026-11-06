@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Replicas worn on the figure
+- A pistol that isn't in a player's or bot's hands now sits in the holster on their right hip.
+- A rifle that isn't in their hands rests on their backpack. Before, it only showed on their back while
+  holstered and vanished when they drew the pistol.
+
 ### Models in the pictures
 - The smoke and flash bomb icons on the Loadout and the HUD now show the bombs' 3D models once they are added; until then they stay the flat drawn cans.
 - Every replica, attachment and power source picture in the menus comes from its model, so new models show up there by themselves.
