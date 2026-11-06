@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Models in the pictures
+- The smoke and flash bomb icons on the Loadout and the HUD now show the bombs' 3D models once they are added; until then they stay the flat drawn cans.
+- Every replica, attachment and power source picture in the menus comes from its model, so new models show up there by themselves.
+- The crash screen's blurred backdrop no longer shows the old rifle.
+
 ### Bots in new gear
 - Human bots wear new gear, remodelled from reference photos.
 - A plate carrier in the team colour, with magazine pouches and padded straps.
