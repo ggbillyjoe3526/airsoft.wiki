@@ -6,6 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Sharper attachments
+- Every attachment has more detail: smoother curves, softer edges, and finer knurling, stippling and ribs.
+- The red dot, both scopes, both grips, the silencers, the laser and the weapon torch all got the new detail.
+- The weapon torch has a polished reflector, and the rifle silencer has a knurled coupling at the back.
+- The laser is one closed housing under the rail, with its emitter set flush in the front face, so no tube sticks out.
+- The 2x scope sits 20 mm lower on a slim mount, and the iron sights still come off under it.
+- The variable scope is 10% smaller. Aiming through it looks the same as before.
+- The vertical grip is a little shorter.
+- The angled grip has saw-tooth serrations along its sweep.
+
 ### Replicas worn on the figure
 - A pistol that isn't in a player's or bot's hands now sits in the holster on their right hip.
 - A rifle that isn't in their hands rests on their backpack. Before, it only showed on their back while
@@ -151,7 +161,7 @@ Already built and on its way in the next download:
 - The angled handstop sweeps forward and has serrations.
 - The rifles' silencer is a long black tube.
 - The GBB Pistol's silencer is short and stout, with a knurled collar.
-- The GBB Pistol's red laser is knurled and sits in a rail block.
+- The GBB Pistol's red laser is a closed unit under the rail.
 - The weapon torch is a compact pistol light with a polished reflector and an LED. It fits the GBB Pistol, the Cyber Pistol and the AEG's right-side rail.
 - Aiming the red dot holds the replica a little further from your eye, so the smaller window shows in full.
 
