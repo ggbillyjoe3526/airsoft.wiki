@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Your arms hold the smoke and flash bombs
+- Taking a smoke or flash in hand now shows your gloved right hand closed round it, the lever under the palm, instead of the bomb floating on its own.
+- Each bomb has its own grip, fitted to its model. Your hand comes up with it as your replica goes down, lifts it as you pull the pin, and goes back down empty once it is thrown.
+- The bomb sits a little nearer and higher in the view than before, so it shows above the bottom edge.
+
 ### First-person arms
 - You now see your own arms in dark olive gloves and sleeves holding the replica in your hands: both hands on the AEG Rifle, the right hand on the GBB Pistol and the Cyber Pistol.
 - The arms follow the replica as it sways, kicks, reloads and drops.
@@ -127,7 +132,6 @@ Already built and on its way in the next download:
 - It pulls the pin with its left hand, swings its arm back by its head, then brings the bomb over beside its head, elbow leading, and lets it go out ahead.
 - It follows through with the arm before its replica comes back up.
 - Before, a bot's arms hung at its sides and the bomb appeared in the air at its eyes.
-- Your own view is unchanged for now: the bomb shows without arms until the first-person arms arrive.
 
 ### Bots wear new head gear
 - Bots wear new head gear modelled on real kit: a high-cut helmet, a full-cut helmet, a coyote cap or an olive boonie.
