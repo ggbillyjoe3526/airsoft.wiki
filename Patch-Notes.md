@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Hit call arm
+- A hit player's raised hand goes straight up, the elbow nearly straight and the wrist in line with the arm, as they
+  call the hit and walk off (it was bent out to the side, the wrist cocked back).
+
 ### Sniper Rifle
 - The Sniper Rifle, its M130, M140 and M150 Springs and the Variable Scope are now open to everyone: the rifle and the
   M130 at level 5, the M140 at 7, the Variable Scope at 8 and the M150 at 9, and bots on the other team can carry the Sniper Rifle.
