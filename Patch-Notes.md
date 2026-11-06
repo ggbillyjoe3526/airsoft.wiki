@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots hold the real replicas
+- The parts a bot has fitted show on its replica: optics (with the iron sights taken off), silencers, grips, torches,
+  the laser and the bigger magazines, and it reloads the magazine it has fitted.
+
 ### Knee pad strap
 - The knee pads' top strap now wraps all the way round the back of the thigh instead of disappearing into the trousers.
 
@@ -555,6 +559,10 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Bots hold the real replicas
+- Bots now hold proper versions of the AEG Rifle, the GBB Pistol, the Cyber Pistol and the Sniper Rifle, made from
+  the models in your hands, instead of plain blocky shapes.
 
 #### Sniper Rifle model
 - The Sniper Rifle (Dev content) has its own model, from the owner's photo: a bolt-action spring rifle in a grey chassis, with a long barrel, an M-LOK forend, a top rail, a short box magazine and a stock with a cheek piece.
