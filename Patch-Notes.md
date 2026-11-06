@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### One dry click and a street-day range
+- Every replica that fires empty now gives the GBB Pistol's recorded dry click, so an empty AEG Rifle no longer whirs its motor.
+- The practice range now sounds like The Street by day.
+
 ### Barrels you can see
 - The Tight-Bore Barrel shows a polished steel inner barrel seated in its hop-up unit, with a rotary dial and red rubber bucking, on the Customise screen.
 - The Long Barrel shows a longer brass inner barrel through a 10 cm knurled, fluted extension.
