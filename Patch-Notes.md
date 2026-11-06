@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Rifles held in the shoulder
+- Bots, and your own figure, now hold a rifle with its stock resting in the shoulder by the armpit, lower and closer to
+  the body, with the head bowed onto the stock to look down the sights, instead of up by the face. Pistols are held
+  out as before. The head's hit area bows with it.
+- Their hands now close round the grip: a pistol no longer sits on top of the fists, and the right hand holds a
+  rifle's pistol grip.
+
 ### Bots have real faces behind their goggles
 - Through a bot's clear lenses you now see modelled eyes: eyeballs, eyelids, brows and the bridge of the nose, framed
   by the balaclava's rolled eye opening, in place of a flat painted strip.
