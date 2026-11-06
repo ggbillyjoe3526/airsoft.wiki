@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots in new gear
+- Human bots wear new gear, remodelled from reference photos.
+- A plate carrier in the team colour, with magazine pouches and padded straps.
+- A battle belt with a holster, grenade and dump pouches.
+- A radio on the left side, and a two-pocket assault pack on the back.
+
 ### GBB Pistol slide and AEG Rifle sights
 - The GBB Pistol's slide always rests forward. It only runs back as you fire or when the magazine is empty, and only the slide moves: the barrel stays and shows in front of it.
 - The GBB Pistol's slide now has lines at the front and the back, a chamfered nose and rounded edges.
