@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A little less work in big fights
+- BBs and bots check who stands near a line of fire with a quicker first test: the same answers, a little less work each step with many players on the field.
+
 ### Bug fixes from the second bug pass
 - Holding the trigger after the pull that throws a bomb in hand no longer fires your replica when it comes back up; let go and pull again.
 - Your torch comes back on when you put a bomb in hand back with a replica key or a reload.
