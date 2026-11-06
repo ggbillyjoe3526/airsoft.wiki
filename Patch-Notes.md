@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Knee pad strap
+- The knee pads' top strap now wraps all the way round the back of the thigh instead of disappearing into the trousers.
+
 ### One dry click and a street-day range
 - Every replica that fires empty now gives the GBB Pistol's recorded dry click, so an empty AEG Rifle no longer whirs its motor.
 - The practice range now sounds like The Street by day.
