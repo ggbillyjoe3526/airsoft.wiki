@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A shorter loading stop on Woodland
+- Woodland's longest loading stop is gone: the field's ground and its solid parts now go up a little each frame
+  instead of all at once. Other stops of up to about a second remain while its woods, the map itself and the views
+  load.
+
 ### Bots (before 0.1 Dev 2)
 - Your bot teammates now carry kits the same way the other team's bots do, so both sides field snipers, riflemen and
   the rest in the same mix.
@@ -13,8 +18,8 @@ Already built and on its way in the next download:
   keeps your pace.
 - A bot waiting for a magazine from a teammate who is in a fight now waits behind cover instead of in the open.
 - A magazine tossed to a teammate who steps behind a wall while it flies is now lost at the wall, instead of flying
-  through it. You can only toss when the magazine's arc has a clear path: under a low lintel, or from a crouch
-  behind cover taller than your hand, the toss waits.
+  through it, and the catcher (you or a bot) can ask again at once. You can only toss when the magazine's arc has a
+  clear path: under a low lintel, or from a crouch behind cover taller than your hand, the toss waits.
 - A bot doesn't wait 15 s for a magazine from a teammate who is asking for one too. It looks elsewhere at once.
 - A magazine in flight now shows the thrower's replica paint, as it does in their hands.
 - Hard bots hold the edge of a tall bush as a corner, the way they hold a wall's edge.
@@ -711,7 +716,7 @@ Already built and on its way in the next download:
 ### Woodland's new look
 - Woodland's tree trunks, spruce thickets, fallen logs, log stacks, teal crates, tyre stacks and the violet truck now replace its grey boxes.
 - You can't walk into a spruce thicket or see through it.
-- Each prop still stops BBs and bodies at its block, so a round trunk can catch a BB a little wide of the bark.
+- Each prop stops BBs and bodies about where you see it: a round trunk by its bark (its roots fill its back corners), a spruce still at its block, a little wide of the boughs.
 - The Match page's Woodland card shows the new look.
 
 ### Woodland's huts, flags and round times
@@ -745,7 +750,7 @@ Already built and on its way in the next download:
 - Depot's drums, barrels, sofa and racking are real models now, all free CC0 models by Kenney, recoloured for the game.
 - Teal drums stand four to a pallet, raspberry steel barrels stand in pairs, and the Lounge's sofa faces the hall.
 - The tall racking is lined with stocked shelving: green frames, cartons and boxes over a dark back, so you never see through a rack a BB can't pass.
-- Every prop stands exactly where its old block did, so cover, movement and bot routes are the same as before.
+- Every prop stands exactly where its old block did, so cover and bot routes are the same as before; a BB or a body grazing a round drum or barrel passes its curve instead of the old block's square corner.
 
 ### Two flags on Depot in Attack / Defend
 - Depot's Attack / Defend has two flagpoles, A on A site and B on B site. The attackers win the round by raising their flag on either one.
