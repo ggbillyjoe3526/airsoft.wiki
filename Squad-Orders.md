@@ -44,7 +44,7 @@ and a marker shows it over the field and on the minimap ([HUD and Minimap](HUD-a
 
 ## Go There
 
-Press **mouse button 4** (Squad: go there in Settings › Controls), pick **Go There** on the order wheel (lower right),
+Press **Mouse 4** (Squad: go there in Settings › Controls), pick **Go There** on the order wheel (lower right),
 or click anywhere on the [full-screen map](HUD-and-Minimap#the-full-screen-map) to send your teammates to a spot, even
 one where nobody has been seen. They spread out side by side across the way there and set off; once all of them have
 arrived it becomes a **Hold Here** on that spot, everyone looking on the way they came. While they are on their way the
