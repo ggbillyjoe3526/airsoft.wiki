@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Cut-off throws ease back down
+- In first person, if your grenade throw is cut off while you wind up (a hit, or the round ends), your arms now ease back down over about 0.15 seconds.
+- Before, they snapped back to the holding pose in a single frame.
+
 ### Shadows on slopes, magazines on ledges, a smoother Sniper Rifle
 - On Low, the soft shadow under a player's feet now lies along a ramp's slope instead of sinking into it.
 - A player stepping off a ledge keeps their shadow, on the floor below, fading the higher they are.
