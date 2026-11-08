@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Wood steps, metal bangs and night woods
+- Footsteps on wooden floors, when you walk, sprint or land a jump, are now recorded wood sounds: five different steps, so no two in a row sound the same.
+- Steps on wooden floors are as easy to hear as steps on concrete.
+- Running into a steel skip, a shipping container or the van now plays a recorded metal bang that rings for about a second.
+- Woodland at night has its own recorded night-time woods sound instead of a quiet street; the owl and creaking branches still call over it.
+
 ### Replicas, scopes and bombs from the Dev 2 playtest
 - The AEG Rifle takes the Red Laser, on the left side rail of its handguard just behind your left hand.
 - Inspect turns the replica the other way, so its muzzle points to the left.
