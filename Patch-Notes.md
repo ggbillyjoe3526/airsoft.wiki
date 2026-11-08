@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Something new in the Dev tab
+- There is a new hidden switch to find in Settings › Dev. Go looking.
+- It is off by default, and with it off nothing about the BBs changes.
+
 ### Matches (before 0.1 Dev 2)
 - Pick your grenades on the Loadout screen: two slots, each Smoke or Flash, so you can carry two smokes or two flashes.
   A new loadout carries one of each, and bots carry the grenades their kit lists.
