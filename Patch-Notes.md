@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Clean bomb icons on the weapon rail
+- The smoke and flash icons on the weapon rail no longer sit on a grey box.
+
 ### Your hands hold the grip and change the magazine
 - With a vertical or angled grip fitted to the AEG Rifle or the Sniper Rifle, your left hand holds the grip, at the hip and aimed.
 - On a reload your left hand takes the empty magazine out, carries it down out of view and brings a fresh one up in the hand to push it home, on every replica. The rifles tip up while they reload and the pistols tip up toward you, so you see your hand at work and not your forearm.
