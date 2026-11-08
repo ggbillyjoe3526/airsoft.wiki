@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Watching Here and calmer running bots
+- The order wheel has a new Watching Here: the spot you look at is yours to cover, marked "WATCHING" over it and on the minimap.
+- With Watching Here, the nearest free teammate comes to watch the spot beside you and says so; the rest spread out to other angles.
+- Team Plan, another order, walking away from the spot, being hit or the next round ends Watching Here.
+- Bots sprinting with their replica away swing their arms less: elbows bent, hands low and close in, shoulders steadier.
+
 ### Cut-off throws ease back down
 - In first person, if your grenade throw is cut off while you wind up (a hit, or the round ends), your arms now ease back down over about 0.15 seconds.
 - Before, they snapped back to the holding pose in a single frame.
