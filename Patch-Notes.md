@@ -6,6 +6,19 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Matches (before 0.1 Dev 2)
+- Pick your grenades on the Loadout screen: two slots, each Smoke or Flash, so you can carry two smokes or two flashes.
+  A new loadout carries one of each, and bots carry the grenades their kit lists.
+- Attack / Defend: raising the flag takes 7 s instead of 5, and the attackers must then hold it up for 3 s to win.
+  A defender on the rope pulls it back down; the FLAG gauge counts the hold down.
+- Attack / Defend is now the mode picked when you open the Match screen.
+- The camera holds still once a round has ended, instead of swaying with the player you watch.
+- New Gameplay setting, Simulate skipped rounds (off by default): on, a skip offers a SIMULATE button that decides
+  the round at once, with the fast-forward skip still there.
+- Bushes and ferns slow anyone pushing through them, and running or sprinting through them rustles loudly enough for
+  bots to hear from further away.
+- The smoke and flash bombs are louder, and the flash bomb's pop now echoes round the field as it fades.
+
 ### Wood steps, metal bangs and night woods
 - Footsteps on wooden floors, when you walk, sprint or land a jump, are now recorded wood sounds: five different steps, so no two in a row sound the same.
 - Steps on wooden floors are as easy to hear as steps on concrete.
