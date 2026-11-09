@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Map models look used
+- Every map's models now look used: grime at their feet, thin dirty streaks down their sides, and faint stains and dust on their tops.
+- Depot's plywood walls, crates, containers and racking, and Woodland's kit, tyres and trunks all wear this way.
+- No two props wear alike, and tree leaves stay clean.
+- Part of the Sunlit Concrete look.
+
 ### Woodland's structures are built from timber
 - The Tower is a timber watch tower: braced legs on concrete piers, a board deck walled in on every side but the stair's head, a low roof on posts and a closed stair with handrails.
 - The Tower's walls now close its corners and both sides of the stair's head, so it stops BBs all round; you look out over the walls.
