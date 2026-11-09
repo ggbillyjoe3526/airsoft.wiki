@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot's first map models
+- Depot's plywood walls are now the game's own model: birch sheets between screwed battens, with nails, patches, a rail, skirting and a cap, and shorter versions under and over the windows.
+- Crates on Depot and Woodland are now wooden crates on pallets, with perforated steel edges, clips and stencilled arrows.
+- Depot's shipping containers are corrugated containers with ribbed doors, bright steel locking bars, hinges and corner castings, still in each container's own paint; the Box is built from container walls and a roof.
+- Every map's doors are now two-panel honey-oak doors with a handle and keyhole, set in a frame with architraves, sized for each map, instead of plain green slabs.
+
 ### Depot's racking and furniture, modelled
 - Depot's pallet racking, steel drums, plastic barrels, pallets, sofas, office desks and steel lockers are new models
   made from real reference photos, and the Practice Range has a kit rack of replica stands, hooks and cases.
