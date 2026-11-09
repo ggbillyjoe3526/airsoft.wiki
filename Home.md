@@ -31,7 +31,7 @@ decide a fight more than the gear you carry.
 
 ## Where the game is today
 
-Airsoft is in early development. The latest download is **0.1 Dev 1 (2026-10-30)**. Everything on these pages describes the game as it is built
+Airsoft is in early development. The latest download is **0.1 Dev 2 (2026-11-09)**. Everything on these pages describes the game as it is built
 today, and the numbers in the tables are read straight from the game's own files, so they change when the game is
 tuned. The game runs on Windows, with a Linux build too. Its look is still greybox: plain shapes and colours, with the
 finished models coming later ([Roadmap](Roadmap)).
