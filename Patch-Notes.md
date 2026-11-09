@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland's north bridge without the glowing marks
+- From Medium graphics up, the trees, grass and spruces near Woodland's north bridge no longer draw as black shapes with a white glow round them.
+
 ### Depot's first map models
 - Depot's plywood walls are now the game's own model: birch sheets between screwed battens, with nails, patches, a rail, skirting and a cap, and shorter versions under and over the windows.
 - Crates on Depot and Woodland are now wooden crates on pallets, with perforated steel edges, clips and stencilled arrows.
