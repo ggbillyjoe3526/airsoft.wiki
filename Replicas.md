@@ -19,7 +19,7 @@ each replica as it comes, before [parts and power sources](Parts-and-Power).
 |  | GBB Pistol | AEG Rifle | Cyber Pistol | Sniper Rifle |
 |---|---|---|---|---|
 | **Class** | pistol | rifle | pistol | sniper |
-| **Unlocks** | from the start | from the start | level 10 | level 5 |
+| **Unlocks** | from the start | from the start | level 15 | level 5 |
 | **Muzzle energy** | 0.52 J | 0.97 J | 1.0 J | 1.9 J |
 | **Factory BB weight** | 0.2 g | 0.25 g | 0.25 g | 0.3 g |
 | **Muzzle speed** | 72 m/s | 88 m/s | 89 m/s | 113 m/s |
@@ -70,7 +70,7 @@ the start.
 
 ## Cyber Pistol
 
-A futuristic electric pistol, unlocked at level 10, the top of the [levels](Levels-and-Unlocks). It fires **single
+A futuristic electric pistol, unlocked at level 15, the top of the [levels](Levels-and-Unlocks). It fires **single
 shots, bursts or full auto**, faster than the rifle from big magazines, with almost no kick (the table above has
 its numbers). Its battery is built in, so
 no power source fits it, and only the Weapon Torch fits it.

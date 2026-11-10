@@ -27,13 +27,13 @@ the springs a painted rifle spring in each spring's colour.
 |  | Fits | Unlocks | Energy | Fire rate | Recoil |
 |---|---|---|---|---|---|
 | **Standard Battery** | AEG Rifle (battery) | from the start | – | – | – |
-| **11.1 V LiPo Battery** | AEG Rifle (battery) | level 8 | – | +15 % | – |
+| **11.1 V LiPo Battery** | AEG Rifle (battery) | level 11 | – | +15 % | – |
 | **Green Gas** | GBB Pistol (gas) | from the start | – | – | – |
-| **Red Gas** | GBB Pistol (gas) | level 6 | +10 % | – | +10 % |
-| **Black Gas** | GBB Pistol (gas) | level 9 | +20 % | – | +20 % |
+| **Red Gas** | GBB Pistol (gas) | level 8 | +10 % | – | +10 % |
+| **Black Gas** | GBB Pistol (gas) | level 13 | +20 % | – | +20 % |
 | **M130 Spring** | Sniper Rifle (spring) | level 5 | – | – | – |
-| **M140 Spring** | Sniper Rifle (spring) | level 7 | +10 % | -5 % | +10 % |
-| **M150 Spring** | Sniper Rifle (spring) | level 9 | +20 % | -10 % | +20 % |
+| **M140 Spring** | Sniper Rifle (spring) | level 9 | +10 % | -5 % | +10 % |
+| **M150 Spring** | Sniper Rifle (spring) | level 14 | +20 % | -10 % | +20 % |
 
 ## Optics
 
@@ -50,7 +50,7 @@ time (the HUD shows it), and it keeps that zoom through the match.
 |---|---|---|---|---|---|---|
 | **Red Dot** | AEG Rifle, Sniper Rifle | level 1 | ×1.25 | – | no | ×1.25 |
 | **2x Scope** | AEG Rifle, Sniper Rifle | level 5 | ×2 | ×1.6 | yes | ×2 |
-| **Variable Scope** | AEG Rifle, Sniper Rifle | level 8 | ×2 | ×1.9 | yes | ×6 |
+| **Variable Scope** | AEG Rifle, Sniper Rifle | level 10 | ×2 | ×1.9 | yes | ×6 |
 
 - **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye.
 
@@ -61,7 +61,7 @@ A grip under the rail. **Shake** is how long the wobble of a sprint or a landing
 |  | Fits | Unlocks | Handling | Shake |
 |---|---|---|---|---|
 | **Vertical Grip** | AEG Rifle, Sniper Rifle | level 2 | ×1.25 | ×0.6 |
-| **Angled Grip** | AEG Rifle, Sniper Rifle | level 6 | ×0.8 | ×1.3 |
+| **Angled Grip** | AEG Rifle, Sniper Rifle | level 7 | ×0.8 | ×1.3 |
 
 A vertical grip is slower to bring up but steadier after a sprint; an angled grip is quicker but shakier. Your left
 hand holds the grip you fit: it wraps a vertical grip, and with an angled one cups the handguard with the palm
@@ -85,7 +85,7 @@ magazine holds and **Carried** adds magazines to the replica's own (you always c
 |  | Fits | Unlocks | Capacity | Carried | Reload | Draw | Rattles |
 |---|---|---|---|---|---|---|---|
 | **Hi-Cap Magazine** | AEG Rifle | level 3 | ×2 | -2 | – | – | yes |
-| **Low-Cap Magazine** | AEG Rifle | level 6 | ×0.5 | +2 | ×0.75 | ×0.9 | no |
+| **Low-Cap Magazine** | AEG Rifle | level 7 | ×0.5 | +2 | ×0.75 | ×0.9 | no |
 | **Extended Magazine** | GBB Pistol | level 3 | ×1.5 | – | – | ×1.35 | no |
 
 - **Looks:** each is its replica's own magazine at another length. The hi-cap is a third longer, with a winding wheel
@@ -98,8 +98,8 @@ magazine holds and **Carried** adds magazines to the replica's own (you always c
 
 |  | Fits | Unlocks | Energy | Spread | Handling |
 |---|---|---|---|---|---|
-| **Tight-Bore Barrel** | AEG Rifle | level 5 | +3 % | ×0.85 | – |
-| **Long Barrel** | AEG Rifle | level 9 | +10 % | ×0.9 | ×1.15 |
+| **Tight-Bore Barrel** | AEG Rifle | level 6 | +3 % | ×0.85 | – |
+| **Long Barrel** | AEG Rifle | level 12 | +10 % | ×0.9 | ×1.15 |
 
 The tight bore is the accuracy pick: tighter groups at no handling cost. The long barrel is the reach pick: the most
 energy and a little tighter, but front-heavy. Both count toward the site limit. Each goes inside the rifle: the tight

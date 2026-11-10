@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Level cap goes up to 15
+- Every level now unlocks something, spread more evenly: the M140 Spring at 9, the LiPo battery at 11, Black Gas at 13, the M150 Spring at 14.
+- Levels 1 to 10 take the same XP as before, so your level doesn't change and you keep everything you've unlocked.
+- Levels 11 to 15 take 1,400 to 1,800 XP each, about 58 matches on Normal to the top.
+
 ### Depot lit by its lamps alone
 - On High and Ultra, no sunlight gets into Depot's hall any more: every roof lamp lights the whole hall, wide and soft, blending into one even light with no visible cone.
 - Shadows under racking, crates and players stay dark, but you can still make out what and who is in them, even inside the tunnels through the racking.
@@ -147,12 +152,15 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Level cap goes up to 15
+- The level cap goes from 10 to 15, with a new replica every five levels: the Sniper Rifle at 5, the Compact SMG at 10 and the Cyber Pistol at 15.
+
 #### Compact SMG in development
 - A new Compact SMG is in development: a compact electric SMG for close quarters, in Settings › Dev › Dev content.
 - It fires 18 BBs a second from 45-BB magazines that empty in about 2.5 s, with a quicker draw and reload and 8 % quicker movement than a rifle.
 - It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
 - Its 0.20 g BBs at 0.75 J reach about 27 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
-- It has semi and full auto, unlocks at level 7 and has no grips, barrels or extra magazines.
+- It has semi and full auto, unlocks at level 10 and has no grips, barrels or extra magazines.
 - Some bots carry it in the Breacher kit. It looks like the AEG Rifle for now and uses stand-in sounds.
 
 ## 0.1 Dev 2 (2026-11-09)

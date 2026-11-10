@@ -1,8 +1,8 @@
 # Levels and Unlocks
 
 Everyone starts with a full kit that can win any match. Playing earns **XP**, XP raises your **level**, and each
-level unlocks more replicas, power sources and parts to play with. Unlocks are kept for good, and nothing is for sale:
-there are no microtransactions, loot boxes or paid advantages.
+level unlocks more replicas, power sources and parts to play with, with a new replica every five levels. Unlocks are
+kept for good, and nothing is for sale: there are no microtransactions, loot boxes or paid advantages.
 
 ## What each level unlocks
 
@@ -13,12 +13,17 @@ there are no microtransactions, loot boxes or paid advantages.
 | **2** | 300 | 400 | Vertical Grip, Red Laser |
 | **3** | 400 | 800 | Hi-Cap Magazine, Extended Magazine |
 | **4** | 500 | 1300 | Silencer |
-| **5** | 600 | 1900 | Tight-Bore Barrel, Sniper Rifle, M130 Spring, 2x Scope |
-| **6** | 700 | 2600 | Angled Grip, Low-Cap Magazine, Red Gas |
-| **7** | 800 | 3400 | M140 Spring |
-| **8** | 900 | 4300 | 11.1 V LiPo Battery, Variable Scope |
-| **9** | 1000 | 5300 | Long Barrel, Black Gas, M150 Spring |
-| **10** | 1200 | 6500 | Cyber Pistol |
+| **5** | 600 | 1900 | Sniper Rifle, M130 Spring, 2x Scope |
+| **6** | 700 | 2600 | Tight-Bore Barrel |
+| **7** | 800 | 3400 | Angled Grip, Low-Cap Magazine |
+| **8** | 900 | 4300 | Red Gas |
+| **9** | 1000 | 5300 | M140 Spring |
+| **10** | 1200 | 6500 | Variable Scope |
+| **11** | 1400 | 7900 | 11.1 V LiPo Battery |
+| **12** | 1500 | 9400 | Long Barrel |
+| **13** | 1600 | 11000 | Black Gas |
+| **14** | 1700 | 12700 | M150 Spring |
+| **15** | 1800 | 14500 | Cyber Pistol |
 
 Locked items stay listed in the [Loadout](Loadout), greyed out with **LEVEL n**, so you can see what's coming. The
 side rail shows your level. At the top level, XP stops counting until more levels come in a later update.
@@ -48,8 +53,8 @@ A finished match pays:
   card calls them "Rounds won with you in them", so it can count fewer than the match's score.
 - **A shorter Custom match pays less:** Match played, Match won and each Round won are scaled by its rounds to win
   divided by 5 (never more than in full).
-- A first-to-5 match on Normal gives about 250 XP, so the first level comes after your first match and the top level
-  after about 25 matches on Normal (fewer on Hard).
+- A first-to-5 match on Normal gives about 250 XP, so the first level comes after your first match, level 10 after
+  about 26 matches on Normal and the top level, 15, after about 58 (about 39 on Hard).
 - The [Practice Range](Practice-Range) gives no XP, and nor does a match played with a Dev setting that changes how it
   plays.
 
