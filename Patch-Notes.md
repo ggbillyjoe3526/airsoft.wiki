@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot's roof and map pictures
+- Depot's roof is no longer crimson and violet. Its trusses and wall frames are galvanised grey steel, under a pale grey roof liner.
+- Red sprinkler pipes run along the roof, like a real warehouse.
+- The map pictures on the Match page, loading screen and menus are new, and show the Sunlit Concrete look.
+
 ### Map models look used
 - Every map's models now look used: grime at their feet, thin dirty streaks down their sides, and faint stains and dust on their tops.
 - Depot's plywood walls, crates, containers and racking, and Woodland's kit, tyres and trunks all wear this way.
@@ -35,7 +40,6 @@ Already built and on its way in the next download:
 - Concrete and plywood show their grain and light wear.
 - Woodland's grass is a darker, natural green.
 - Team blue and orange stay the strongest colours.
-- Depot's roof keeps its old colours for now.
 
 ### Woodland looks like a real wood
 - Ferns are now leafy clumps, and bushes are leafy shrubs instead of green balls.
