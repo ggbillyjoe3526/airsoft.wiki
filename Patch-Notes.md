@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot's worn lamps
+- Not every lamp in Depot's hall is new any more: twelve burn dimmer and warmer, three flicker now and then, and two are dead, leaving darker patches. They are the same lamps every match.
+- The dim and dead lenses show on every preset; on High and Ultra the lamps' light changes with them.
+
 ### Level track in pages
 - The Armory's line of level dots now shows ten levels at a time: the starting kit and levels 1 to 10, then levels 11 to 15.
 - Small arrows at each end of the line switch between the two pages.
