@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland trees look green
+- The trees past the fence on Woodland are green again, not white-grey, on every graphics setting.
+- The far trees fade into the distance later, so the treelines stay green out to the horizon.
+- The sunlit tops of the spruce thickets no longer look pale or white.
+- Thickets no longer show a plain green block between their spruces. The trees stand closer and their branches overlap.
+- The dark patch at the foot of each thicket is lower and shaded, so it reads as cover.
+
 ### Eye adaptation
 - A new graphics setting, **Eye adaptation**, on for High and Ultra: step into a dark tunnel or under the trees and your eyes open up over a second or two, so you can make out what is in there; step back into the light and it dazzles a moment, then settles.
 - Ordinary views look just as they did, and nights stay dark. Turn it off under Graphics › Custom.
