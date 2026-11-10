@@ -76,6 +76,7 @@ even greyed out, and becomes public when its tag changes after a playtest. Today
 
 | Content | Kind | About |
 |---|---|---|
+| **Kingsmere** | Map | A closed metro station on three levels, from the ticket hall down to the trains. |
 | **Compact SMG** | Replica | – |
 
 ## Versions and releases
