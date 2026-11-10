@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Menus, HUD and replicas in Sunlit Concrete
+- The menus and HUD are charcoal and off-white, with a pale bone accent on Play, Customise, Resume and the selection; team blue and orange stand out most.
+- Warnings and the Loadout's better and worse colours are a little quieter.
+- Replica paints are drawn matte and a little muted, like the maps' paint; every scheme keeps its two tones, and the Loadout's swatches match.
+- Part of the Sunlit Concrete look.
+
 ### Attack and Defend come first
 - The Match screen lists the modes as Attack / Defend at the top, then Elimination, then Practice.
 
@@ -17,8 +23,8 @@ Already built and on its way in the next download:
 - Hit sizes are unchanged, so a BB hits a target where it always did.
 
 ### Buttons answer your click
-- Every button in the menus and the pause menu dips in slightly and flashes a teal outline when you click it or press Enter on it.
-- With Reduced motion on, only the teal outline flashes.
+- Every button in the menus and the pause menu dips in slightly and flashes a pale outline when you click it or press Enter on it.
+- With Reduced motion on, only the outline flashes.
 
 ### Loadout swap
 - On the Loadout page, the PRIMARY and SECONDARY boxes' SWITCH REPLICA button now says SWAP.
