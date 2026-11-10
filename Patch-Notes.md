@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Lightly used magazines
+- The Hi-Cap and Low-Cap magazines for the AEG Rifle, and the Extended magazine for the GBB Pistol, now look used too.
+- They show faint scratches, rubbed edges and a little dust, the same as your replica's own magazine.
+- Bots' magazines stay plain.
+
 ### Woodland trees look green
 - The trees past the fence on Woodland are green again, not white-grey, on every graphics setting.
 - The far trees fade into the distance later, so the treelines stay green out to the horizon.
