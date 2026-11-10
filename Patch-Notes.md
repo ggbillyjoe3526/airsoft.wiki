@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot lit by its lamps alone
+- On High and Ultra, no sunlight gets into Depot's hall any more: every roof lamp lights the whole hall, wide and soft, blending into one even light with no visible cone.
+- Shadows under racking, crates and players stay dark, but you can still make out what and who is in them, even inside the tunnels through the racking.
+- Low and Medium look as before.
+
 ### Menus, HUD and replicas in Sunlit Concrete
 - The menus and HUD are charcoal and off-white, with a pale bone accent on Play, Customise, Resume and the selection; team blue and orange stand out most.
 - Warnings and the Loadout's better and worse colours are a little quieter.
