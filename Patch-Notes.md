@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Retro filter: a 1990s console look
+- Settings › Dev › Retro pixels is now Retro filter, and the view looks like a 1990s console game instead of Doom.
+- The picture is 240 lines of square pixels, with smooth 15-bit colour and a fine dither instead of hard colour bands.
+- Props, racks, trees and doors have corners that wobble slightly as you move.
+- Wall and floor textures swim a little, and a soft haze falls over things from about 12 m.
+- Two sliders: Lines (120 to 480) and Shades (4 to 32).
+- Turning the filter off brings back the map's own haze exactly.
+- An old save's Retro pixels switch carries over; its old size and shade settings don't.
+
 ### Depot's worn lamps
 - Not every lamp in Depot's hall is new any more: twelve burn dimmer and warmer, three flicker now and then, and two are dead, leaving darker patches. They are the same lamps every match.
 - The dim and dead lenses show on every preset; on High and Ultra the lamps' light changes with them.
