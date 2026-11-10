@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Finer light on Ultra
+- On Ultra, shadows in corners and under crates, racking and pallets are crisper, so objects sit on the floor instead of floating.
+- Bounce light is worked out in finer detail near you, so thin walls and tree trunks keep their shade. Reflections on screen are sharper.
+- Low, Medium and High look and run exactly as before. Ultra is for the most powerful graphics cards.
+
 ### Lightly used magazines
 - The Hi-Cap and Low-Cap magazines for the AEG Rifle, and the Extended magazine for the GBB Pistol, now look used too.
 - They show faint scratches, rubbed edges and a little dust, the same as your replica's own magazine.
