@@ -206,6 +206,19 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Kingsmere's working lifts
+- Press G at a lift door in Kingsmere to call the car.
+- Inside, look at a floor's button and press G to ride there. The HUD names the floor.
+- One car waits in the ticket hall, the other at the platforms.
+- A car takes 4 people. Its doors open in 1.5 s, and it rides 4 s a floor.
+- The car stops on the way at floors someone called, and holds its doors open for 2 s at each stop.
+- Doors won't shut on someone in the doorway or while a hit player is aboard.
+- A fifth rider sounds the buzzer.
+- Bots ride the lifts when that is quicker than the stairs, and step back out of an over-full car.
+- Walk-offs always take the stairs.
+- Lit buttons glow warm white.
+- The chime, doors, motor, button beep and buzzer are placeholder sounds until a real lift is recorded.
+
 #### Compact SMG has its own model
 - The Compact SMG no longer borrows the AEG Rifle's look. It is a classic-style compact SMG with a stamped receiver and a curved steel magazine.
 - Its iron sights are a knurled drum rear sight whose ghost ring frames the hooded front post. Any optic removes them.
@@ -220,7 +233,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Close quarters above, with one long 58 m line along the south platform.
 - In Attack / Defend, flag A is inside the south train and flag B is on the stair's half landing. The flag poles are shorter to fit inside the train.
 - Strip lamps light every level on High and Ultra. Medium draws the station in flat shade.
-- It is a greybox: plain shapes with no station models yet. The lift shafts are shut and bots don't use lifts yet.
+- It is a greybox: plain shapes with no station models yet.
 
 #### Level cap goes up to 15
 - The level cap goes from 10 to 15, with a new replica every five levels: the Sniper Rifle at 5, the Compact SMG at 10 and the Cyber Pistol at 15.
