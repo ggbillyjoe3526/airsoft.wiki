@@ -185,6 +185,14 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Compact SMG has its own model
+- The Compact SMG no longer borrows the AEG Rifle's look. It is a classic-style compact SMG with a stamped receiver and a curved steel magazine.
+- Its iron sights are a knurled drum rear sight whose ghost ring frames the hooded front post. Any optic removes them.
+- Small rails: a short top rail for optics, and a short rail each side of the handguard for a laser (left) and a torch (right). No grips.
+- Optics, lasers, torches and silencers fit its own rails and barrel. Your hands hold it with its own grip and change its magazine.
+- Inspect pulls the cocking handle back, flicks it up into its notch and slaps it home. Bots carry a lighter copy.
+- In your hands it looks lightly used, like the AEG Rifle and GBB Pistol: faint scratches and rubbed edges, the magazine the most worn.
+
 #### Kingsmere in development
 - A new map is in development: Kingsmere, an abandoned metro station on three levels, in Settings › Dev › Dev content.
 - A stair and ramps lead down to two platforms beside abandoned trains, where the Tunnel team comes out from the running tunnels.
@@ -202,7 +210,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
 - Its 0.20 g BBs at 0.75 J reach about 27 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
 - It has semi and full auto, unlocks at level 10 and has no grips, barrels or extra magazines.
-- Some bots carry it in the Breacher kit. It looks like the AEG Rifle for now and uses stand-in sounds.
+- Some bots carry it in the Breacher kit. It uses stand-in sounds for now.
 
 ## 0.1 Dev 2 (2026-11-09)
 
