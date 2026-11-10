@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Climb onto platforms
+- Press Jump at a ledge about knee-high to waist-high whose flat top runs on, like a station platform's edge, to climb up onto it.
+- "Space to climb" shows under the crosshair; you pull up in about half a second and your replica is held low until you're up.
+- Crates and props are still only vaulted.
+- Bots climb up onto platforms and drop back down the same way.
+- Bots lean in with high knees going up stairs and sit back on softer steps going down.
+
 ### Finer light on Ultra
 - On Ultra, shadows in corners and under crates, racking and pallets are crisper, so objects sit on the floor instead of floating.
 - Bounce light is worked out in finer detail near you, so thin walls and tree trunks keep their shade. Reflections on screen are sharper.
@@ -205,6 +212,9 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### In development: Kingsmere
+- Kingsmere's steps at the ends of the track pits are gone; you climb out over the platform edge instead.
 
 #### Kingsmere's working lifts
 - Press G at a lift door in Kingsmere to call the car.
