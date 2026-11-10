@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot hall lit by its lamps alone
+- On High and Ultra, Depot's hall floor and walls no longer glow with sun bouncing in; Low and Medium keep it.
+
 ### Woodland's stream
 - A shallow stream runs down Woodland's old river bed. Wading slows you to about 60% pace.
 - Every stride in the water splashes, even walking or crouched, and bots hear it from about 16 m.
