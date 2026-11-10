@@ -6,6 +6,17 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Buttons answer your click
+- Every button in the menus and the pause menu dips in slightly and flashes a teal outline when you click it or press Enter on it.
+- With Reduced motion on, only the teal outline flashes.
+
+### Loadout swap
+- On the Loadout page, the PRIMARY and SECONDARY boxes' SWITCH REPLICA button now says SWAP.
+
+### Level stays on the rail
+- Your level at the foot of the left rail no longer disappears when Settings › Dev › Disable levelling is on.
+- It stays there greyed out, and hovering it says levelling is off.
+
 ### Countdown beeps
 - Each round's 3, 2, 1 countdown now beeps on every number, with the same short beep each time.
 - The referee's whistle still blows at GO! with no beep.
