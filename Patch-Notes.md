@@ -997,52 +997,8 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
-#### The Street becomes dev content
-- The Street is now dev content: it shows on the Match page only with Settings › Dev › Dev content on, and a match there
-  gives no XP and stays out of your records.
-
-#### Map backgrounds
-- The Street has its own background sound by day and by night.
-
-#### Maps
-- The Street: wheelie bins put out halfway down the Path's long straight give attackers somewhere to stop on it.
-
 #### Scope and HUD fixes
 - Turning Dev content on or off in Settings now updates the Loadout page straight away.
-
-#### A new Match page
-- Woodland and The Street have new pictures.
-
-#### Bigger teams
-- Every map now plays 6v6 by default: Depot, Woodland and The Street.
-
-#### Railings follow-up
-- The Street's metal railings no longer muffle sound: footsteps, shots and BB hits behind them sound open.
-
-#### See-through railings
-- The Street's waist-high metal railings are real bars now, so you can see through them.
-
-#### Go there goes quiet, and bots see through glass
-- Bots see you through the glass in The Street's House windows and bus shelter, just as you can, and no longer treat glass as cover.
-
-#### The Street is dressed
-- On The Street, parked cars, vans and box lorries are now proper models, painted in the street's own colours, never a team colour.
-- Bins, skips, street lamps and trees now fill The Street.
-- The House has settees, a dining table, kitchen units and a fridge.
-- Each new model fills the same space as the block it replaces, so what you see is what stops a BB.
-- Railings, fences, hedges, kiosks, the bus shelter and the roadworks are still plain coloured blocks.
-
-#### The Street
-- A third map, The Street: a terraced street, 104 by 162 m, by day or night, 5v5 or 6v6, with 3-minute rounds.
-- Defenders start on the railway embankment to the north, attackers on the Bottom street to the south.
-- Three lanes: the left road behind the west terrace's back gardens, the Path between railed front gardens, and the back lane with the right road.
-- Most front gates on the Path are shut; three open pockets let you through.
-- The lanes link through the Lane, the Pend (a covered passage under a terrace), the arch and the open Field.
-- Flag A is in the House's living room, reached by its back door, front door, a hall and a kitchen.
-- You can see through every window of the House, but only the open half of the front window lets a BB through.
-- Flag B sits on car park B's island.
-- Railings and window sills are 1 m high, too high to vault.
-- Every street lamp lights a pool of light at night.
 
 ## 0.1 Dev 1 (2026-10-30)
 
