@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Eye adaptation
+- A new graphics setting, **Eye adaptation**, on for High and Ultra: step into a dark tunnel or under the trees and your eyes open up over a second or two, so you can make out what is in there; step back into the light and it dazzles a moment, then settles.
+- Ordinary views look just as they did, and nights stay dark. Turn it off under Graphics › Custom.
+
 ### Replicas look used
 - Your AEG Rifle and GBB Pistol now show light use: faint scratches, more on the magazines and the pistol's slide.
 - Edges rubbed by your hands and gear look worn, and a little dust sits in the recesses.
