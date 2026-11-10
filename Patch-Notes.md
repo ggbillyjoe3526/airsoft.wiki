@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Replicas look used
+- Your AEG Rifle and GBB Pistol now show light use: faint scratches, more on the magazines and the pistol's slide.
+- Edges rubbed by your hands and gear look worn, and a little dust sits in the recesses.
+- Metal parts wear to bare metal only where they are rubbed hard.
+- The wear shows in first person, on Inspect, on the Customise turntable and in the menu pictures, in every paint scheme and in Realistic colours.
+- The wear follows the look's wear setting, so a preset with wear at 0 shows clean replicas.
+- Bots' replicas, the Cyber Pistol and the Sniper Rifle look as before.
+
 ### Retro filter: a 1990s console look
 - Settings › Dev › Retro pixels is now Retro filter, and the view looks like a 1990s console game instead of Doom.
 - The picture is 240 lines of square pixels, with smooth 15-bit colour and a fine dither instead of hard colour bands.
