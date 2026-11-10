@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Scope glass at the hip looks ahead
+- At the hip, the 2x Scope and Variable Scope glass now shows what the scope points at, straight along its barrel.
+- The hip view comes from the point where the scope's line passes nearest your eye, never more than 25 cm away, so it can't show through a wall you stand against.
+- The glass stays clear, unmagnified and lightly tinted; aiming (zoom and reticle) is unchanged.
+- Low graphics still show a still tint.
+
 ### Level cap goes up to 15
 - Every level now unlocks something, spread more evenly: the M140 Spring at 9, the LiPo battery at 11, Black Gas at 13, the M150 Spring at 14.
 - Levels 1 to 10 take the same XP as before, so your level doesn't change and you keep everything you've unlocked.
