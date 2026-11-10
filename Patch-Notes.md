@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Attack and Defend come first
+- The Match screen lists the modes as Attack / Defend at the top, then Elimination, then Practice.
+
 ### The Practice Range has its own models
 - White steel plates hang from timber posts in black H-stands, and the swinger hangs from its own frame.
 - Figure targets are flat plywood cut-outs, standing and crouched, on hinge plates, with a motor box, rails and a trolley for the movers.
