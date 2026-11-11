@@ -258,6 +258,9 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Map pictures
+- The map pictures on the Match page, the loading screen and the menu backdrop are rendered again: Woodland's far trees are green, Depot shows its worn lamps, and Subway shows its tiled station instead of a grey box.
+
 #### Balance: parts as trade-offs, the Sniper and SMG, bots and flashes
 - The Compact SMG's hop-up dial tops out lower, so at its best it reaches about 31 m (was 35); as it comes it is unchanged.
 
