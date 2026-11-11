@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Real sounds for steps, landings and the lift
+- Footsteps and jump landings on soil and metal now use real recordings.
+- Wading through Woodland's stream now uses a real recording.
+- The lift chime, button and buzzer and the BB landing in water are still computer-made.
+
 ### Balance: parts as trade-offs, the Sniper and SMG, bots and flashes
 - The 11.1 V LiPo battery now kicks 10 % harder as well as firing 15 % faster.
 - The Tight-Bore Barrel costs a little energy (5 %, a little less reach) for its tighter groups.
@@ -257,6 +262,11 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Real sounds for steps, landings and the lift
+- Subway's lift doors and the lift setting off now use a real lift (Dev content).
+- Subway has its own background, a recorded tunnel (Dev content).
+- The Compact SMG's motor buzz has a little electric toothbrush whir under it (Dev content).
 
 #### Map pictures
 - The map pictures on the Match page, the loading screen and the menu backdrop are rendered again: Woodland's far trees are green, Depot shows its worn lamps, and Subway shows its tiled station instead of a grey box.
