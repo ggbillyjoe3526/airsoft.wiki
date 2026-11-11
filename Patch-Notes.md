@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A proper shirt collar at the back of the neck
+- Player and bot figures no longer show a dark V at the back of the neck when seen from behind.
+- The shirt collar now goes all the way round the neck and sits a little higher at the back, like a real shirt's.
+- The neck stays tucked inside the collar when a figure aims up, down or with its cheek on the stock.
+- The sand scarf worn with the boonie hat now sits on the collar like a neck gaiter.
+
 ### Fixes from the preliminary Dev 3 pass
 - Door frames on Depot and Woodland now sit in their walls; before, each one stood about a hand's width proud of the
   wall face the door hangs on.
