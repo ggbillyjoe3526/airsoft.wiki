@@ -245,6 +245,16 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Climbing and Subway's lifts
+- Jump climbs only onto floors and platforms: Depot's desks and sofa, Subway's benches and the Range's long crate can
+  no longer be climbed from an end.
+- A full lift no longer waits forever for a bot left on the landing (it pressed the button every moment, beeping); the
+  car leaves and comes back for it.
+- Bots riding a lift stand in its corners, so none is pushed into the doorway holding the doors open.
+- Hit while riding a lift, you wait for the doors before walking off, and walk off from the floor you arrived at.
+- A smoke or flash bomb dropped in a lift rides with the car instead of floating in the shaft.
+- Bots call a contact in a lift car "Lift".
+
 #### Fixes from the preliminary Dev 3 pass
 - The Loadout's Spread now reads from the hip, as the wiki gives it: the Sniper Rifle shows 0.60°, not 0.10°. The
   Compact SMG's sheet shows its quicker pace and its steadier spread on the move.
