@@ -28,7 +28,7 @@ each replica as it comes, before [parts and power sources](Parts-and-Power).
 | **Magazines carried** | 4 | 4 | 3 | 4 |
 | **Reload** | 1.2 s | 1.8 s | 1.1 s | 2.2 s |
 | **Draw** | 0.3 s | 0.45 s | 0.28 s | 0.65 s |
-| **Spread from the hip** | 0.8° | 0.45° | 0.3° | 0.6° |
+| **Spread from the hip** | 0.8° | 0.45° | 0.3° | 1° |
 | **Recoil per shot** | 0.5° | 0.18° | 0.06° | 0.4° |
 | **Site limit** | 1.0 J | 1.2 J | 1.0 J | 2.3 J |
 

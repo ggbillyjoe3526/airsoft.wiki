@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Balance: parts as trade-offs, the Sniper and SMG, bots and flashes
+- The 11.1 V LiPo battery now kicks 10 % harder as well as firing 15 % faster.
+- The Tight-Bore Barrel costs a little energy (5 %, a little less reach) for its tighter groups.
+- The Red Dot is now the quickest sight to raise (0.85 of the iron sights' time).
+- The Sniper Rifle is much wider from the hip (ten times its aimed spread, was six): aim it.
+- Normal and Hard bots that see your flash bomb coming may turn away from it (Hard more often); Easy bots never do.
+
 ### A proper shirt collar at the back of the neck
 - Player and bot figures no longer show a dark V at the back of the neck when seen from behind.
 - The shirt collar now goes all the way round the neck and sits a little higher at the back, like a real shirt's.
@@ -250,6 +257,9 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Balance: parts as trade-offs, the Sniper and SMG, bots and flashes
+- The Compact SMG's hop-up dial tops out lower, so at its best it reaches about 31 m (was 35); as it comes it is unchanged.
 
 #### Climbing and Subway's lifts
 - Jump climbs only onto floors and platforms: Depot's desks and sofa, Subway's benches and the Range's long crate can
