@@ -263,6 +263,17 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Subway station gets lamps and dressing
+- Every station ceiling now has a caged industrial strip lamp in place of the plain glowing panels.
+- The running tunnels have black caged bulkhead lamps with glowing glass on their walls.
+- The station is called Copperhill on its name boards.
+- Hanging way-out signs read "Way out" one way and "Platforms" the other.
+- Thirteen posters, from "Call your hits" and "Goggles on" to adverts for a lido, a tea, a lemonade and a jazz club.
+- Huge 6 x 3 m posters hang on the walls across the tracks.
+- Clocks, CCTV cameras, fire extinguishers and litter bins fill the station.
+- "Stay behind the yellow line" marks the platform edges.
+- The new props are for looks only: nothing blocks you, a bot or a BB.
+
 #### Subway shots echo
 - On Subway, every replica's shot is a little louder and rings off the tiles with a short underground echo.
 - The echo is light and fades in well under a second, and bots' shots echo the same way as yours.
