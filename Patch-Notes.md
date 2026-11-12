@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### A plain hall floor
+- The halls' floor is now plain, smooth pale grey in place of the speckled terrazzo.
+- The passages keep their small tiles.
+
 ### Cyber Pistol has a new grip
 - The Cyber Pistol has a new grip, rounded like the GBB Pistol's, with finger grooves on the front and a rounded base pad under the foot.
 - The back of the grip now runs straight from under the tang to the heel, so it is less curved.
@@ -317,6 +321,13 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### More detail in Subway's interiors
+- Subway's halls, passages and plant rooms have more detail: a dark skirting, a green tile band at waist height and a frieze over the posters.
+- Cable conduit and pipes run under the ceilings, with access hatches in the ceilings and vents high on the tall rooms' walls.
+- Drains run along the halls' walls, and each plant room has a grey-green service door.
+- Yellow tactile strips mark the top and bottom of each escalator and stair.
+- None of the new detail covers a sign or poster. It is for looks only and doesn't stop BBs or players.
 
 #### Subway's works models
 - Subway's tracks, platforms and plant room now have models in place of grey boxes (Dev content).
