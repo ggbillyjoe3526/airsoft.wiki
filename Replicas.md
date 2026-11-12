@@ -20,9 +20,9 @@ each replica as it comes, before [parts and power sources](Parts-and-Power).
 |---|---|---|---|---|
 | **Class** | pistol | rifle | pistol | sniper |
 | **Unlocks** | from the start | from the start | level 15 | level 5 |
-| **Muzzle energy** | 0.52 J | 0.97 J | 1.0 J | 1.9 J |
+| **Muzzle energy** | 0.7 J | 0.97 J | 1.0 J | 1.9 J |
 | **Factory BB weight** | 0.2 g | 0.25 g | 0.25 g | 0.3 g |
-| **Muzzle speed** | 72 m/s | 88 m/s | 89 m/s | 113 m/s |
+| **Muzzle speed** | 84 m/s | 88 m/s | 89 m/s | 113 m/s |
 | **Fire rate** | 7 BBs/s | 13 BBs/s | 14 BBs/s | 0.8 BBs/s |
 | **Magazine** | 18 BBs | 60 BBs | 30 BBs | 25 BBs |
 | **Magazines carried** | 4 | 4 | 3 | 4 |
@@ -120,7 +120,7 @@ cardboard and on a player, so you hear what a shot hit.
 Every replica can load any BB weight from **0.20 g to 0.40 g**, picked per replica in the [Loadout](Loadout). A
 heavier BB leaves the barrel slower but keeps its speed further out and holds its line better in the wind; a lighter
 one is quicker up close but drifts more. A hop-up can only lift so much: past a replica's
-best weight the BB drops short (the AEG Rifle's is about 0.32 g, the GBB Pistol's about 0.28 g), and only the Sniper
+best weight the BB drops short (the AEG Rifle's is about 0.32 g, the GBB Pistol's about 0.22 g), and only the Sniper
 Rifle makes full use of 0.40 g. Each replica above lists its factory weight, and the Loadout's flight picture shows
 what a weight does before you play it.
 

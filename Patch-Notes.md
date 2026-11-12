@@ -6,14 +6,20 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### GBB Pistol shoots harder
+- The GBB Pistol now fires at 0.70 J, up from 0.52 J (274 fps with 0.20 g BBs, up from 237), like a real green-gas pistol.
+- Its BBs get there sooner, and it stays on target to about 29 m, up from 27 m. Red Gas takes it to about 31 m and Black Gas to about 32 m.
+- Its hop-up dial has a shorter range and comes set at 75 %. Tuned as far as it goes, the pistol reaches about as far as before (37 m), still short of the Cyber Pistol.
+- It is still a sidearm: single shots, a hard kick, a wide spread and 18 BBs a magazine.
+
 ### Shooting checked against real airsoft
 - Wind blows only on open fields: Woodland and the Range keep a breeze of 0.3 to 1.8 m/s, new every match.
 - Cold air is a little thicker, so BBs slow slightly sooner.
 - Gas replicas shoot softer in the cold, about 1.2 % less energy for each degree below 20 °C. Electric and spring replicas are unaffected.
-- The GBB Pistol holds its aim line to about 27 m at 20 °C and about 24 m on Woodland at night.
+- The GBB Pistol holds its aim line about 2 m less far on Woodland at night than at 20 °C.
 - The pause menu shows the field's air under the match line, such as "Air 16 °C · breeze 1.2 m/s" or "Air 20 °C · still air".
 - A map card's tooltip says whether the field is open to the breeze.
-- BB weights on the Loadout go up to 0.40 g, from 0.30 g. Heavier than 0.30 g only pays on the Sniper Rifle.
+- BB weights on the Loadout go up to 0.40 g, from 0.30 g. Heavier than 0.30 g pays on the Sniper Rifle and the AEG Rifle; the pistols lose reach with it.
 - The site energy limit is read with the BBs you load, so a heavier BB can no longer push a replica past its limit.
 
 ### Hits on running targets
@@ -306,6 +312,11 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Compact SMG shoots harder
+- The Compact SMG, in development under Settings › Dev › Dev content, now fires at 0.85 J, up from 0.75 J (302 fps, up from 284).
+- Its BBs get there sooner, and it stays on target to about 30 m, up from 27 m. Its best reach stays about 31 m, against the AEG Rifle's 39 m.
+- Its hop-up dial has a shorter range too. Loadouts you saved before keep the lift they had: the game turns their GBB Pistol and Compact SMG dials to the new ranges when it loads them.
+
 #### Subway's ceilings on Ultra
 - On Ultra, the Subway's ceilings and shade now pick up the lamps' bounced light, so they read dark grey instead of black.
 - High and the other maps look the same as before.
@@ -452,7 +463,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - A new Compact SMG is in development: a compact electric SMG for close quarters, in Settings › Dev › Dev content.
 - It fires 18 BBs a second from 45-BB magazines that empty in about 2.5 s, with a quicker draw and reload and 8 % quicker movement than a rifle.
 - It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
-- Its 0.20 g BBs at 0.75 J reach about 27 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
+- Its 0.20 g BBs at 0.85 J reach about 30 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
 - It has semi and full auto, unlocks at level 10 and has no grips, barrels or extra magazines.
 - Some bots carry it in the Breacher kit. It uses stand-in sounds for now.
 
