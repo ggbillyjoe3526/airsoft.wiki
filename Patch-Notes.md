@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Cyber Pistol has a new grip
+- The Cyber Pistol has a new grip, rounded like the GBB Pistol's, with finger grooves on the front and a rounded base pad under the foot.
+- The back of the grip now runs straight from under the tang to the heel, so it is less curved.
+- Its dark power cell with the pink ring still shows through a window in each side; the window is smaller and leans with the handle.
+- The pistol is the same size and plays exactly the same. Bots' Cyber Pistols have the new grip too.
+
 ### GBB Pistol shoots harder
 - The GBB Pistol now fires at 0.70 J, up from 0.52 J (274 fps with 0.20 g BBs, up from 237), like a real green-gas pistol.
 - Its BBs get there sooner, and it stays on target to about 29 m, up from 27 m. Red Gas takes it to about 31 m and Black Gas to about 32 m.
