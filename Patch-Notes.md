@@ -265,7 +265,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 
 #### Subway shots echo
 - On Subway, every replica's shot is a little louder and rings off the tiles with a short underground echo.
-- The echo lasts about a second, and bots' shots echo the same way as yours.
+- The echo is light and fades in well under a second, and bots' shots echo the same way as yours.
 - Silenced shots stay muffled, and every other map sounds exactly as before.
 
 #### Real sounds for steps, landings and the lift
