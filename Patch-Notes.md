@@ -306,6 +306,10 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Subway's ceilings on Ultra
+- On Ultra, the Subway's ceilings and shade now pick up the lamps' bounced light, so they read dark grey instead of black.
+- High and the other maps look the same as before.
+
 #### Subway lit as underground
 - The Subway no longer takes a cold blue cast from the outdoor sky on Low and High, so it feels underground.
 - On Medium, the Subway platforms and halls get real light and shade instead of one flat grey.
