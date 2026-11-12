@@ -306,6 +306,11 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Subway lit as underground
+- The Subway no longer takes a cold blue cast from the outdoor sky on Low and High, so it feels underground.
+- On Medium, the Subway platforms and halls get real light and shade instead of one flat grey.
+- Running on the Subway kicks up grey dust instead of white.
+
 #### Subway ticket hall and concourse look real
 - The ticket hall and concourse have real models in place of grey boxes.
 - A line of 14 slim ticket gates, each lane only one person wide, with a paddle door on each side.
