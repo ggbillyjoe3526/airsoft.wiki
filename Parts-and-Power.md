@@ -16,66 +16,80 @@ A replica with no parts plays exactly as it comes, and bots on the other team ca
 
 ## Power sources
 
-What drives the replica. A **battery** sets an electric replica's rate of fire; **gas** sets a gas replica's energy,
-and a stronger gas kicks harder too. A **spring** sets the Sniper Rifle's energy: a stronger one
-shoots and kicks harder and cycles a little slower. Energy still stops at the [site limit](Replicas#site-limits).
+What drives the replica. A **battery** sets an electric replica's rate of fire: the LiPo fires faster and kicks a
+third harder, so a held trigger climbs off a far target sooner. **Gas** sets a gas replica's energy, and a stronger
+gas kicks harder too: Green Gas is the one for quick follow-up shots, Red Gas reaches a little further, and Black Gas
+reaches furthest, kicks hardest and cycles the slide a little slower. A **spring** sets the Sniper Rifle's energy, how quickly you
+can work the bolt, how hard it kicks and how far the shot is heard. The M130 is the quick, quiet one: the fastest
+bolt, heard from less far. The M140 is the middle one: more reach for a slightly slower bolt and more kick. The M150
+is the long shot: the most reach, paid for with the slowest bolt, a kick that jumps the view through a scope and a
+crack heard from further. **Heard from** is how much further the shot is heard, by bots, on the minimap and on the
+sound cues. Energy still stops at the [site limit](Replicas#site-limits).
 
 The menus show each one as it looks at the field: the **Standard Battery** a red NiMH brick pack, the **11.1 V LiPo**
 a black stick pack with its balance lead, the gases one 1 litre can whose cap and shoulder are the gas's colour, and
 the springs a painted rifle spring in each spring's colour.
 
-|  | Fits | Unlocks | Energy | Fire rate | Recoil |
-|---|---|---|---|---|---|
-| **Standard Battery** | AEG Rifle (battery) | from the start | – | – | – |
-| **11.1 V LiPo Battery** | AEG Rifle (battery) | level 11 | – | +15 % | +10 % |
-| **Green Gas** | GBB Pistol (gas) | from the start | – | – | – |
-| **Red Gas** | GBB Pistol (gas) | level 8 | +10 % | – | +10 % |
-| **Black Gas** | GBB Pistol (gas) | level 13 | +20 % | – | +20 % |
-| **M130 Spring** | Sniper Rifle (spring) | level 5 | – | – | – |
-| **M140 Spring** | Sniper Rifle (spring) | level 9 | +10 % | -5 % | +10 % |
-| **M150 Spring** | Sniper Rifle (spring) | level 14 | +20 % | -10 % | +20 % |
+|  | Fits | Unlocks | Energy | Fire rate | Recoil | Heard from |
+|---|---|---|---|---|---|---|
+| **Standard Battery** | AEG Rifle (battery) | from the start | – | – | – | – |
+| **11.1 V LiPo Battery** | AEG Rifle (battery) | level 11 | – | +15 % | +30 % | – |
+| **Green Gas** | GBB Pistol (gas) | from the start | – | – | – | – |
+| **Red Gas** | GBB Pistol (gas) | level 8 | +10 % | – | +20 % | – |
+| **Black Gas** | GBB Pistol (gas) | level 13 | +20 % | -10 % | +40 % | – |
+| **M130 Spring** | Sniper Rifle (spring) | level 5 | – | – | – | -15 % |
+| **M140 Spring** | Sniper Rifle (spring) | level 9 | +10 % | -5 % | +20 % | – |
+| **M150 Spring** | Sniper Rifle (spring) | level 14 | +20 % | -10 % | +50 % | +20 % |
 
 ## Optics
 
 An optic on the top rail. With one fitted the iron sights come off completely, so nothing stands in its way, and
-aiming looks through it. The red dot is a compact sight on a low riser: a lit dot on clear glass, with the view open
-round it, and the quickest sight to raise. The 2x scope is a magnifier on a low hinged mount; it magnifies only inside its glass: the view round it
+aiming looks through it. Every optic is weight on the rail, so the replica is a little slower to bring up after a
+switch than on its iron sights: no sight is free. The red dot is a compact sight on a low riser: a lit dot on clear glass, with the view open
+round it, and the quickest sight to raise. The 2x scope is a magnifier on a low hinged mount, the quicker of the two
+scopes to raise; it magnifies only inside its glass: the view round it
 stays as it is, with nothing dark round the edge. At the hip a scope's glass is clear glass showing what the scope points at (on Low graphics, tinted glass); the
 magnified view and its reticle show only while you aim. The Variable Scope is a plain compact prism scope, one small
 dial on top, with a zoom: aimed
 through it, the mouse wheel (Zoom in and Zoom out in Settings › Controls) turns its zoom from 2x to 6x a step at a
-time (the HUD shows it), and it keeps that zoom through the match.
+time (the HUD shows it), and it keeps that zoom through the match. It is the slowest sight to raise.
 
-|  | Fits | Unlocks | Zoom | Raise time | In the glass | Zoom to |
-|---|---|---|---|---|---|---|
-| **Red Dot** | AEG Rifle, Sniper Rifle | level 1 | ×1.25 | ×0.85 | no | ×1.25 |
-| **2x Scope** | AEG Rifle, Sniper Rifle | level 5 | ×2 | ×1.6 | yes | ×2 |
-| **Variable Scope** | AEG Rifle, Sniper Rifle | level 10 | ×2 | ×1.9 | yes | ×6 |
+|  | Fits | Unlocks | Zoom | Raise time | In the glass | Zoom to | Draw |
+|---|---|---|---|---|---|---|---|
+| **Red Dot** | AEG Rifle, Sniper Rifle | level 1 | ×1.25 | ×0.85 | no | ×1.25 | ×1.1 |
+| **2x Scope** | AEG Rifle, Sniper Rifle | level 5 | ×2 | ×1.45 | yes | ×2 | ×1.1 |
+| **Variable Scope** | AEG Rifle, Sniper Rifle | level 10 | ×2 | ×2 | yes | ×6 | ×1.15 |
 
-- **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye.
+- **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye. **Draw** is the
+  time to bring the replica up with it fitted.
 
 ## Grips
 
-A grip under the rail. **Shake** is how long the wobble of a sprint or a landing stays in your aim.
+A grip under the rail. **Shake** is how long the wobble of a sprint or a landing stays in your aim. **Moving
+spread** is the share that is left of the extra spread walking, running and jumping add.
 
-|  | Fits | Unlocks | Handling | Shake |
-|---|---|---|---|---|
-| **Vertical Grip** | AEG Rifle, Sniper Rifle | level 2 | ×1.25 | ×0.6 |
-| **Angled Grip** | AEG Rifle, Sniper Rifle | level 7 | ×0.8 | ×1.3 |
+|  | Fits | Unlocks | Handling | Shake | Moving spread |
+|---|---|---|---|---|---|
+| **Vertical Grip** | AEG Rifle, Sniper Rifle | level 2 | ×1.15 | ×0.6 | ×0.8 |
+| **Angled Grip** | AEG Rifle, Sniper Rifle | level 7 | ×0.85 | ×1.4 | – |
 
-A vertical grip is slower to bring up but steadier after a sprint; an angled grip is quicker but shakier. Your left
+A vertical grip is the control pick: steadier while you move and sooner steady after a sprint, but slower to bring
+up. An angled grip is the speed pick: quicker to bring up and to raise a sight, but the wobble of a sprint stays
+longer. Your left
 hand holds the grip you fit: it wraps a vertical grip, and with an angled one cups the handguard with the palm
 against its swept face.
 
 ## Lasers
 
-|  | Fits | Unlocks | Spread |
-|---|---|---|---|
-| **Red Laser** | GBB Pistol, AEG Rifle | level 2 | ×0.8 |
+|  | Fits | Unlocks | Hip spread | Handling |
+|---|---|---|---|---|
+| **Red Laser** | GBB Pistol, AEG Rifle | level 2 | ×0.75 | ×1.05 |
 
 The laser is a closed unit under the GBB Pistol's rail, or on the left side rail of the AEG Rifle's handguard, just
-behind your left hand, its emitter flush in the front. It tightens the groups. The AEG's torch takes the right side
-rail, so the two fit together.
+behind your left hand, its emitter flush in the front. It is the part for shooting from the hip: with the sight down
+your shots group a quarter tighter (**Hip spread**), most useful on the move; with the sight raised to your eye it
+changes nothing, and the unit on the rail makes the replica a touch slower to bring up. The AEG's torch takes the
+right side rail, so the two fit together.
 
 ## Magazines
 
@@ -84,25 +98,25 @@ magazine holds and **Carried** adds magazines to the replica's own (you always c
 
 |  | Fits | Unlocks | Capacity | Carried | Reload | Draw | Rattles |
 |---|---|---|---|---|---|---|---|
-| **Hi-Cap Magazine** | AEG Rifle | level 3 | ×2 | -2 | – | – | yes |
-| **Low-Cap Magazine** | AEG Rifle | level 7 | ×0.5 | +2 | ×0.75 | ×0.9 | no |
+| **Hi-Cap Magazine** | AEG Rifle | level 3 | ×2 | -2 | ×1.25 | – | yes |
+| **Low-Cap Magazine** | AEG Rifle | level 7 | ×0.5 | +2 | ×0.7 | ×0.85 | no |
 | **Extended Magazine** | GBB Pistol | level 3 | ×1.5 | – | – | ×1.35 | no |
 
 - **Looks:** each is its replica's own magazine at another length. The hi-cap is a third longer, with a winding wheel
   under its base; the low-cap is short; the pistol's extended magazine sticks out below the grip, holes down its back.
 - **Rattles:** the loose BBs in a hi-cap rattle as you move, so bots close by hear you even walking.
-- The hi-cap carries as many BBs in all in fewer, rattling changes; the low-cap carries fewer BBs in all for a quick
-  change and draw. The pistol's extended magazine holds half as many again, for a slower draw.
+- The hi-cap carries as many BBs in all in fewer, rattling changes, each one slower; the low-cap carries fewer BBs
+  in all for the quickest change and draw. The pistol's extended magazine holds half as many again, for a slower draw.
 
 ## Barrels
 
 |  | Fits | Unlocks | Energy | Spread | Handling |
 |---|---|---|---|---|---|
-| **Tight-Bore Barrel** | AEG Rifle | level 6 | -5 % | ×0.85 | – |
-| **Long Barrel** | AEG Rifle | level 12 | +10 % | ×0.9 | ×1.15 |
+| **Tight-Bore Barrel** | AEG Rifle | level 6 | -5 % | ×0.8 | – |
+| **Long Barrel** | AEG Rifle | level 12 | +10 % | – | ×1.1 |
 
-The tight bore is the accuracy pick: tighter groups at no handling cost, for a little less energy and reach. The long barrel is the reach pick: the most
-energy and a little tighter, but front-heavy. Both count toward the site limit. Each goes inside the rifle: the tight
+The tight bore is the accuracy pick: tighter groups at no handling cost, for a little less energy and reach. The
+long barrel is the reach pick: the most energy, so the flattest and quickest shot, but no tighter, and front-heavy. Both count toward the site limit. Each goes inside the rifle: the tight
 bore's polished crown just shows in the flash hider, and the long barrel adds a 10 cm barrel extension that carries
 the flash hider or silencer out to its end.
 

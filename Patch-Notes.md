@@ -6,6 +6,22 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Every replica, part and power source has a job
+- The GBB Pistol is the quick sidearm: it draws in 0.22 s and reloads in 1.0 s, shoots tighter, and you run a little faster with it.
+- The Cyber Pistol keeps its rifle power, tight groups and pistol handling, but holds 30 BBs a magazine, with three magazines.
+- The Cyber Pistol's spread doubles when you run, sprint or jump, so stop or walk to shoot.
+- The Red Laser tightens only shots from the hip, by a quarter, and is a touch slower to bring up. Aimed shots are the same with or without it.
+- The Vertical Grip is steadier when moving and after a sprint, but slower to bring up. The Angled Grip is quicker up but shakier after a sprint.
+- The Tight-Bore Barrel gives tighter groups for a little less energy. The Long Barrel gives more energy and reach, is front-heavy, and is no tighter.
+- The Hi-Cap Magazine is now slower to change, and it still rattles. The Low-Cap is the quickest to change and to draw.
+- Every optic is a little slower to bring up than iron sights. The Red Dot is still the quickest sight to your eye.
+- The 2x Scope comes up a little quicker than before, and the Variable Scope a little slower.
+- The 11.1 V LiPo kicks noticeably harder for its faster fire.
+- Red Gas and Black Gas kick harder, and Black Gas cycles a little slower.
+- Springs now trade off: the M130 is quick and quiet (heard 15 % less far), the M140 is the middle one, and the M150 shoots hardest, kicks hardest and is heard a fifth further.
+- Customise shows "Heard from" on the spring cards.
+- Customise's cards show the new figures: "from the hip" on the laser, "moving" on the grips and "draw" on the optics.
+
 ### Real sounds for steps, landings and the lift
 - Footsteps and jump landings on soil and metal now use real recordings.
 - Wading through Woodland's stream now uses a real recording.
@@ -262,6 +278,9 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Every replica, part and power source has a job
+- The Sniper Rifle walks and runs a little slower. The AEG Rifle and Compact SMG are unchanged.
 
 #### Subway's escalators, lifts and stairs
 - Escalators run in banks of two, two people wide, with ribbed steps, bright safety-yellow edges and black handrails.
