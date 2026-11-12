@@ -263,6 +263,13 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Subway gets signs and posters in every room
+- Rows of small posters run down both walls of the escalators.
+- "Way out" and "Platforms" signs hang over the escalators and the stairs.
+- Departure boards hang over the platforms, and the line's map runs along the platform walls.
+- Information panels, "Hold the handrail", "No smoking" and "CCTV in use" notices dot the station.
+- More posters in the lower hall, the passages and the lift landing.
+
 #### Subway station gets lamps and dressing
 - Every station ceiling now has a caged industrial strip lamp in place of the plain glowing panels.
 - The running tunnels have black caged bulkhead lamps with glowing glass on their walls.
