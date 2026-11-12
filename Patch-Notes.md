@@ -322,6 +322,18 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Pump Shotgun in development
+- A new Pump Shotgun is in development: a spring pump shotgun for close quarters, in Settings › Dev › Dev content.
+- Each pull sends three BBs at once in a small triangle, so a rushed shot up close still lands.
+- Pump before the next pull; about five pulls in three seconds. Single shots only.
+- Its 30 BB shell is ten pulls and swaps like a magazine, the quickest reload of the long replicas; five shells are carried.
+- It has the shortest reach of the long replicas, about 24 m, and is weak at range.
+- One hit is still one hit, however many of the three BBs land.
+- It takes the Sniper Rifle's springs, any optic and the Weapon Torch; no grips, silencers, barrels or magazines.
+- It unlocks at level 12. Some bots carry it in a new Clearer kit with a Red Dot and two flashes.
+- The Loadout sheet shows its rate as "1.7 × 3" and a Pattern row.
+- It is drawn as the Sniper Rifle for now and uses stand-in shot, pump and shell sounds.
+
 #### Subway tunnels arch like the trains
 - On Subway, the running tunnels east of the platforms have straight sides up to head height, then a round arch over the train.
 - The arch rings every 6 m and opens straight onto each platform's curved ceiling.

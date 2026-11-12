@@ -78,6 +78,7 @@ even greyed out, and becomes public when its tag changes after a playtest. Today
 |---|---|---|
 | **Subway** | Map | A closed metro station on three levels, from the ticket hall down to the trains. |
 | **Compact SMG** | Replica | – |
+| **Pump Shotgun** | Replica | – |
 
 ## Versions and releases
 
