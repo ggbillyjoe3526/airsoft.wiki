@@ -263,6 +263,18 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Subway platforms like the Tube, and Morrin Street
+- Each platform now shares a deep tunnel with its track, under a curved white-tiled arched ceiling with dark rings every 6 m.
+- The yellow line is only at the platform edges, with a pale edge and MIND THE GAP painted in white.
+- The wall across the track is white tiles now, not black.
+- Tiles across the station are white and grey under a cool white light.
+- Platform floors are smooth grey concrete, and the track bed is near black.
+- A dark tiled band runs under the curve, with cables along the wall across the track and a dark face on each platform edge.
+- The station is called Morrin Street on its name boards, line map and information panel.
+- The name boards are orange, the same as the stripe on the trains.
+- Departure boards hang on rods from the curved ceiling.
+- BBs and grenades can now fly over the roof of a standing train.
+
 #### Subway gets signs and posters in every room
 - Rows of small posters run down both walls of the escalators.
 - "Way out" and "Platforms" signs hang over the escalators and the stairs.
@@ -273,7 +285,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 #### Subway station gets lamps and dressing
 - Every station ceiling now has a caged industrial strip lamp in place of the plain glowing panels.
 - The running tunnels have black caged bulkhead lamps with glowing glass on their walls.
-- The station is called Copperhill on its name boards.
+- The station is called Morrin Street on its orange name boards.
 - Hanging way-out signs read "Way out" one way and "Platforms" the other.
 - Thirteen posters, from "Call your hits" and "Goggles on" to adverts for a lido, a tea, a lemonade and a jazz club.
 - Huge 6 x 3 m posters hang on the walls across the tracks.
