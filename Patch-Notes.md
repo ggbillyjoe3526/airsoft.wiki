@@ -318,6 +318,15 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Subway's works models
+- Subway's tracks, platforms and plant room now have models in place of grey boxes (Dev content).
+- Spoil skip wagons, a ballast wagon pair and an engineering wagon loaded with concrete sleepers under a tarp (Dev content).
+- Three platelayers' trolleys, yellow buffer stops at the dead west end, cable drums and stacked tunnel lining segments (Dev content).
+- Signal cabinets, five new ones trackside beside the wagons, and staff booths with their blinds down, facing the platform edge (Dev content).
+- Works hoardings with a padlocked gate, two big ventilation fan housings and switch cabinets (Dev content).
+- The works wagons and trolleys stand on the train rails. Squeeze past them on either side; bots climb out onto the platform instead.
+- The train track has no sleepers now. Its rails are a little thicker, taller and light grey, so they're easy to see in the dark.
+
 #### Compact SMG shoots harder
 - The Compact SMG, in development under Settings › Dev › Dev content, now fires at 0.85 J, up from 0.75 J (302 fps, up from 284).
 - Its BBs get there sooner, and it stays on target to about 30 m, up from 27 m. Its best reach stays about 31 m, against the AEG Rifle's 39 m.
