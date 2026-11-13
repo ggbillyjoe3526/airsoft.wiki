@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### The bomb and the wire cutters
+- The Plant The Bomb bomb has its own look: four grey-green blocks bound by two silver tape bands, with a keypad timer and antenna on top.
+- Its red and blue wires plug into the front end, and no words or markings show on it.
+- The lamp winks amber while the bomb waits on the ground, flashes red with each beep once armed, and turns green when made safe.
+- The carrier wears the bomb strapped at the left hip, so you can spot who has it at a glance. It sits lower when they crouch.
+- While someone defuses it, a pair of teal-handled wire cutters lies open on the floor beside the wires, and is put away when the defuse stops or the round ends.
+
 ### Woodland brow bush back in place
 - On Woodland, the hazel bush on the north lane at the Ridge's brow, just west of the North bridge, is back where it stood.
 - It had moved in the road change, which opened a gap the east end could shoot through.
@@ -64,7 +71,7 @@ Already built and on its way in the next download:
 - From range, Alpha's blue and Beta's orange carriers look as before. No gameplay change.
 
 ### Plant The Bomb
-- One team carries a yellow bomb to the other team's end and plants it at Site A or Site B; the other team keeps it out or defuses it.
+- One team carries a bomb to the other team's end and plants it at Site A or Site B; the other team keeps it out or defuses it.
 - Hold Use (G by default) to pick the bomb up, plant it inside a site's ring (3.5 seconds) and defuse it (6 seconds).
 - Let go of a defuse past half way and the work is kept.
 - Once armed, the bomb goes off after 30 seconds, beeping faster. It pops dust and buzzes, and hits nobody.
@@ -73,7 +80,7 @@ Already built and on its way in the next download:
 - Once armed, getting the attackers out is not enough: the bomb still has to be defused.
 - Bots fetch the bomb, push a site, plant behind cover and come back to defuse. A bot within 5 m of a planter or defuser sees them through smoke.
 - The ATK and DEF tags, the fuse on the clock, a PLANTING / BOMB gauge, a Use prompt, site markers and rings with A and B, and the sites and bomb on the minimap are all new.
-- The bomb's look and sounds are stand-ins until the final model and recordings are in.
+- The bomb's sounds are stand-ins until the final recordings are in.
 
 ### Bombs and power sources look like what they're made of
 - The smoke bomb has a glossy printed film sleeve, a matte cap and a matte black lever with ribs and nicks.
