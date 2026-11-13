@@ -6,6 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland's road is clear
+- The Long road on Woodland is clear: the fallen trees and the log stack that lay across it are gone.
+- No tree or woodpile stands on the gravel any more.
+- The road now bends twice between two stands of spruce west of the Culvert, so you cannot see or shoot down its whole length. The longest clear view is about 60 m.
+- Cover moved to the roadside: a fallen tree on the verge at the bend, and log stacks beside the road.
+- The pickup and the tyre stack are clear of the gravel.
+- At flag B the sawn boards now stand at the end of the shed, not beside the flagpole.
+- Woodpiles are 1.8 m tall. Only the camp gate screens are taller.
+- In Attack / Defend on Woodland the attackers now win more often against bots, about 7 rounds in 10. Flag B's defence is being worked on next.
+
 ### Headwear, arm bands and boots look worn
 - Helmets have scuffed and scratched paint, dust low down and grained rails.
 - Caps and boonie hats are sun-faded, with worn brim edges. The boonie has a flat square-weave top and a sweat-dark band.
@@ -54,7 +64,7 @@ Already built and on its way in the next download:
 - Woodland: a hazel hedge on the Ridge's brow, and a fallen tree and log stack at each end of the North bridge break the long sight lines.
 - Woodland: a full west wall with a window and a doorway on the Fort, and a fallen tree in the Clearing.
 - Woodland: two spruce thickets on the Ford's east bank, with a short ramp up to Hut row.
-- Woodland: three fallen trees across the Long road and a tall log stack across it at the Culvert, and a log stack beside flag B.
+- Woodland: a log stack beside flag B.
 - Woodland: the middle knock-out now comes from closer, and each lane plays at its own range: the road close, the Clearing mid-range, the north lane over the bridge long.
 
 ### Attachments and magazines look like what they're made of
