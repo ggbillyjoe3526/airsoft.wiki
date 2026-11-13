@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland flag takes longer to raise
+- In Attack / Defend on Woodland the flag now takes 9 seconds to raise. On every other map it still takes 7 seconds.
+- The 3 seconds you must keep it up afterwards are the same everywhere.
+- Woodland's two flags are about 77 m apart, so defenders at the other flag now have time to get across.
+- Against bots the attackers now win about 6 rounds in 10 on Woodland, down from about 7 in 10.
+- It applies in Skirmish and Custom matches. There is no setting for it.
+- The Maps table on the wiki lists each map's flag raise time.
+
 ### Bots fire through bushes at point blank
 - Two bots from opposing teams in the same bush now shoot it out, instead of walking into each other.
 - Within 2.5 m, a bot fires through a bush whenever a BB could get through the leaves to its target.
@@ -20,7 +28,6 @@ Already built and on its way in the next download:
 - The pickup and the tyre stack are clear of the gravel.
 - At flag B the sawn boards now stand at the end of the shed, not beside the flagpole.
 - Woodpiles are 1.8 m tall. Only the camp gate screens are taller.
-- In Attack / Defend on Woodland the attackers now win more often against bots, about 7 rounds in 10. Flag B's defence is being worked on next.
 
 ### Headwear, arm bands and boots look worn
 - Helmets have scuffed and scratched paint, dust low down and grained rails.
