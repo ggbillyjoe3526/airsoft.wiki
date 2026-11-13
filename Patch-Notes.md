@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Gear looks like cloth and plastic up close
+- Plate carriers, pouches, battle belts, holsters, packs and radios show their material when you are close to a teammate or an opponent.
+- Carriers look like woven cordura with ribbed webbing rows, soft loop panels and tape-bound edges with stitches.
+- Buckles and holsters are moulded polymer. Zips have teeth and cord pulls.
+- Pouches and straps sit in a soft shadow on the gear they are fixed to.
+- The cloth is a little dustier toward the seams and faded where it faces the sky.
+- The rolled dump pouch on the belt is rounder.
+- From range, Alpha's blue and Beta's orange carriers look as before. No gameplay change.
+
 ### Plant The Bomb
 - One team carries a yellow bomb to the other team's end and plants it at Site A or Site B; the other team keeps it out or defuses it.
 - Hold Use (G by default) to pick the bomb up, plant it inside a site's ring (3.5 seconds) and defuse it (6 seconds).
