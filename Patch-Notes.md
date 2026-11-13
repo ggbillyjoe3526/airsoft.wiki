@@ -419,6 +419,21 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
+#### Stockade
+- New map Stockade, shown only with Dev content switched on in the Dev tab.
+- A plywood village inside a log fort, 104 by 76 metres. Attackers start in the west camp by its tents, defenders in the east camp.
+- Each camp sits behind a palisade with three gates.
+- Three ways across: the Back Lane in the north, Main Street in the middle, and the Woodyard Road in the south.
+- Main Street runs through the West Arch onto the open Green, with its campfire.
+- The Woodyard Road passes the fenced Orchard.
+- The Forge and the Barn by the West Arch, and the Tavern and the Store on the Green, each have more than one door, so each is a way through.
+- Fenced courts and yards sit between the buildings.
+- The Bell house stands across the east end of Main Street, with a door onto the street and one onto the Green.
+- Plant The Bomb: Site A is indoors in the Long House's west room. Site B is in the open Woodyard, under the Sawmill's shed.
+- Also plays Elimination and Attack / Defend.
+- Day and night: three fires and lanterns light it at night.
+- Its picture shows on the Match page and the loading screen.
+
 #### Pump Shotgun has its own model
 - The Pump Shotgun (in development, Dev content) no longer borrows the Sniper Rifle's model.
 - It has a plain barrel over a tube, a round ribbed pump, a boxy receiver, a box shell ahead of the trigger guard and a pistol grip.
