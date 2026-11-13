@@ -6,6 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Headwear, arm bands and boots look worn
+- Helmets have scuffed and scratched paint, dust low down and grained rails.
+- Caps and boonie hats are sun-faded, with worn brim edges. The boonie has a flat square-weave top and a sweat-dark band.
+- Mesh masks have chipped paint and an edge bound in stitched tape.
+- Ear defenders and headsets are moulded plastic with padded cushions. The headset band is quilted.
+- Goggle frames are matte rubber.
+- Team arm bands are ribbed elastic with stitched hems, still Alpha blue and Beta orange.
+- Boots are suede, with creases across the top of the foot, scuffed toe caps and lugged soles.
+- Faces are unchanged. From range, figures look as before. No gameplay change.
+
 ### Gear looks like cloth and plastic up close
 - Plate carriers, pouches, battle belts, holsters, packs and radios show their material when you are close to a teammate or an opponent.
 - Carriers look like woven cordura with ribbed webbing rows, soft loop panels and tape-bound edges with stitches.
