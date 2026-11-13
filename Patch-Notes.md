@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Real sounds for the shotgun and the bomb
+- The bomb in Plant The Bomb now uses real recordings: set down, the code keyed in, the fuse's beep, the defusal, made safe and going off.
+- Picking the bomb up and putting it down are quieter.
+- The armed jingle is still a computer-made placeholder.
+
 ### The bomb and the wire cutters
 - The Plant The Bomb bomb has its own look: four grey-green blocks bound by two silver tape bands, with a keypad timer and antenna on top.
 - Its red and blue wires plug into the front end, and no words or markings show on it.
@@ -431,6 +436,10 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Real sounds for the shotgun and the bomb
+- The Pump Shotgun fires with the Sniper Rifle's shot sound.
+- The Pump Shotgun's pump and shell swap now use real recordings.
 
 #### Stockade
 - New map Stockade, shown only with Dev content switched on in the Dev tab.
