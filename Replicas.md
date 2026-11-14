@@ -23,22 +23,22 @@ hand at work and not your forearm.
 The numbers below are read from the game's own stats file, so they are always the numbers you play with. They are
 each replica as it comes, before [parts and power sources](Parts-and-Power).
 
-|  | GBB Pistol | AEG Rifle | Cyber Pistol | Sniper Rifle |
-|---|---|---|---|---|
-| **Class** | pistol | rifle | pistol | sniper |
-| **Unlocks** | from the start | from the start | level 15 | level 5 |
-| **Muzzle energy** | 0.7 J | 0.97 J | 1.0 J | 1.9 J |
-| **Factory BB weight** | 0.2 g | 0.25 g | 0.25 g | 0.3 g |
-| **Muzzle speed** | 84 m/s | 88 m/s | 89 m/s | 113 m/s |
-| **Fire rate** | 7 BBs/s | 13 BBs/s | 14 BBs/s | 0.8 BBs/s |
-| **Magazine** | 18 BBs | 60 BBs | 30 BBs | 25 BBs |
-| **Magazines carried** | 4 | 4 | 3 | 4 |
-| **Reload** | 1.0 s | 1.8 s | 1.1 s | 2.2 s |
-| **Draw** | 0.22 s | 0.45 s | 0.28 s | 0.65 s |
-| **Spread from the hip** | 0.52° | 0.45° | 0.3° | 1° |
-| **Recoil per shot** | 0.5° | 0.18° | 0.06° | 0.4° |
-| **Pace** | ×1.04 | – | ×1.04 | ×0.95 |
-| **Site limit** | 1.0 J | 1.2 J | 1.0 J | 2.3 J |
+|  | GBB Pistol | AEG Rifle | Cyber Pistol | Sniper Rifle | Compact SMG | Pump Shotgun |
+|---|---|---|---|---|---|---|
+| **Class** | pistol | rifle | pistol | sniper | rifle | rifle |
+| **Unlocks** | from the start | from the start | level 15 | level 5 | level 12 | level 10 |
+| **Muzzle energy** | 0.7 J | 0.97 J | 1.0 J | 1.9 J | 0.85 J | 0.65 J |
+| **Factory BB weight** | 0.2 g | 0.25 g | 0.25 g | 0.3 g | 0.2 g | 0.2 g |
+| **Muzzle speed** | 84 m/s | 88 m/s | 89 m/s | 113 m/s | 92 m/s | 81 m/s |
+| **Fire rate** | 7 BBs/s | 13 BBs/s | 14 BBs/s | 0.8 BBs/s | 18 BBs/s | 1.7 shots/s, 3 BBs each |
+| **Magazine** | 18 BBs | 60 BBs | 30 BBs | 25 BBs | 45 BBs | 30 BBs |
+| **Magazines carried** | 4 | 4 | 3 | 4 | 5 | 5 |
+| **Reload** | 1.0 s | 1.8 s | 1.1 s | 2.2 s | 1.4 s | 1.2 s |
+| **Draw** | 0.22 s | 0.45 s | 0.28 s | 0.65 s | 0.32 s | 0.5 s |
+| **Spread from the hip** | 0.52° | 0.45° | 0.3° | 1° | 0.45° | 0.35° |
+| **Recoil per shot** | 0.5° | 0.18° | 0.06° | 0.4° | 0.14° | 0.45° |
+| **Pace** | ×1.04 | – | ×1.04 | ×0.95 | ×1.08 | – |
+| **Site limit** | 1.0 J | 1.2 J | 1.0 J | 2.3 J | 1.2 J | 1.2 J |
 
 - **Muzzle energy** is how hard the replica pushes its BB, the way an airsoft site's chrono rates it. With the BB
   weight it sets the **muzzle speed**: more speed means a flatter, quicker shot that the wind pushes less.
@@ -54,7 +54,8 @@ each replica as it comes, before [parts and power sources](Parts-and-Power).
 
 Each replica has its own job. The **AEG Rifle** is the all-rounder that takes every part. The **GBB Pistol** is the
 quickest thing to bring up, with steady single shots. The **Cyber Pistol** is rifle power in a pistol, short on
-BBs. The **Sniper Rifle** is reach and precision, one shot at a time.
+BBs. The **Sniper Rifle** is reach and precision, one shot at a time. The **Pump Shotgun** is the first pull
+round a corner, three BBs at once. The **Compact SMG** is close quarters on the move.
 
 ## AEG Rifle
 
@@ -115,6 +116,33 @@ barrels or other magazines. It is a long rifle in a grey chassis: a plain barrel
 a black receiver with a top rail, a short box magazine, a vertical grip and a stock with a cheek piece and a rubber
 butt pad.
 
+## Pump Shotgun
+
+A spring pump shotgun for corners and doorways, unlocked at level 10. One pull sends **three BBs at once**, one from
+each of its three barrels, in a small even triangle, so a rushed aim that would put a single BB past someone still
+lands one of the three. After every pull your left hand works the pump before the next: single shots only, and a
+missed pull is a long wait. Its **shell** holds enough BBs for ten pulls and is swapped like a magazine, the quickest
+change of the long replicas.
+
+It has the shortest reach of the long replicas: past about 25 m its three BBs land round a body more often than on
+it. It shares the Sniper Rifle's springs ([Parts and Power](Parts-and-Power#power-sources)) and takes an optic, the
+Red Laser and the Weapon Torch; no grip (the pump is the grip), no silencer, barrel or magazine parts. It has no iron
+sights: bare, you aim along its top rail. It is a short pump gun with a full stock and three barrels side by side
+over the pump.
+
+## Compact SMG
+
+A compact electric SMG built for shooting on the move, unlocked at level 12. It fires **single shots or full auto**
+(no burst) faster than any other replica, you move a little quicker with it than with a rifle, and moving spreads its
+shots only half as much as it does the others', so on the run it groups tighter than the AEG Rifle. It is the
+quickest of the rifles to bring up and to reload. On an indoor field it starts each round on single shots, as the AEG
+Rifle does ([no full auto indoors](Maps#depot)).
+
+Against that, its reach is short, its shots are a little wider aimed, and a magazine is empty in under three seconds
+with the trigger held. It takes an optic, the Red Laser or Weapon Torch and a muzzle part; no grip, barrel or
+magazine parts. Bots that carry it go full auto indoors at a target within 12 m, the one exception to no full auto
+indoors.
+
 ## How they sound
 
 Every replica's shots and magazines are made from real recordings: a gas pistol, an electric motor's whirr and hands
@@ -141,7 +169,7 @@ so a replica already at its limit gains nothing from one.
 
 | Class | Most energy allowed | Replicas |
 |---|---|---|
-| Rifle | 1.2 J | AEG Rifle |
+| Rifle | 1.2 J | AEG Rifle, Compact SMG, Pump Shotgun |
 | Pistol | 1.0 J | GBB Pistol, Cyber Pistol |
 | Sniper | 2.3 J | Sniper Rifle |
 

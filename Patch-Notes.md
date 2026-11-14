@@ -6,7 +6,82 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Plant The Bomb fixes
+- A bomb set down while turning beside a wall no longer ends up inside the wall.
+- Throwing a smoke or flash just before arming no longer brings your replica back up mid-plant.
+- The last attacker hit while carrying the bomb no longer leaves a bomb row on the weapon rail.
+- With Callouts off, the feed's bomb notes no longer clear whenever a setting changes.
+
+### Bot fixes
+- Bots in each lane set off one after another at GO!, not in one clump.
+- Bots and players inside a moving lift are no longer drawn climbing stairs.
+- After skipping a round, the callouts made during the skip no longer all play at once.
+- A bot personality with a Burst of 0 now warns and plays as 1, instead of never firing.
+
+### Weapon and graphics fixes
+- GBB Pistol with the Weapon Torch and Red Laser both fitted: the torch hangs under the laser.
+- Switching Lamp light in the pause menu with Global illumination on Scene refreshes the bounced light at once.
+- Oil stains and tyre tracks on the floor no longer show on the boots of someone standing on them.
+
+### Menu and settings fixes
+- The Loadout page's 1 to 5 keys work on AZERTY keyboards.
+- The Monitor and Renderer rows in Settings show their help.
+- Dragging a slider in Settings opened from the Match page no longer stutters.
+
+### Saves and loading
+- Restoring or deleting a save with a damaged file on a full disk no longer leaves default settings on the next start.
+- Night matches start a little sooner.
+
+### Sound and bots
+- A Hi-Cap magazine rattles while you run and sprint too, not only at a walk, and bots hear it from about 7 m further.
+- Bots with the Compact SMG go full auto indoors at targets within 12 m. Other replicas still don't go full auto indoors.
+- Bots walk round a standing smoke cloud where another way is open, and go through it only when it is the only way.
+- Bots go round a bush on Woodland when that is quicker than pushing through it.
+- Ask a bot for a magazine while it is bringing one to a teammate and your ask goes on to another teammate. The HUD says who was asked.
+- Bots carry the Clearer kit (Pump Shotgun) on indoor fields only.
+
+### Rounds, XP and menus
+- A round decided with SIMULATE keeps its score and win streak but gives no XP and sets no records.
+- Loadout and Customise show reach, speed and flight for the Match page's field, e.g. "Woodland at night, 8 °C".
+- The Match page says when a field's flag takes longer to raise: Woodland 9 s, 7 s on the others.
+- Match page, Custom rules: dragging the round time no longer stutters, and the time is saved once when you let go.
+- A pressed button still dips, and a click on the outer edge of a wide card is no longer lost.
+- Report a Bug: if the system refuses the long web address, a shorter one opens and the status line says so. The whole report is still copied.
+- The crash screen no longer shows the same crash again when the save folder refuses the run record.
+- Patch Notes on the wiki can mark an old note as replaced later.
+
+### Shooting
+- Practice range: hits on the fastest moving targets count all through their swing.
+- A crouched figure firing a rifle over a crate lifts the replica clear, so its magazine no longer dips into the crate.
+
+### Graphics
+- On the simpler renderer (Settings › Graphics › Renderer), walls, doors, crates and flags are no longer far too dark.
+- On the simpler renderer the soft shadow under a figure now fades as it jumps.
+- Depot's painted stencils and the flag's cloth take the room's baked light.
+- A bot that comes into view half way through switching replicas carries on with the switch, not from the start.
+- Depot and the other fields: doors, the roof's steel and lamps, and the light fixtures are worn like the props beside them.
+- Mesh detail Low: the replica in your hands draws its grain more cheaply.
+- Dev › Retro filter: your replica and BBs in flight wobble with the field, and the haze reaches 110 m (was 70 m).
+
+### Loading and speed
+- Loading screens move in smaller steps with shorter stops on every field.
+- Practice starts a little sooner.
+- Customise and the Armory open a little quicker.
+- Skipping a round no longer hitches as the skip starts.
+
+### Replicas and levels
+- The two swapped levels: the Pump Shotgun unlocks at level 10, the Compact SMG at level 12.
+- Bots carry the Compact SMG on every field and the Pump Shotgun on indoor fields only, in ordinary matches.
+- The Armory lists 27 items.
+
+### Figures and animation
+- A bot running with its replica put away swings its arms, where before they hung still.
+- Switching between two replicas of the same kind (two rifles, or two pistols) puts the old one away and draws the new one from the right place.
+- Sniper Rifle on the slower springs: the bolt is home with the last knock of the cocking sound.
+
 ### Hands that look and move like yours
+- With an AEG Rifle, Sniper or Compact SMG at the hip, you see only your left hand under the handguard, ahead of the magazine.
+- Your right hand stays below the screen, and the Compact SMG sits at the same angle and size as the rifles.
 - With a Vertical Grip or Angled Grip fitted, your left hand is a fist round the grip.
 - Pistols are held tight in both hands, the left wrapped round the right; the Cyber Pistol is held like the GBB Pistol.
 - Pistols sit nearer and larger at the hip, about a third bigger on screen; the reload moves to match.
@@ -26,6 +101,8 @@ Already built and on its way in the next download:
 - Once anyone arms the bomb, from either team, the bar under the score reads BOMB ARMED.
 
 ### Real sounds for the shotgun and the bomb
+- The Pump Shotgun fires with the Sniper Rifle's shot sound.
+- The Pump Shotgun's pump and shell swap now use real recordings.
 - The bomb in Plant The Bomb now uses real recordings: set down, the code keyed in, the fuse's beep, the defusal, made safe and going off.
 - Picking the bomb up and putting it down are quieter.
 - The armed jingle is still a computer-made placeholder.
@@ -85,6 +162,18 @@ Already built and on its way in the next download:
 - Boots are suede, with creases across the top of the foot, scuffed toe caps and lugged soles.
 - Faces are unchanged. From range, figures look as before. No gameplay change.
 
+### Pump Shotgun has its own model
+- It has a plain barrel over a tube, a round ribbed pump, a boxy receiver, a box shell ahead of the trigger guard and a pistol grip.
+- The stock has six positions, slotted sides and a sling loop.
+- It has no iron sights: aim along the top rail. Any optic sits on the rail as on the other replicas.
+- Steel barrel and tube, aluminium receiver and rails, polymer pump, grip, stock and shell. Every paint scheme works on it.
+- In first person your left hand holds the pump and rides it back and home after each pull, in time with the two knocks.
+- The hand is held a little nearer and lower than on the other rifles, so only your hand and wrist show.
+- The reload shows your left hand taking the shell off and pushing a fresh one home.
+- The Red Laser sits on its left side rail and the Weapon Torch on its right.
+- Bots with the Clearer kit hold it with a hand on the pump and carry it on the backpack.
+- Its shot, pump and shell sounds are still stand-ins.
+
 ### Gear looks like cloth and plastic up close
 - Plate carriers, pouches, battle belts, holsters, packs and radios show their material when you are close to a teammate or an opponent.
 - Carriers look like woven cordura with ribbed webbing rows, soft loop panels and tape-bound edges with stitches.
@@ -140,6 +229,17 @@ Already built and on its way in the next download:
 - The Vertical Grip is a little longer.
 - How the parts play is unchanged. Bots' parts look as before.
 
+### Pump Shotgun in development
+- Each pull sends three BBs at once in a small triangle, so a rushed shot up close still lands.
+- Pump before the next pull; about five pulls in three seconds. Single shots only.
+- Its 30 BB shell is ten pulls and swaps like a magazine, the quickest reload of the long replicas; five shells are carried.
+- It has the shortest reach of the long replicas, about 24 m, and is weak at range.
+- One hit is still one hit, however many of the three BBs land.
+- It takes the Sniper Rifle's springs, any optic and the Weapon Torch; no grips, silencers, barrels or magazines.
+- It unlocks at level 12. Some bots carry it in a new Clearer kit with a Red Dot and two flashes.
+- The Loadout sheet shows its rate as "1.7 × 3" and a Pattern row.
+- It is drawn as the Sniper Rifle for now and uses stand-in shot, pump and shell sounds.
+
 ### A plain hall floor
 - The halls' floor is now plain, smooth pale grey in place of the speckled terrazzo.
 - The passages keep their small tiles.
@@ -187,6 +287,7 @@ Already built and on its way in the next download:
 - The GBB Pistol is the quick sidearm: it draws in 0.22 s and reloads in 1.0 s, shoots tighter, and you run a little faster with it.
 - The Cyber Pistol keeps its rifle power, tight groups and pistol handling, but holds 30 BBs a magazine, with three magazines.
 - The Cyber Pistol's spread doubles when you run, sprint or jump, so stop or walk to shoot.
+- The Sniper Rifle walks and runs a little slower. The AEG Rifle and Compact SMG are unchanged.
 - The Red Laser tightens only shots from the hip, by a quarter, and is a touch slower to bring up. Aimed shots are the same with or without it.
 - The Vertical Grip is steadier when moving and after a sprint, but slower to bring up. The Angled Grip is quicker up but shakier after a sprint.
 - The Tight-Bore Barrel gives tighter groups for a little less energy. The Long Barrel gives more energy and reach, is front-heavy, and is no tighter.
@@ -209,6 +310,7 @@ Already built and on its way in the next download:
 - The Tight-Bore Barrel costs a little energy (5 %, a little less reach) for its tighter groups.
 - The Red Dot is now the quickest sight to raise (0.85 of the iron sights' time).
 - The Sniper Rifle is much wider from the hip (ten times its aimed spread, was six): aim it.
+- The Compact SMG's hop-up dial tops out lower, so at its best it reaches about 31 m (was 35); as it comes it is unchanged.
 - Normal and Hard bots that see your flash bomb coming may turn away from it (Hard more often); Easy bots never do.
 
 ### A proper shirt collar at the back of the neck
@@ -222,6 +324,8 @@ Already built and on its way in the next download:
   wall face the door hangs on.
 - The Armory shows items you already own as unlocked, even where the new level track moved them to a later level (a
   save from 0.1 Dev 2 at the old cap saw the Cyber Pistol, LiPo, Long Barrel, Black Gas and M150 as locked).
+- The Loadout's Spread now reads from the hip, as the wiki gives it: the Sniper Rifle shows 0.60°, not 0.10°. The
+  Compact SMG's sheet shows its quicker pace and its steadier spread on the move.
 - Rebinding a replica key from the pause menu now relabels the weapon rail at once.
 - A button pressed twice quickly with Reduced motion turned on in between no longer stays shrunk.
 
@@ -277,6 +381,14 @@ Already built and on its way in the next download:
 - A new graphics setting, **Eye adaptation**, on for High and Ultra: step into a dark tunnel or under the trees and your eyes open up over a second or two, so you can make out what is in there; step back into the light and it dazzles a moment, then settles.
 - Ordinary views look just as they did, and nights stay dark. Turn it off under Graphics › Custom.
 
+### Compact SMG has its own model
+- The Compact SMG no longer borrows the AEG Rifle's look. It is a classic-style compact SMG with a stamped receiver and a curved steel magazine.
+- Its iron sights are a knurled drum rear sight whose ghost ring frames the hooded front post. Any optic removes them.
+- Small rails: a short top rail for optics, and a short rail each side of the handguard for a laser (left) and a torch (right). No grips.
+- Optics, lasers, torches and silencers fit its own rails and barrel. Your hands hold it with its own grip and change its magazine.
+- Inspect pulls the cocking handle back, flicks it up into its notch and slaps it home. Bots carry a lighter copy.
+- In your hands it looks lightly used, like the AEG Rifle and GBB Pistol: faint scratches and rubbed edges, the magazine the most worn.
+
 ### Replicas look used
 - Your AEG Rifle and GBB Pistol now show light use: faint scratches, more on the magazines and the pistol's slide.
 - Edges rubbed by your hands and gear look worn, and a little dust sits in the recesses.
@@ -311,6 +423,7 @@ Already built and on its way in the next download:
 - Low graphics still show a still tint.
 
 ### Level cap goes up to 15
+- The level cap goes from 10 to 15, with a new replica every five levels: the Sniper Rifle at 5, the Compact SMG at 10 and the Cyber Pistol at 15.
 - Every level now unlocks something, spread more evenly: the M140 Spring at 9, the LiPo battery at 11, Black Gas at 13, the M150 Spring at 14.
 - Levels 1 to 10 take the same XP as before, so your level doesn't change and you keep everything you've unlocked.
 - Levels 11 to 15 take 1,400 to 1,800 XP each, about 58 matches on Normal to the top.
@@ -328,6 +441,13 @@ Already built and on its way in the next download:
 
 ### Attack and Defend come first
 - The Match screen lists the modes as Attack / Defend at the top, then Elimination, then Practice.
+
+### Compact SMG in development
+- It fires 18 BBs a second from 45-BB magazines that empty in about 2.5 s, with a quicker draw and reload and 8 % quicker movement than a rifle.
+- It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
+- Its 0.20 g BBs at 0.85 J reach about 30 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
+- It has semi and full auto, unlocks at level 10 and has no grips, barrels or extra magazines.
+- Some bots carry it in the Breacher kit. It uses stand-in sounds for now.
 
 ### The Practice Range has its own models
 - White steel plates hang from timber posts in black H-stands, and the swinger hangs from its own frame.
@@ -456,13 +576,28 @@ Already built and on its way in the next download:
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
 
-#### Hands that look and move like yours
-- With an AEG Rifle, Sniper or Compact SMG at the hip, you see only your left hand under the handguard, ahead of the magazine.
-- Your right hand stays below the screen, and the Compact SMG sits at the same angle and size as the rifles.
+#### Bot fixes
+- Bots waiting for or riding a Subway lift no longer turn to stare one fixed way.
 
-#### Real sounds for the shotgun and the bomb
-- The Pump Shotgun fires with the Sniper Rifle's shot sound.
-- The Pump Shotgun's pump and shell swap now use real recordings.
+#### Saves and loading
+- Subway and Depot matches load faster.
+
+#### Sound and bots
+- Steel lockers on Depot and Subway clank and ring when you run into them or shoot them.
+- Bots squeeze past the works wagons on Subway's track, as you can, and no longer climb onto the platform to get by.
+- A bot riding a Subway lift that stops somewhere unexpected plans its way again.
+
+#### Shooting
+- Subway lifts: a BB passes through an ajar doorway where no door leaf stands.
+
+#### Graphics
+- Subway's plant room: the fan housings and switch cabinet no longer draw black on their sides. Their lamps moved about 2 m.
+- Riding a Subway lift with Reflections on no longer redraws the car's reflections every frame.
+- Subway's running tunnels on Low and Medium: the arch overhead glows a little of its own colour instead of drawing near black.
+- Subway's platform vaults glow a little of their own colour on every preset, so they no longer read darker and cooler than the walls.
+
+#### Replicas and levels
+- The Compact SMG and the Pump Shotgun are for everyone now, no longer Dev content.
 
 #### Stockade
 - New map Stockade, shown only with Dev content switched on in the Dev tab.
@@ -481,16 +616,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 
 #### Pump Shotgun has its own model
 - The Pump Shotgun (in development, Dev content) no longer borrows the Sniper Rifle's model.
-- It has a plain barrel over a tube, a round ribbed pump, a boxy receiver, a box shell ahead of the trigger guard and a pistol grip.
-- The stock has six positions, slotted sides and a sling loop.
-- It has no iron sights: aim along the top rail. Any optic sits on the rail as on the other replicas.
-- Steel barrel and tube, aluminium receiver and rails, polymer pump, grip, stock and shell. Every paint scheme works on it.
-- In first person your left hand holds the pump and rides it back and home after each pull, in time with the two knocks.
-- The hand is held a little nearer and lower than on the other rifles, so only your hand and wrist show.
-- The reload shows your left hand taking the shell off and pushing a fresh one home.
-- The Red Laser sits on its left side rail and the Weapon Torch on its right.
-- Bots with the Clearer kit hold it with a hand on the pump and carry it on the backpack.
-- Its shot, pump and shell sounds are still stand-ins.
 
 #### Plant The Bomb
 - New mode on the Match page, third card after Attack / Defend and Elimination, on Depot, Woodland and Subway.
@@ -514,15 +639,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 
 #### Pump Shotgun in development
 - A new Pump Shotgun is in development: a spring pump shotgun for close quarters, in Settings › Dev › Dev content.
-- Each pull sends three BBs at once in a small triangle, so a rushed shot up close still lands.
-- Pump before the next pull; about five pulls in three seconds. Single shots only.
-- Its 30 BB shell is ten pulls and swaps like a magazine, the quickest reload of the long replicas; five shells are carried.
-- It has the shortest reach of the long replicas, about 24 m, and is weak at range.
-- One hit is still one hit, however many of the three BBs land.
-- It takes the Sniper Rifle's springs, any optic and the Weapon Torch; no grips, silencers, barrels or magazines.
-- It unlocks at level 12. Some bots carry it in a new Clearer kit with a Red Dot and two flashes.
-- The Loadout sheet shows its rate as "1.7 × 3" and a Pattern row.
-- It is drawn as the Sniper Rifle for now and uses stand-in shot, pump and shell sounds.
 
 #### Subway tunnels arch like the trains
 - On Subway, the running tunnels east of the platforms have straight sides up to head height, then a round arch over the train.
@@ -573,9 +689,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 #### Shooting checked against real airsoft
 - Depot and Subway (Dev content) are indoors and still, so BBs fly straight.
 - Each field has its own air: Depot and the Range 20 °C, Woodland 16 °C by day and 8 °C at night, Subway 14 °C.
-
-#### Every replica, part and power source has a job
-- The Sniper Rifle walks and runs a little slower. The AEG Rifle and Compact SMG are unchanged.
 
 #### Subway's escalators, lifts and stairs
 - Escalators run in banks of two, two people wide, with ribbed steps, bright safety-yellow edges and black handrails.
@@ -629,9 +742,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 #### Map pictures
 - The map pictures on the Match page, the loading screen and the menu backdrop are rendered again: Woodland's far trees are green, Depot shows its worn lamps, and Subway shows its tiled station instead of a grey box.
 
-#### Balance: parts as trade-offs, the Sniper and SMG, bots and flashes
-- The Compact SMG's hop-up dial tops out lower, so at its best it reaches about 31 m (was 35); as it comes it is unchanged.
-
 #### Climbing and Subway's lifts
 - Jump climbs only onto floors and platforms: Depot's desks and sofa, Subway's benches and the Range's long crate can
   no longer be climbed from an end.
@@ -643,8 +753,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Bots call a contact in a lift car "Lift".
 
 #### Fixes from the preliminary Dev 3 pass
-- The Loadout's Spread now reads from the hip, as the wiki gives it: the Sniper Rifle shows 0.60°, not 0.10°. The
-  Compact SMG's sheet shows its quicker pace and its steadier spread on the move.
 - Woodland's lanterns and campfires no longer compile their shaders again on every loading screen, flickering lamps
   stop updating every frame during a flicker, and a raised scope's glass keeps every lamp's shadow on Depot and Subway.
 
@@ -676,14 +784,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Lit buttons glow warm white.
 - The chime, doors, motor, button beep and buzzer are placeholder sounds until a real lift is recorded.
 
-#### Compact SMG has its own model
-- The Compact SMG no longer borrows the AEG Rifle's look. It is a classic-style compact SMG with a stamped receiver and a curved steel magazine.
-- Its iron sights are a knurled drum rear sight whose ghost ring frames the hooded front post. Any optic removes them.
-- Small rails: a short top rail for optics, and a short rail each side of the handguard for a laser (left) and a torch (right). No grips.
-- Optics, lasers, torches and silencers fit its own rails and barrel. Your hands hold it with its own grip and change its magazine.
-- Inspect pulls the cocking handle back, flicks it up into its notch and slaps it home. Bots carry a lighter copy.
-- In your hands it looks lightly used, like the AEG Rifle and GBB Pistol: faint scratches and rubbed edges, the magazine the most worn.
-
 #### Subway in development
 - A new map is in development: Subway, an abandoned metro station on three levels, in Settings › Dev › Dev content.
 - A stair and ramps lead down to two platforms beside abandoned trains, where the Tunnel team comes out from the running tunnels.
@@ -692,16 +792,8 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Strip lamps light every level on High and Ultra. Medium draws the station in flat shade.
 - It is a greybox: plain shapes with no station models yet.
 
-#### Level cap goes up to 15
-- The level cap goes from 10 to 15, with a new replica every five levels: the Sniper Rifle at 5, the Compact SMG at 10 and the Cyber Pistol at 15.
-
 #### Compact SMG in development
 - A new Compact SMG is in development: a compact electric SMG for close quarters, in Settings › Dev › Dev content.
-- It fires 18 BBs a second from 45-BB magazines that empty in about 2.5 s, with a quicker draw and reload and 8 % quicker movement than a rifle.
-- It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
-- Its 0.20 g BBs at 0.85 J reach about 30 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
-- It has semi and full auto, unlocks at level 10 and has no grips, barrels or extra magazines.
-- Some bots carry it in the Breacher kit. It uses stand-in sounds for now.
 
 ## 0.1 Dev 2 (2026-11-09)
 

@@ -18,9 +18,9 @@ kept for good, and nothing is for sale: there are no microtransactions, loot box
 | **7** | 800 | 3400 | Angled Grip, Low-Cap Magazine |
 | **8** | 900 | 4300 | Red Gas |
 | **9** | 1000 | 5300 | M140 Spring |
-| **10** | 1200 | 6500 | Variable Scope |
+| **10** | 1200 | 6500 | Pump Shotgun, Variable Scope |
 | **11** | 1400 | 7900 | 11.1 V LiPo Battery |
-| **12** | 1500 | 9400 | Long Barrel |
+| **12** | 1500 | 9400 | Long Barrel, Compact SMG |
 | **13** | 1600 | 11000 | Black Gas |
 | **14** | 1700 | 12700 | M150 Spring |
 | **15** | 1800 | 14500 | Cyber Pistol |

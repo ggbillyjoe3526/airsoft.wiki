@@ -34,14 +34,14 @@ the springs a painted rifle spring in each spring's colour.
 
 |  | Fits | Unlocks | Energy | Fire rate | Recoil | Heard from |
 |---|---|---|---|---|---|---|
-| **Standard Battery** | AEG Rifle (battery) | from the start | – | – | – | – |
-| **11.1 V LiPo Battery** | AEG Rifle (battery) | level 11 | – | +15 % | +30 % | – |
+| **Standard Battery** | AEG Rifle, Compact SMG (battery) | from the start | – | – | – | – |
+| **11.1 V LiPo Battery** | AEG Rifle, Compact SMG (battery) | level 11 | – | +15 % | +30 % | – |
 | **Green Gas** | GBB Pistol (gas) | from the start | – | – | – | – |
 | **Red Gas** | GBB Pistol (gas) | level 8 | +10 % | – | +20 % | – |
 | **Black Gas** | GBB Pistol (gas) | level 13 | +20 % | -10 % | +40 % | – |
-| **M130 Spring** | Sniper Rifle (spring) | level 5 | – | – | – | -15 % |
-| **M140 Spring** | Sniper Rifle (spring) | level 9 | +10 % | -5 % | +20 % | – |
-| **M150 Spring** | Sniper Rifle (spring) | level 14 | +20 % | -10 % | +50 % | +20 % |
+| **M130 Spring** | Sniper Rifle, Pump Shotgun (spring) | level 5 | – | – | – | -15 % |
+| **M140 Spring** | Sniper Rifle, Pump Shotgun (spring) | level 9 | +10 % | -5 % | +20 % | – |
+| **M150 Spring** | Sniper Rifle, Pump Shotgun (spring) | level 14 | +20 % | -10 % | +50 % | +20 % |
 
 ## Optics
 
@@ -58,9 +58,9 @@ time (the HUD shows it), and it keeps that zoom through the match. It is the slo
 
 |  | Fits | Unlocks | Zoom | Raise time | In the glass | Zoom to | Draw |
 |---|---|---|---|---|---|---|---|
-| **Red Dot** | AEG Rifle, Sniper Rifle | level 1 | ×1.25 | ×0.85 | no | ×1.25 | ×1.1 |
-| **2x Scope** | AEG Rifle, Sniper Rifle | level 5 | ×2 | ×1.45 | yes | ×2 | ×1.1 |
-| **Variable Scope** | AEG Rifle, Sniper Rifle | level 10 | ×2 | ×2 | yes | ×6 | ×1.15 |
+| **Red Dot** | AEG Rifle, Sniper Rifle, Compact SMG, Pump Shotgun | level 1 | ×1.25 | ×0.85 | no | ×1.25 | ×1.1 |
+| **2x Scope** | AEG Rifle, Sniper Rifle, Compact SMG, Pump Shotgun | level 5 | ×2 | ×1.45 | yes | ×2 | ×1.1 |
+| **Variable Scope** | AEG Rifle, Sniper Rifle, Compact SMG, Pump Shotgun | level 10 | ×2 | ×2 | yes | ×6 | ×1.15 |
 
 - **Zoom** is how much aiming narrows the view. **Raise time** is the time to bring it to your eye. **Draw** is the
   time to bring the replica up with it fitted.
@@ -85,7 +85,7 @@ against its swept face.
 
 |  | Fits | Unlocks | Hip spread | Handling |
 |---|---|---|---|---|
-| **Red Laser** | GBB Pistol, AEG Rifle | level 2 | ×0.75 | ×1.05 |
+| **Red Laser** | GBB Pistol, AEG Rifle, Compact SMG, Pump Shotgun | level 2 | ×0.75 | ×1.05 |
 
 The laser is a closed unit under the GBB Pistol's rail, or on the left side rail of the AEG Rifle's handguard, just
 behind your left hand, its emitter flush in the front. It is the part for shooting from the hip: with the sight down
@@ -107,7 +107,8 @@ magazine holds and **Carried** adds magazines to the replica's own (you always c
 - **Looks:** each is its replica's own magazine at another length. The hi-cap is a third longer, a pressed steel
   shell with narrow ribs, a welded seam down its back and a winding wheel under its base; the low-cap is short,
   moulded polymer with wide ribs; the pistol's extended magazine sticks out below the grip, holes down its back.
-- **Rattles:** the loose BBs in a hi-cap rattle as you move, so bots close by hear you even walking.
+- **Rattles:** the loose BBs in a hi-cap rattle as you move, so bots close by hear you even walking, and your run
+  and sprint carry 7 m further.
 - The hi-cap carries as many BBs in all in fewer, rattling changes, each one slower; the low-cap carries fewer BBs
   in all for the quickest change and draw. The pistol's extended magazine holds half as many again, for a slower draw.
 
@@ -127,7 +128,7 @@ the flash hider or silencer out to its end.
 
 |  | Fits | Unlocks | Energy | Handling | Heard from |
 |---|---|---|---|---|---|
-| **Silencer** | GBB Pistol, AEG Rifle, Sniper Rifle | level 4 | -5 % | ×1.1 | ×0.5 |
+| **Silencer** | GBB Pistol, AEG Rifle, Sniper Rifle, Compact SMG | level 4 | -5 % | ×1.1 | ×0.5 |
 
 **Heard from** is how far away its shots are heard, by bots, on the minimap and on the sound cues: ×0.5 is half as
 far. Silenced shots also sound muffled and quieter.
@@ -136,7 +137,7 @@ far. Silenced shots also sound muffled and quieter.
 
 |  | Fits | Unlocks | Reach (m) | Beam (°) | Spill (°) |
 |---|---|---|---|---|---|
-| **Weapon Torch** | GBB Pistol, AEG Rifle, Cyber Pistol, Sniper Rifle | from the start | 40 | 14 | 28 |
+| **Weapon Torch** | GBB Pistol, AEG Rifle, Cyber Pistol, Sniper Rifle, Compact SMG, Pump Shotgun | from the start | 40 | 14 | 28 |
 
 A **weapon torch** fits any replica in the Light slot. It is fitted only on a field played at night (by day it does
 nothing and isn't there), and **T** switches it on and off (rebind it in Settings › Controls). It goes out when you
@@ -145,4 +146,5 @@ someone well enough to be made out, by you and by bots; **Beam** is the bright h
 light round it. A torch lights the way and gives you away: bots see anyone standing in a lit beam, or pointing a lit
 torch near them, from as far as its reach. Every bot carries one at night and switches it on in a close fight and at
 the end of a search. On Medium graphics and up your torch is a real light from the rail, with shadows on High and
-Ultra; on Low it is a soft haze.
+Ultra; on Low it is a soft haze. On the GBB Pistol, whose one rail the torch shares with the laser, the torch hangs
+under the laser when both are fitted.
