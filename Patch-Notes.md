@@ -6,6 +6,20 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+Nothing yet.
+
+## 0.1 Dev 3 (2026-11-14)
+
+### Highlights
+- Plant The Bomb, a new mode: carry the bomb to a site, hold Use to plant it, and keep it alive or defuse it, on Depot and Woodland.
+- Two new replicas with models of their own: the Pump Shotgun (three BBs a pull, level 10) and the Compact SMG (level 12). The level cap is now 15.
+- Sunlit Concrete, a new look for the whole game: warm sun, real shadows, calmer colours and wear on everything.
+- Woodland is a real wood now, with real trees, a stream, tunnels, a culvert and timber structures. Depot's hall looks and lights like a real building.
+- Map layouts reworked for angles, routes and cover, and the Practice Range has models of its own.
+- Every replica, part and power source has its own job, and shooting is checked against real airsoft: wind and air temperature on outdoor fields.
+- Replicas, magazines, gear, headwear and faces look like the metal, plastic and cloth they are made of, and your first-person hands are rebuilt.
+- Jump climbs onto ledges, new recorded sounds for steps, the shotgun and the bomb, finer light on Ultra, and a full fix pass before the Beta.
+
 ### Plant The Bomb fixes
 - A bomb set down while turning beside a wall no longer ends up inside the wall.
 - Throwing a smoke or flash just before arming no longer brings your replica back up mid-plant.
@@ -70,7 +84,6 @@ Already built and on its way in the next download:
 - Skipping a round no longer hitches as the skip starts.
 
 ### Replicas and levels
-- The two swapped levels: the Pump Shotgun unlocks at level 10, the Compact SMG at level 12.
 - Bots carry the Compact SMG on every field and the Pump Shotgun on indoor fields only, in ordinary matches.
 - The Armory lists 27 items.
 
@@ -163,6 +176,7 @@ Already built and on its way in the next download:
 - Faces are unchanged. From range, figures look as before. No gameplay change.
 
 ### Pump Shotgun has its own model
+- The Pump Shotgun has a model of its own.
 - It has a plain barrel over a tube, a round ribbed pump, a boxy receiver, a box shell ahead of the trigger guard and a pistol grip.
 - The stock has six positions, slotted sides and a sling loop.
 - It has no iron sights: aim along the top rail. Any optic sits on the rail as on the other replicas.
@@ -172,7 +186,6 @@ Already built and on its way in the next download:
 - The reload shows your left hand taking the shell off and pushing a fresh one home.
 - The Red Laser sits on its left side rail and the Weapon Torch on its right.
 - Bots with the Clearer kit hold it with a hand on the pump and carry it on the backpack.
-- Its shot, pump and shell sounds are still stand-ins.
 
 ### Gear looks like cloth and plastic up close
 - Plate carriers, pouches, battle belts, holsters, packs and radios show their material when you are close to a teammate or an opponent.
@@ -193,7 +206,7 @@ Already built and on its way in the next download:
 - Once armed, getting the attackers out is not enough: the bomb still has to be defused.
 - Bots fetch the bomb, push a site, plant behind cover and come back to defuse. A bot within 5 m of a planter or defuser sees them through smoke.
 - The ATK and DEF tags, the fuse on the clock, a PLANTING / BOMB gauge, a Use prompt, site markers and rings with A and B, and the sites and bomb on the minimap are all new.
-- The bomb's sounds are stand-ins until the final recordings are in.
+- Picking the bomb up and the armed jingle still have stand-in sounds.
 
 ### Bombs and power sources look like what they're made of
 - The smoke bomb has a glossy printed film sleeve, a matte cap and a matte black lever with ribs and nicks.
@@ -229,16 +242,16 @@ Already built and on its way in the next download:
 - The Vertical Grip is a little longer.
 - How the parts play is unchanged. Bots' parts look as before.
 
-### Pump Shotgun in development
+### Pump Shotgun
+- A new replica: the Pump Shotgun, a spring pump shotgun for close quarters.
 - Each pull sends three BBs at once in a small triangle, so a rushed shot up close still lands.
 - Pump before the next pull; about five pulls in three seconds. Single shots only.
 - Its 30 BB shell is ten pulls and swaps like a magazine, the quickest reload of the long replicas; five shells are carried.
 - It has the shortest reach of the long replicas, about 24 m, and is weak at range.
 - One hit is still one hit, however many of the three BBs land.
 - It takes the Sniper Rifle's springs, any optic and the Weapon Torch; no grips, silencers, barrels or magazines.
-- It unlocks at level 12. Some bots carry it in a new Clearer kit with a Red Dot and two flashes.
+- It unlocks at level 10. Some bots carry it in a new Clearer kit with a Red Dot and two flashes, on indoor fields.
 - The Loadout sheet shows its rate as "1.7 × 3" and a Pattern row.
-- It is drawn as the Sniper Rifle for now and uses stand-in shot, pump and shell sounds.
 
 ### A plain hall floor
 - The halls' floor is now plain, smooth pale grey in place of the speckled terrazzo.
@@ -310,7 +323,6 @@ Already built and on its way in the next download:
 - The Tight-Bore Barrel costs a little energy (5 %, a little less reach) for its tighter groups.
 - The Red Dot is now the quickest sight to raise (0.85 of the iron sights' time).
 - The Sniper Rifle is much wider from the hip (ten times its aimed spread, was six): aim it.
-- The Compact SMG's hop-up dial tops out lower, so at its best it reaches about 31 m (was 35); as it comes it is unchanged.
 - Normal and Hard bots that see your flash bomb coming may turn away from it (Hard more often); Easy bots never do.
 
 ### A proper shirt collar at the back of the neck
@@ -353,33 +365,29 @@ Already built and on its way in the next download:
 - Woodland: muddy tyre tracks run from the culvert up the road to where the pickup is parked, with an oil drip beside it.
 - Marks lie flat on the floor and fade out past about 40 m.
 
+### Level track in pages
+- The Armory's line of level dots now shows ten levels at a time: the starting kit and levels 1 to 10, then levels 11 to 15.
+- Small arrows at each end of the line switch between the two pages.
+- The Armory opens on the page with your next level.
+- The arrow keys also move across to the second page when you step past level 10.
+
+### Buttons answer your click
+- Every button in the menus and the pause menu dips in slightly and flashes a pale outline when you click it or press Enter on it.
+- With Reduced motion on, only the outline flashes.
+
+### Loadout swap
+- On the Loadout page, the PRIMARY and SECONDARY boxes' SWITCH REPLICA button now says SWAP.
+
+### Level stays on the rail
+- Your level at the foot of the left rail no longer disappears when Settings › Dev › Disable levelling is on.
+- It stays there greyed out, and hovering it says levelling is off.
+
 ### Climb onto platforms
 - Press Jump at a ledge about knee-high to waist-high whose flat top runs on, like a station platform's edge, to climb up onto it.
 - "Space to climb" shows under the crosshair; you pull up in about half a second and your replica is held low until you're up.
 - Crates and props are still only vaulted.
 - Bots climb up onto platforms and drop back down the same way.
 - Bots lean in with high knees going up stairs and sit back on softer steps going down.
-
-### Finer light on Ultra
-- On Ultra, shadows in corners and under crates, racking and pallets are crisper, so objects sit on the floor instead of floating.
-- Bounce light is worked out in finer detail near you, so thin walls and tree trunks keep their shade. Reflections on screen are sharper.
-- Low, Medium and High look and run exactly as before. Ultra is for the most powerful graphics cards.
-
-### Lightly used magazines
-- The Hi-Cap and Low-Cap magazines for the AEG Rifle, and the Extended magazine for the GBB Pistol, now look used too.
-- They show faint scratches, rubbed edges and a little dust, the same as your replica's own magazine.
-- Bots' magazines stay plain.
-
-### Woodland trees look green
-- The trees past the fence on Woodland are green again, not white-grey, on every graphics setting.
-- The far trees fade into the distance later, so the treelines stay green out to the horizon.
-- The sunlit tops of the spruce thickets no longer look pale or white.
-- Thickets no longer show a plain green block between their spruces. The trees stand closer and their branches overlap.
-- The dark patch at the foot of each thicket is lower and shaded, so it reads as cover.
-
-### Eye adaptation
-- A new graphics setting, **Eye adaptation**, on for High and Ultra: step into a dark tunnel or under the trees and your eyes open up over a second or two, so you can make out what is in there; step back into the light and it dazzles a moment, then settles.
-- Ordinary views look just as they did, and nights stay dark. Turn it off under Graphics › Custom.
 
 ### Compact SMG has its own model
 - The Compact SMG no longer borrows the AEG Rifle's look. It is a classic-style compact SMG with a stamped receiver and a curved steel magazine.
@@ -388,6 +396,96 @@ Already built and on its way in the next download:
 - Optics, lasers, torches and silencers fit its own rails and barrel. Your hands hold it with its own grip and change its magazine.
 - Inspect pulls the cocking handle back, flicks it up into its notch and slaps it home. Bots carry a lighter copy.
 - In your hands it looks lightly used, like the AEG Rifle and GBB Pistol: faint scratches and rubbed edges, the magazine the most worn.
+
+### Compact SMG
+- A new replica: the Compact SMG, a compact electric SMG for close quarters.
+- It fires 18 BBs a second from 45-BB magazines that empty in about 2.5 s, with a quicker draw and reload and 8 % quicker movement than a rifle.
+- It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
+- Its 0.20 g BBs at 0.85 J reach about 30 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
+- It has semi and full auto, unlocks at level 12 and has no grips, barrels or extra magazines.
+- Some bots carry it in the Breacher kit. Its sounds are stand-ins made from the AEG Rifle's.
+
+### Countdown beeps
+- Each round's 3, 2, 1 countdown now beeps on every number, with the same short beep each time.
+- The referee's whistle still blows at GO! with no beep.
+- The Practice Range has no start countdown, so nothing beeps there.
+
+### Depot hall looks like a real building
+- Depot's hall has solid block walls under cladding, crimson steel columns every 8 m under the roof, two roller shutters and a fire exit.
+- Steel pillars carry hazard bands, and camouflage nets hang from scaffold walls.
+- The roof has trusses, purlins, rooflights, a sprinkler main and cable trays, with high-bay lamps hanging on cables.
+- The concrete floor has a softer tone, speckles and a few hairline cracks.
+- Walls, pillars and nets block BBs and sight just as before.
+- Camouflage net walls are closed over their tops and at their ends, so you can no longer see through them from above or from the end.
+
+### Depot's first map models
+- Depot's plywood walls are now the game's own model: birch sheets between screwed battens, with nails, patches, a rail, skirting and a cap, and shorter versions under and over the windows.
+- Crates on Depot and Woodland are now wooden crates on pallets, with perforated steel edges, clips and stencilled arrows.
+- Depot's shipping containers are corrugated containers with ribbed doors, bright steel locking bars, hinges and corner castings, still in each container's own paint; the Box is built from container walls and a roof.
+- Every map's doors are now two-panel honey-oak doors with a handle and keyhole, set in a frame with architraves, sized for each map, instead of plain green slabs.
+
+### Depot's racking and furniture, modelled
+- Depot's pallet racking, steel drums, plastic barrels, pallets, sofas, office desks and steel lockers are new models
+  made from real reference photos, and the Practice Range has a kit rack of replica stands, hooks and cases.
+- The racking comes in three differently stocked bays (one with no drums or sacks, and empty slots), mixed along
+  every rack so no two side by side are the same.
+- Steel drums now stand two high, nine stacks to a pallet.
+- Steel drums and lockers ring like metal and a BB can ricochet off them; plastic barrels tick and no longer bounce
+  BBs back.
+
+### Depot's worn lamps
+- Not every lamp in Depot's hall is new any more: twelve burn dimmer and warmer, three flicker now and then, and two are dead, leaving darker patches. They are the same lamps every match.
+- The dim and dead lenses show on every preset; on High and Ultra the lamps' light changes with them.
+
+### Eye adaptation
+- A new graphics setting, **Eye adaptation**, on for High and Ultra: step into a dark tunnel or under the trees and your eyes open up over a second or two, so you can make out what is in there; step back into the light and it dazzles a moment, then settles.
+- Ordinary views look just as they did, and nights stay dark. Turn it off under Graphics › Custom.
+
+### New flagpole and Range skyline
+- The flagpoles on every map are now a modelled sectional pole, black below and aluminium on top, with twist-lock
+  collars, a weighted base and the rope the flag climbs. The overtime flag uses the same pole, shorter.
+- The buildings round the Practice Range are no longer grey blocks: green steel sheds with roller shutters, yellow jib
+  cranes, feed silos, a steel watch tower with an open cab, a water tower, an old airliner fuselage on sleepers and
+  phone masts that still carry the yard's floodlights.
+- The Range's sheds and silos stand lower, so a little more sky shows over the walls. Where BBs go is unchanged, and
+  the skyline still draws as one cheap mesh.
+
+### Bots' flashes spare teammates
+- Bots no longer blind their own teammates with a flash they throw.
+- A bot checks the spot its flash will go off, including teammates walking towards it, and checks again as it throws.
+- If a teammate would be caught, the bot keeps the flash and tries again after its usual pause.
+
+### Depot lit by its lamps alone
+- On High and Ultra, no sunlight gets into Depot's hall any more: every roof lamp lights the whole hall, wide and soft, blending into one even light with no visible cone.
+- Shadows under racking, crates and players stay dark, but you can still make out what and who is in them, even inside the tunnels through the racking.
+- Low and Medium look as before.
+
+### Lamps that really light the room
+- New graphics setting, **Lamp light**: an indoor hall's roof lamps become real lights, each casting its own shadow. Players, crates and racking throw shadows out from under the lamps, light pools on the floor under each lamp, and on Ultra the lamps light the haze.
+- At night, fires and lanterns cast shadows with Lamp light on, and Ultra gives real light to up to eight of them (four before).
+- High lights the lamps near you, Ultra lights them across the whole hall. Low and Medium look as before.
+- The lamps' shadows follow your shadow settings. On Softest they are sharp where an object meets the floor and soft further away.
+
+### Level cap goes up to 15
+- The level cap goes from 10 to 15, with a new replica every five levels: the Sniper Rifle at 5, the Pump Shotgun at 10, the Compact SMG at 12 and the Cyber Pistol at 15.
+- Every level now unlocks something, spread more evenly: the M140 Spring at 9, the LiPo battery at 11, Black Gas at 13, the M150 Spring at 14.
+- Levels 1 to 10 take the same XP as before, so your level doesn't change and you keep everything you've unlocked.
+- Levels 11 to 15 take 1,400 to 1,800 XP each, about 58 matches on Normal to the top.
+
+### Lightly used magazines
+- The Hi-Cap and Low-Cap magazines for the AEG Rifle, and the Extended magazine for the GBB Pistol, now look used too.
+- They show faint scratches, rubbed edges and a little dust, the same as your replica's own magazine.
+- Bots' magazines stay plain.
+
+### Attack and Defend come first
+- The Match screen lists the modes as Attack / Defend at the top, then Elimination, then Practice.
+
+### The Practice Range has its own models
+- White steel plates hang from timber posts in black H-stands, and the swinger hangs from its own frame.
+- Figure targets are flat plywood cut-outs, standing and crouched, on hinge plates, with a motor box, rails and a trolley for the movers.
+- Distance boards, fence walls and a 5 m backstop mark out the range.
+- Sandbag walls of fat tied bags, a site toilet, a water tote and an open-frame generator with jerry cans fill the space.
+- Hit sizes are unchanged, so a BB hits a target where it always did.
 
 ### Replicas look used
 - Your AEG Rifle and GBB Pistol now show light use: faint scratches, more on the magazines and the pistol's slide.
@@ -406,71 +504,17 @@ Already built and on its way in the next download:
 - Turning the filter off brings back the map's own haze exactly.
 - An old save's Retro pixels switch carries over; its old size and shade settings don't.
 
-### Depot's worn lamps
-- Not every lamp in Depot's hall is new any more: twelve burn dimmer and warmer, three flicker now and then, and two are dead, leaving darker patches. They are the same lamps every match.
-- The dim and dead lenses show on every preset; on High and Ultra the lamps' light changes with them.
-
-### Level track in pages
-- The Armory's line of level dots now shows ten levels at a time: the starting kit and levels 1 to 10, then levels 11 to 15.
-- Small arrows at each end of the line switch between the two pages.
-- The Armory opens on the page with your next level.
-- The arrow keys also move across to the second page when you step past level 10.
-
 ### Scope glass at the hip looks ahead
 - At the hip, the 2x Scope and Variable Scope glass now shows what the scope points at, straight along its barrel.
 - The hip view comes from the point where the scope's line passes nearest your eye, never more than 25 cm away, so it can't show through a wall you stand against.
 - The glass stays clear, unmagnified and lightly tinted; aiming (zoom and reticle) is unchanged.
 - Low graphics still show a still tint.
 
-### Level cap goes up to 15
-- The level cap goes from 10 to 15, with a new replica every five levels: the Sniper Rifle at 5, the Compact SMG at 10 and the Cyber Pistol at 15.
-- Every level now unlocks something, spread more evenly: the M140 Spring at 9, the LiPo battery at 11, Black Gas at 13, the M150 Spring at 14.
-- Levels 1 to 10 take the same XP as before, so your level doesn't change and you keep everything you've unlocked.
-- Levels 11 to 15 take 1,400 to 1,800 XP each, about 58 matches on Normal to the top.
-
-### Depot lit by its lamps alone
-- On High and Ultra, no sunlight gets into Depot's hall any more: every roof lamp lights the whole hall, wide and soft, blending into one even light with no visible cone.
-- Shadows under racking, crates and players stay dark, but you can still make out what and who is in them, even inside the tunnels through the racking.
-- Low and Medium look as before.
-
 ### Menus, HUD and replicas in Sunlit Concrete
 - The menus and HUD are charcoal and off-white, with a pale bone accent on Play, Customise, Resume and the selection; team blue and orange stand out most.
 - Warnings and the Loadout's better and worse colours are a little quieter.
 - Replica paints are drawn matte and a little muted, like the maps' paint; every scheme keeps its two tones, and the Loadout's swatches match.
 - Part of the Sunlit Concrete look.
-
-### Attack and Defend come first
-- The Match screen lists the modes as Attack / Defend at the top, then Elimination, then Practice.
-
-### Compact SMG in development
-- It fires 18 BBs a second from 45-BB magazines that empty in about 2.5 s, with a quicker draw and reload and 8 % quicker movement than a rifle.
-- It moves with half the usual spread and is tighter from the hip, so it shoots well on the run.
-- Its 0.20 g BBs at 0.85 J reach about 30 m on target, against 39 m for the AEG Rifle, and the spread is wider with the sight up.
-- It has semi and full auto, unlocks at level 10 and has no grips, barrels or extra magazines.
-- Some bots carry it in the Breacher kit. It uses stand-in sounds for now.
-
-### The Practice Range has its own models
-- White steel plates hang from timber posts in black H-stands, and the swinger hangs from its own frame.
-- Figure targets are flat plywood cut-outs, standing and crouched, on hinge plates, with a motor box, rails and a trolley for the movers.
-- Distance boards, fence walls and a 5 m backstop mark out the range.
-- Sandbag walls of fat tied bags, a site toilet, a water tote and an open-frame generator with jerry cans fill the space.
-- Hit sizes are unchanged, so a BB hits a target where it always did.
-
-### Buttons answer your click
-- Every button in the menus and the pause menu dips in slightly and flashes a pale outline when you click it or press Enter on it.
-- With Reduced motion on, only the outline flashes.
-
-### Loadout swap
-- On the Loadout page, the PRIMARY and SECONDARY boxes' SWITCH REPLICA button now says SWAP.
-
-### Level stays on the rail
-- Your level at the foot of the left rail no longer disappears when Settings › Dev › Disable levelling is on.
-- It stays there greyed out, and hovering it says levelling is off.
-
-### Countdown beeps
-- Each round's 3, 2, 1 countdown now beeps on every number, with the same short beep each time.
-- The referee's whistle still blows at GO! with no beep.
-- The Practice Range has no start countdown, so nothing beeps there.
 
 ### Depot's roof and map pictures
 - Depot's roof is no longer crimson and violet. Its trusses and wall frames are galvanised grey steel, under a pale grey roof liner.
@@ -483,21 +527,6 @@ Already built and on its way in the next download:
 - No two props wear alike, and tree leaves stay clean.
 - Part of the Sunlit Concrete look.
 
-### Woodland's structures are built from timber
-- The Tower is a timber watch tower: braced legs on concrete piers, a board deck walled in on every side but the stair's head, a low roof on posts and a closed stair with handrails.
-- The Tower's walls now close its corners and both sides of the stair's head, so it stops BBs all round; you look out over the walls.
-- The North bridge is a log bridge with split-log decking and closed slab sides under a pole handrail.
-- The Sawmill is an open post-and-beam shed with knee braces and a corrugated roof.
-- The huts have shake roofs, and the camps and the field's edge are walled by a palisade of sharpened stakes.
-- The Fort's firing window has a plywood lintel to match its walls, not a plain bar.
-- Everything else stops BBs and sight exactly as before.
-
-### Lamps that really light the room
-- New graphics setting, **Lamp light**: an indoor hall's roof lamps become real lights, each casting its own shadow. Players, crates and racking throw shadows out from under the lamps, light pools on the floor under each lamp, and on Ultra the lamps light the haze.
-- At night, fires and lanterns cast shadows with Lamp light on, and Ultra gives real light to up to eight of them (four before).
-- High lights the lamps near you, Ultra lights them across the whole hall. Low and Medium look as before.
-- The lamps' shadows follow your shadow settings. On Softest they are sharp where an object meets the floor and soft further away.
-
 ### Sunlit Concrete on every map
 - Every map has a new, more realistic look: Sunlit Concrete.
 - Light falls off smoothly now, instead of in cartoon bands.
@@ -506,6 +535,14 @@ Already built and on its way in the next download:
 - Concrete and plywood show their grain and light wear.
 - Woodland's grass is a darker, natural green.
 - Team blue and orange stay the strongest colours.
+
+### Finer light on Ultra
+- On Ultra, shadows in corners and under crates, racking and pallets are crisper, so objects sit on the floor instead of floating.
+- Bounce light is worked out in finer detail near you, so thin walls and tree trunks keep their shade. Reflections on screen are sharper.
+- Low, Medium and High look and run exactly as before. Ultra is for the most powerful graphics cards.
+
+### Woodland's north bridge without the glowing marks
+- From Medium graphics up, the trees, grass and spruces near Woodland's north bridge no longer draw as black shapes with a white glow round them.
 
 ### Woodland looks like a real wood
 - Ferns are now leafy clumps, and bushes are leafy shrubs instead of green balls.
@@ -516,14 +553,6 @@ Already built and on its way in the next download:
 - Props on slopes stand on the ground, with earth under them.
 - Everything else stops BBs and blocks sight just as before.
 
-### Woodland has real trees
-- Pines come in three ages, young, grown and old, by their height.
-- Oaks have broad, buttressed trunks, and birches are white.
-- Thickets are dense dark spruces, with no bright green showing between them.
-- A far wood of stepped spruce spires stands past the fence, and the treelines behind it are spruces too.
-- Every crown starts over head height, so you can walk under the branches.
-- Trunks stop BBs at their bark, and cover and sight lines are unchanged.
-
 ### Woodland has tunnels, a culvert, a wreck and fires
 - Two crawl tunnels are hollow oak logs, with finished cut ends, to crouch through.
 - A concrete culvert with kerbs carries the road over the stream, and stacks of tractor tyres stand around the map.
@@ -532,49 +561,36 @@ Already built and on its way in the next download:
 - At night the coals and lantern globes glow, and the flames flicker and sway.
 - Campfires and lanterns are for looks only: BBs and players pass straight through them.
 
-### Woodland's north bridge without the glowing marks
-- From Medium graphics up, the trees, grass and spruces near Woodland's north bridge no longer draw as black shapes with a white glow round them.
+### Woodland's structures are built from timber
+- The Tower is a timber watch tower: braced legs on concrete piers, a board deck walled in on every side but the stair's head, a low roof on posts and a closed stair with handrails.
+- The Tower's walls now close its corners and both sides of the stair's head, so it stops BBs all round; you look out over the walls.
+- The North bridge is a log bridge with split-log decking and closed slab sides under a pole handrail.
+- The Sawmill is an open post-and-beam shed with knee braces and a corrugated roof.
+- The huts have shake roofs, and the camps and the field's edge are walled by a palisade of sharpened stakes.
+- The Fort's firing window has a plywood lintel to match its walls, not a plain bar.
+- Everything else stops BBs and sight exactly as before.
 
-### Depot's first map models
-- Depot's plywood walls are now the game's own model: birch sheets between screwed battens, with nails, patches, a rail, skirting and a cap, and shorter versions under and over the windows.
-- Crates on Depot and Woodland are now wooden crates on pallets, with perforated steel edges, clips and stencilled arrows.
-- Depot's shipping containers are corrugated containers with ribbed doors, bright steel locking bars, hinges and corner castings, still in each container's own paint; the Box is built from container walls and a roof.
-- Every map's doors are now two-panel honey-oak doors with a handle and keyhole, set in a frame with architraves, sized for each map, instead of plain green slabs.
+### Woodland trees look green
+- The trees past the fence on Woodland are green again, not white-grey, on every graphics setting.
+- The far trees fade into the distance later, so the treelines stay green out to the horizon.
+- The sunlit tops of the spruce thickets no longer look pale or white.
+- Thickets no longer show a plain green block between their spruces. The trees stand closer and their branches overlap.
+- The dark patch at the foot of each thicket is lower and shaded, so it reads as cover.
 
-### Depot's racking and furniture, modelled
-- Depot's pallet racking, steel drums, plastic barrels, pallets, sofas, office desks and steel lockers are new models
-  made from real reference photos, and the Practice Range has a kit rack of replica stands, hooks and cases.
-- The racking comes in three differently stocked bays (one with no drums or sacks, and empty slots), mixed along
-  every rack so no two side by side are the same.
-- Steel drums now stand two high, nine stacks to a pallet.
-- Steel drums and lockers ring like metal and a BB can ricochet off them; plastic barrels tick and no longer bounce
-  BBs back.
-
-### New flagpole and Range skyline
-- The flagpoles on every map are now a modelled sectional pole, black below and aluminium on top, with twist-lock
-  collars, a weighted base and the rope the flag climbs. The overtime flag uses the same pole, shorter.
-- The buildings round the Practice Range are no longer grey blocks: green steel sheds with roller shutters, yellow jib
-  cranes, feed silos, a steel watch tower with an open cab, a water tower, an old airliner fuselage on sleepers and
-  phone masts that still carry the yard's floodlights.
-- The Range's sheds and silos stand lower, so a little more sky shows over the walls. Where BBs go is unchanged, and
-  the skyline still draws as one cheap mesh.
-
-### Depot hall looks like a real building
-- Depot's hall has solid block walls under cladding, crimson steel columns every 8 m under the roof, two roller shutters and a fire exit.
-- Steel pillars carry hazard bands, and camouflage nets hang from scaffold walls.
-- The roof has trusses, purlins, rooflights, a sprinkler main and cable trays, with high-bay lamps hanging on cables.
-- The concrete floor has a softer tone, speckles and a few hairline cracks.
-- Walls, pillars and nets block BBs and sight just as before.
-- Camouflage net walls are closed over their tops and at their ends, so you can no longer see through them from above or from the end.
-
-### Bots' flashes spare teammates
-- Bots no longer blind their own teammates with a flash they throw.
-- A bot checks the spot its flash will go off, including teammates walking towards it, and checks again as it throws.
-- If a teammate would be caught, the bot keeps the flash and tries again after its usual pause.
+### Woodland has real trees
+- Pines come in three ages, young, grown and old, by their height.
+- Oaks have broad, buttressed trunks, and birches are white.
+- Thickets are dense dark spruces, with no bright green showing between them.
+- A far wood of stepped spruce spires stands past the fence, and the treelines behind it are spruces too.
+- Every crown starts over head height, so you can walk under the branches.
+- Trunks stop BBs at their bark, and cover and sight lines are unchanged.
 
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Highlights
+- Subway, a third map in an abandoned metro station, is in development: switch on Settings › Dev › Dev content to play it.
 
 #### Bot fixes
 - Bots waiting for or riding a Subway lift no longer turn to stare one fixed way.
@@ -596,9 +612,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Subway's running tunnels on Low and Medium: the arch overhead glows a little of its own colour instead of drawing near black.
 - Subway's platform vaults glow a little of their own colour on every preset, so they no longer read darker and cooler than the walls.
 
-#### Replicas and levels
-- The Compact SMG and the Pump Shotgun are for everyone now, no longer Dev content.
-
 #### Stockade
 - New map Stockade, shown only with Dev content switched on in the Dev tab.
 - A plywood village inside a log fort, 104 by 76 metres. Attackers start in the west camp by its tents, defenders in the east camp.
@@ -613,9 +626,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Also plays Elimination and Attack / Defend.
 - Day and night: three fires and lanterns light it at night.
 - Its picture shows on the Match page and the loading screen.
-
-#### Pump Shotgun has its own model
-- The Pump Shotgun (in development, Dev content) no longer borrows the Sniper Rifle's model.
 
 #### Plant The Bomb
 - New mode on the Match page, third card after Attack / Defend and Elimination, on Depot, Woodland and Subway.
@@ -636,9 +646,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Subway: flag B moved from the stair landing to the north platform, so each platform holds a flag.
 - Subway: bots ride the lifts and take the escalators, and no longer use the spiral stair.
 - Subway: rounds now run about 50 seconds, and Elimination is more even.
-
-#### Pump Shotgun in development
-- A new Pump Shotgun is in development: a spring pump shotgun for close quarters, in Settings › Dev › Dev content.
 
 #### Subway tunnels arch like the trains
 - On Subway, the running tunnels east of the platforms have straight sides up to head height, then a round arch over the train.
@@ -663,11 +670,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Works hoardings with a padlocked gate, two big ventilation fan housings and switch cabinets (Dev content).
 - The works wagons and trolleys stand on the train rails. Squeeze past them on either side; bots climb out onto the platform instead.
 - The train track has no sleepers now. Its rails are a little thicker, taller and light grey, so they're easy to see in the dark.
-
-#### Compact SMG shoots harder
-- The Compact SMG, in development under Settings › Dev › Dev content, now fires at 0.85 J, up from 0.75 J (302 fps, up from 284).
-- Its BBs get there sooner, and it stays on target to about 30 m, up from 27 m. Its best reach stays about 31 m, against the AEG Rifle's 39 m.
-- Its hop-up dial has a shorter range too. Loadouts you saved before keep the lift they had: the game turns their GBB Pistol and Compact SMG dials to the new ranges when it loads them.
 
 #### Subway's ceilings on Ultra
 - On Ultra, the Subway's ceilings and shade now pick up the lamps' bounced light, so they read dark grey instead of black.
@@ -756,18 +758,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Woodland's lanterns and campfires no longer compile their shaders again on every loading screen, flickering lamps
   stop updating every frame during a flicker, and a raised scope's glass keeps every lamp's shadow on Depot and Subway.
 
-#### Subway dressed in materials
-- Subway's station is no longer grey boxes: white tiled walls, terrazzo and quarry-tile floors, light concrete ceilings.
-- Platforms have concrete, a pale coping stone and a yellow tactile strip at each edge.
-- Both tracks have ballast, concrete sleepers and rails. They are scenery: you walk straight over them.
-- Escalators have ribbed tread. Running tunnels are sooty concrete. Train floors are rubber, and the walls are painted steel.
-- The cover is painted steel, planks, boards, corrugated shutters and rust.
-- Lift shafts are tiled like each hall's walls. Grime gathers at the foot of the walls.
-- Cover, collision and sight lines are the same as before.
-- Low graphics draws the materials without their surface relief.
-- The materials are CC0 from ambientCG, credited in the game's notices.
-- Subway no longer borrows Depot's container and crate models.
-
 #### In development: Subway
 - Subway's steps at the ends of the track pits are gone; you climb out over the platform edge instead.
 
@@ -784,16 +774,24 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Lit buttons glow warm white.
 - The chime, doors, motor, button beep and buzzer are placeholder sounds until a real lift is recorded.
 
+#### Subway dressed in materials
+- Subway's station is no longer grey boxes: white tiled walls, terrazzo and quarry-tile floors, light concrete ceilings.
+- Platforms have concrete, a pale coping stone and a yellow tactile strip at each edge.
+- Both tracks have ballast, concrete sleepers and rails. They are scenery: you walk straight over them.
+- Escalators have ribbed tread. Running tunnels are sooty concrete. Train floors are rubber, and the walls are painted steel.
+- The cover is painted steel, planks, boards, corrugated shutters and rust.
+- Lift shafts are tiled like each hall's walls. Grime gathers at the foot of the walls.
+- Cover, collision and sight lines are the same as before.
+- Low graphics draws the materials without their surface relief.
+- The materials are CC0 from ambientCG, credited in the game's notices.
+- Subway no longer borrows Depot's container and crate models.
+
 #### Subway in development
 - A new map is in development: Subway, an abandoned metro station on three levels, in Settings › Dev › Dev content.
 - A stair and ramps lead down to two platforms beside abandoned trains, where the Tunnel team comes out from the running tunnels.
 - Close quarters above, with one long 58 m line along the south platform.
 - In Attack / Defend, flag A is inside the south train and flag B is on the stair's half landing. The flag poles are shorter to fit inside the train.
 - Strip lamps light every level on High and Ultra. Medium draws the station in flat shade.
-- It is a greybox: plain shapes with no station models yet.
-
-#### Compact SMG in development
-- A new Compact SMG is in development: a compact electric SMG for close quarters, in Settings › Dev › Dev content.
 
 ## 0.1 Dev 2 (2026-11-09)
 
