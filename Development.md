@@ -76,7 +76,7 @@ even greyed out, and becomes public when its tag changes after a playtest. Today
 
 | Content | Kind | About |
 |---|---|---|
-| **Subway** | Map | A closed metro station on three levels, from the ticket hall down to the trains. |
+| **Subway** | Map | A closed metro station on two levels, from the ticket hall and concourse down to the trains. |
 
 ## Versions and releases
 
