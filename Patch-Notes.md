@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### AEG Rifle looks more like a quad rail
+- The ribbed ring between the receiver and the handguard now shows all the way round.
+- The handguard has open oval gaps between its rails, one row in each corner, so you see the barrel and gas tube through them.
+- The lower gaps are shorter than the top ones, as on a real quad rail.
+- The forward assist, the round button at the back of the receiver's right side, is bigger and angled out.
+- Bots' rifles keep a solid handguard.
+
 ### Bots mix up their routes
 - Bot teams still follow a plan each round, spread out, in pairs or stacked on a lane, but carry it out differently, so one route can't be learned.
 - Each round a team moves up quick, steady or slow.
