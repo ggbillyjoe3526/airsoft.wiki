@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots mix up their routes
+- Bot teams still follow a plan each round, spread out, in pairs or stacked on a lane, but carry it out differently, so one route can't be learned.
+- Each round a team moves up quick, steady or slow.
+- Bots hurry through their own half and slow down past the middle.
+- Each bot walks its lane up to 2.5 m to one side, and many cut across to another lane once a round; on Woodland that's a flank through the trees.
+- In Attack / Defend and Plant The Bomb, in some rounds one defender holds further up its lane to catch attackers on their way in.
+
 ### Volumetric haze in four levels
 - Settings › Graphics › Volumetric haze now offers Off, Low, Medium and High instead of a switch.
 - Every level is the same faint haze. Higher levels reach farther into the distance (30, 50 and 80 m), draw its light shafts finer and smoother, and cost more.
