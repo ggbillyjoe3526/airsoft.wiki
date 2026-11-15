@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Volumetric haze in four levels
+- Settings › Graphics › Volumetric haze now offers Off, Low, Medium and High instead of a switch.
+- Every level is the same faint haze. Higher levels reach farther into the distance (30, 50 and 80 m), draw its light shafts finer and smoother, and cost more.
+- The Medium preset now has Low haze, and High has Medium. Ultra High keeps its haze as before. The Low preset still has none.
+- A Custom preset that had haze switched on now reads High.
+
 ### Blue highlights and a colour to pick
 - Highlights in the menus and HUD are now soft cornflower blue instead of cream: PLAY and RESUME, the picked field, mode and tab, focus outlines, the XP bar, the comms wheel's lit button and the Spotted circle.
 - New: Settings › Display › Interface › Colour picks the highlight from blue (the default), beige (the old colour), red, green, pink, orange or violet.
