@@ -77,7 +77,6 @@ even greyed out, and becomes public when its tag changes after a playtest. Today
 | Content | Kind | About |
 |---|---|---|
 | **Subway** | Map | A closed metro station on three levels, from the ticket hall down to the trains. |
-| **Stockade** | Map | A plywood village inside a log fort: fenced courts, a market green, close fights. |
 
 ## Versions and releases
 

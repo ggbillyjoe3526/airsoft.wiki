@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Stockade removed
+- The Stockade log fort test map is gone from the game.
+- A game last played on Stockade opens the Match page on Depot.
+
 ### Bomb fuse set per field
 - Plant The Bomb now has a fuse for each field: 16 seconds on Depot and 23 seconds on Woodland.
 - Holding the site after a plant now pays off, so attackers win about half their rounds instead of under two in five.
@@ -34,6 +38,13 @@ Already built and on its way in the next download:
 - The same finish applies to every replica you hold, every attachment and accessory, and the menu pictures.
 - White paint stays a touch off-white.
 - In Tan, the rifle's magazine shows the scheme's own dark brown.
+
+### In development
+
+Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Stockade removed
+- With Dev content on, the Match page now offers Depot, Woodland, Subway and the Range.
 
 ## 0.1 Dev 3 (2026-11-14)
 
