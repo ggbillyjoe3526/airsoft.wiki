@@ -7,7 +7,7 @@ Fields list: each one shows a small picture taken at a player's eye height and a
 | Map | Kind | Team sizes | Round | Flag raise | Bomb fuse | Selectors start on | About |
 |---|---|---|---|---|---|---|---|
 | **[Depot](Maps#depot)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | 7 s | 24 s | Burst (no full auto) | An indoor airsoft hall: five lanes, two dark tunnels. |
-| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | 9 s | 27 s | As they come | A big open wood round a shallow stream, by day or night. |
+| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | 9 s | 25 s | As they come | A big open wood round a shallow stream, by day or night. |
 | **[Range](Maps#range)** | Practice range | solo | – | – | – | As they come | Targets 10 to 60 m. No bots, no score. |
 
 **Team sizes** are the players a side the map offers. [Skirmish](Modes#skirmish-and-custom) plays the usual size,

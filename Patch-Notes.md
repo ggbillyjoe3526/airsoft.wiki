@@ -22,7 +22,7 @@ Already built and on its way in the next download:
 - A low crate stands beside Flag A, so you can crouch behind it.
 - Flag B sits at Log stacks, in a pocket between three woodpiles just south of the road.
 - Plant The Bomb's Site A and Site B move with the flags.
-- Plant The Bomb's fuse on Woodland is 27 s, so attackers and defenders each win about half.
+- Plant The Bomb's fuse on Woodland is 25 s, so attackers and defenders each win about half.
 - Bots use six routes through the wood, not three: new ones along the north edge, the Berm north of the Clearing and across the Clearing's south side.
 - Defenders meet the attack around the stream too, at the Tower, Hut row and the Culvert, as well as at the flags.
 - In Attack / Defend the first shot comes about 20 s in, down from about 24 s; half the knock-outs now happen away from the defenders' end, up from 1 in 8.
@@ -92,7 +92,7 @@ Already built and on its way in the next download:
 - A game last played on Stockade opens the Match page on Depot.
 
 ### Bomb fuse set per field
-- Plant The Bomb now has a fuse for each field: 16 seconds on Depot and 23 seconds on Woodland.
+- Plant The Bomb now has a fuse for each field: 24 seconds on Depot and 25 seconds on Woodland, tuned on their new layouts.
 - Holding the site after a plant now pays off, so attackers win about half their rounds instead of under two in five.
 - The Match page shows the fuse for the field you pick, and defusing still takes 6 seconds.
 
