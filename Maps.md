@@ -4,11 +4,11 @@ Every field in Airsoft is built like a real airsoft site: cover to move between,
 and short sightlines, and a spawn and a dead zone at each end. Pick a map on the **Match** page from the
 Fields list: each one shows a small picture taken at a player's eye height and a line about it.
 
-| Map | Kind | Team sizes | Round | Flag raise | Selectors start on | About |
-|---|---|---|---|---|---|---|
-| **[Depot](Maps#depot)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | 7 s | Semi (no full auto) | An indoor airsoft hall: three lanes, two dark tunnels. |
-| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | 9 s | As they come | A big open wood round a shallow stream, by day or night. |
-| **[Range](Maps#range)** | Practice range | solo | – | – | As they come | Targets 10 to 60 m. No bots, no score. |
+| Map | Kind | Team sizes | Round | Flag raise | Bomb fuse | Selectors start on | About |
+|---|---|---|---|---|---|---|---|
+| **[Depot](Maps#depot)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | 7 s | 16 s | Semi (no full auto) | An indoor airsoft hall: three lanes, two dark tunnels. |
+| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | 9 s | 23 s | As they come | A big open wood round a shallow stream, by day or night. |
+| **[Range](Maps#range)** | Practice range | solo | – | – | – | As they come | Targets 10 to 60 m. No bots, no score. |
 
 **Team sizes** are the players a side the map offers. [Skirmish](Modes#skirmish-and-custom) plays the usual size,
 6v6 on every field; under Custom rules you pick any size the map offers, 5v5 to 8v8. Fewer players make a slower,

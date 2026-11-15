@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bomb fuse set per field
+- Plant The Bomb now has a fuse for each field: 16 seconds on Depot and 23 seconds on Woodland.
+- Holding the site after a plant now pays off, so attackers win about half their rounds instead of under two in five.
+- The Match page shows the fuse for the field you pick, and defusing still takes 6 seconds.
+
 ### Order wheel, Spotted and Cover Me
 - The order wheel (hold Z) is smaller: SPOTTED sits in the middle, with four same-size buttons each side, names only.
 - Right side: Watching Here, Follow Me, Cover Me, Need a Mag. Left side: Team Plan, Go There, Hold Here, Regroup.
