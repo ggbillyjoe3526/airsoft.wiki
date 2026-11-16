@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland stalls less
+- Woodland's longest stall is gone: the game could freeze for a moment when a bot picked a spot in the stream to look for you.
+- Bots no longer pick a spot in the stream to search, by day or by night. They still cross at the Ford and the bridges.
+- Shorter hitches can still happen on Woodland on a slow processor.
+
 ### Softer light and shadows
 - Depot on High is no longer washed out. The hall is about as bright as on Low and Medium, and nothing turns white from cover.
 - Depot on Ultra looks the same as before.
