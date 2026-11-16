@@ -6,6 +6,14 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Softer light and shadows
+- Depot on High is no longer washed out. The hall is about as bright as on Low and Medium, and nothing turns white from cover.
+- Depot on Ultra looks the same as before.
+- The sun's shadows have softer edges on Medium and High, set by Settings › Graphics › Shadow softness. Medium gets a fine grain.
+- Depot's Lounge on Medium and High no longer fades to black towards the top of the lockers, the tall panel and the roof trusses.
+- Woodland's spruce rows beside the thickets no longer draw their shaded sides black.
+- Depot's crates and walls are a shade paler and cooler on Medium and High.
+
 ### No more flickering surfaces
 - Surfaces lying over one another no longer flicker or crawl through each other as you move.
 - Fixed on Depot's pallet racking and parts cages' roofs, the far sheds on the skyline, and door frames and doors.
@@ -165,6 +173,9 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### Softer light and shadows
+- Subway on Medium and High no longer has a dark band at chest height along the walls and across the kiosk's sides.
 
 #### No more flickering surfaces
 - Subway's platform edge over the track shows its dark lining steadily, instead of crawling between lining and white tile.
