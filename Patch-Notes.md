@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### No more flickering surfaces
+- Surfaces lying over one another no longer flicker or crawl through each other as you move.
+- Fixed on Depot's pallet racking and parts cages' roofs, the far sheds on the skyline, and door frames and doors.
+- The print on Depot's signs stays steady when seen from across the hall.
+- Thin things, like a cage's wire and far rails, can still shimmer along their edges: Edge smoothing stays Off.
+
 ### Spotting and squad orders
 - Tapping Z always spots an opponent, even while you move your mouse to follow them, so Follow Me or nothing no longer comes up instead.
 - Tapping Z while firing no longer stops your burst, and the mouse turn you make during the tap is kept.
@@ -159,6 +165,10 @@ Already built and on its way in the next download:
 ### In development
 
 Being built, and not in the public game yet: these show only with **Settings › Dev › Dev content** on. See the [Roadmap](Roadmap).
+
+#### No more flickering surfaces
+- Subway's platform edge over the track shows its dark lining steadily, instead of crawling between lining and white tile.
+- The floor inside Subway's works hoardings no longer flickers where the platform's edge strips run under it.
 
 #### Subway gets Depot's wall details
 - Pipework runs high along the long walls of the ticket hall and at the top of the stair, wall to wall, with a valve, sprinkler drop and junction box every third length.
