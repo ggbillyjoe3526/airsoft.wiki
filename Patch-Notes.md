@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Range buildings look like the real thing
+- The sheds now have roller shutters, doors, windows, rooflights and gutters.
+- The jib cranes have a hoist, a chain, a hook and a cable.
+- The phone masts have a three-sided antenna head, dishes and floodlights.
+- The water towers have lattice legs, a rounded tank and a caged ladder.
+- The silos, the watch tower and the old plane fuselage are rebuilt in more detail.
+- The plane fuselage has cockpit windows, torn-open ends and a broken tail.
+- The buildings keep their colour in the distance: most sheds are green and the cranes are a brighter yellow.
+
 ### Subway has a secret
 - Subway has a small secret: listen out when you're near the trains.
 
