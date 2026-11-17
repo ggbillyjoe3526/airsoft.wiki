@@ -74,9 +74,7 @@ intentions, Time of day or Disable levelling changed, or on dev content, stays o
 Every map and item is tagged public or dev in the data tables. Dev content is invisible with the switch off, not
 even greyed out, and becomes public when its tag changes after a playtest. Today the switch shows:
 
-| Content | Kind | About |
-|---|---|---|
-| **Subway** | Map | A closed metro station on two levels, from the ticket hall and concourse down to the trains. |
+_Nothing is dev content today._
 
 ## Versions and releases
 

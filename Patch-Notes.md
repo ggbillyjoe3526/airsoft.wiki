@@ -6,6 +6,29 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Subway for everyone
+- Subway is now a public map, open to everyone.
+
+### Lifts
+- The lift motor is louder, and you hear it for the whole ride.
+- Pressing a lift button inside the car shuts the doors at once, and the closing sound plays as you press.
+- The doors still never shut on someone standing in the doorway.
+- A poster that covered a lift door has moved beside it.
+
+### Subway look
+- The gap under the spiral stair is closed, and its wall no longer shows a slit.
+- The ticket hall has four more benches.
+- The train tunnels curve away into the distance behind a locked steel grille you can't get past, instead of ending in a flat wall.
+- The north platform is level to its end, and its ramp is gone.
+- The east team climbs out of the tunnels over the platform edge, as everywhere else.
+- The tunnel wall no longer flickers round the trains.
+- The train tunnels are wider, leaving a clear gap beside the trains at the tunnel mouths, and a green-grey tiled band trims each mouth's arch.
+- No lines or cracks show on the tiled wall round the tunnel mouths, and underground there is no blue sky in any gap.
+
+### Trains
+- The cab fronts are remodelled from reference photos: one tall sweep of dark glass, a glass door and long lamp strips.
+- Each outer end has wide, rounded rubber bellows round its door.
+
 ### The Range gets a firing point and more detail
 - The practice range has a steel firing point over the line, with numbered lane boards, a chrono table, a red range flag, a rules board and safety signs.
 - Four timber shooting benches sit on the firing point, each with a rest bag, an ammo can and BBs; lean on one and shoot over it.
@@ -173,6 +196,7 @@ Already built and on its way in the next download:
 - Depot on High is no longer washed out. The hall is about as bright as on Low and Medium, and nothing turns white from cover.
 - Depot on Ultra looks the same as before.
 - The sun's shadows have softer edges on Medium and High, set by Settings › Graphics › Shadow softness. Medium gets a fine grain.
+- Subway on Medium and High no longer has a dark band at chest height along the walls and across the kiosk's sides.
 - Depot's Lounge on Medium and High no longer fades to black towards the top of the lockers, the tall panel and the roof trusses.
 - Woodland's spruce rows beside the thickets no longer draw their shaded sides black.
 - Depot's crates and walls are a shade paler and cooler on Medium and High.
@@ -186,6 +210,8 @@ Already built and on its way in the next download:
 ### No more flickering surfaces
 - Surfaces lying over one another no longer flicker or crawl through each other as you move.
 - Fixed on Depot's pallet racking and parts cages' roofs, the far sheds on the skyline, and door frames and doors.
+- Subway's platform edge over the track shows its dark lining steadily, instead of crawling between lining and white tile.
+- The floor inside Subway's works hoardings no longer flickers where the platform's edge strips run under it.
 - The print on Depot's signs stays steady when seen from across the hall.
 - Thin things, like a cage's wire and far rails, can still shimmer along their edges: Edge smoothing stays Off.
 
@@ -254,13 +280,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 #### Burst indoors, field of view 87, new volumes
 - On indoor fields (Depot, and Subway in Dev content) the AEG Rifle now starts each round on 3-round burst instead of single shots. Press B for full auto as before.
 
-#### Softer light and shadows
-- Subway on Medium and High no longer has a dark band at chest height along the walls and across the kiosk's sides.
-
-#### No more flickering surfaces
-- Subway's platform edge over the track shows its dark lining steadily, instead of crawling between lining and white tile.
-- The floor inside Subway's works hoardings no longer flickers where the platform's edge strips run under it.
-
 #### Subway gets Depot's wall details
 - Pipework runs high along the long walls of the ticket hall and at the top of the stair, wall to wall, with a valve, sprinkler drop and junction box every third length.
 - The ticket hall's clock moves to the street-end wall to make room for the pipework.
@@ -290,6 +309,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 
 ### Bot fixes
 - Bots in each lane set off one after another at GO!, not in one clump.
+- Bots waiting for or riding a Subway lift no longer turn to stare one fixed way.
 - Bots and players inside a moving lift are no longer drawn climbing stairs.
 - After skipping a round, the callouts made during the skip no longer all play at once.
 - A bot personality with a Burst of 0 now warns and plays as 1, instead of never firing.
@@ -307,12 +327,16 @@ Being built, and not in the public game yet: these show only with **Settings ›
 ### Saves and loading
 - Restoring or deleting a save with a damaged file on a full disk no longer leaves default settings on the next start.
 - Night matches start a little sooner.
+- Subway and Depot matches load faster.
 
 ### Sound and bots
 - A Hi-Cap magazine rattles while you run and sprint too, not only at a walk, and bots hear it from about 7 m further.
+- Steel lockers on Depot and Subway clank and ring when you run into them or shoot them.
 - Bots with the Compact SMG go full auto indoors at targets within 12 m. Other replicas still don't go full auto indoors.
 - Bots walk round a standing smoke cloud where another way is open, and go through it only when it is the only way.
 - Bots go round a bush on Woodland when that is quicker than pushing through it.
+- Bots squeeze past the works wagons on Subway's track, as you can, and no longer climb onto the platform to get by.
+- A bot riding a Subway lift that stops somewhere unexpected plans its way again.
 - Ask a bot for a magazine while it is bringing one to a teammate and your ask goes on to another teammate. The HUD says who was asked.
 - Bots carry the Clearer kit (Pump Shotgun) on indoor fields only.
 
@@ -327,14 +351,19 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Patch Notes on the wiki can mark an old note as replaced later.
 
 ### Shooting
+- Subway lifts: a BB passes through an ajar doorway where no door leaf stands.
 - Practice range: hits on the fastest moving targets count all through their swing.
 - A crouched figure firing a rifle over a crate lifts the replica clear, so its magazine no longer dips into the crate.
 
 ### Graphics
+- Subway's plant room: the fan housings and switch cabinet no longer draw black on their sides. Their lamps moved about 2 m.
+- Riding a Subway lift with Reflections on no longer redraws the car's reflections every frame.
 - On the simpler renderer (Settings › Graphics › Renderer), walls, doors, crates and flags are no longer far too dark.
 - On the simpler renderer the soft shadow under a figure now fades as it jumps.
 - Depot's painted stencils and the flag's cloth take the room's baked light.
 - A bot that comes into view half way through switching replicas carries on with the switch, not from the start.
+- Subway's running tunnels on Low and Medium: the arch overhead glows a little of its own colour instead of drawing near black.
+- Subway's platform vaults glow a little of their own colour on every preset, so they no longer read darker and cooler than the walls.
 - Depot and the other fields: doors, the roof's steel and lamps, and the light fixtures are worn like the props beside them.
 - Mesh detail Low: the replica in your hands draws its grain more cheaply.
 - Dev › Retro filter: your replica and BBs in flight wobble with the field, and the haze reaches 110 m (was 70 m).
@@ -459,6 +488,7 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - From range, Alpha's blue and Beta's orange carriers look as before. No gameplay change.
 
 ### Plant The Bomb
+- New mode on the Match page, third card after Attack / Defend and Elimination, on Depot, Woodland and Subway.
 - One team carries a bomb to the other team's end and plants it at Site A or Site B; the other team keeps it out or defuses it.
 - Hold Use (G by default) to pick the bomb up, plant it inside a site's ring (3.5 seconds) and defuse it (6 seconds).
 - Let go of a defuse past half way and the work is kept.
@@ -480,6 +510,18 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Customise › Power and the Loadout show these power sources in the new look.
 - Thrown bombs, bombs on the ground and bombs in bots' hands look as before. Smoke, flash and power source stats are unchanged.
 
+### Subway trains are real metro cars
+- Both Subway trains are now metro cars: clean white with an orange stripe under the windows and a curved roof.
+- Doors are tall and curve into the roof; windows are deep and rounded.
+- Inside, seats line the walls with padded backs, and poles and grab rails hang in the aisle.
+- Cool white lamp strips light the cars, a few of them flicker, and white lamps sit on the cab fronts.
+- Gangways are open between cars, and a tool cart sits in the south train's aisle.
+- Wheels and bogies show under each end of both trains.
+- The platform side's windows and door glass are see-through: you and the bots see in and out, but BBs, bodies and grenades stop on it.
+- The south train's open cab is the way out onto the track: drop down, and press Jump to climb back up.
+- Each cab stands in its tunnel, and the tunnel carries on past its corners.
+- The seats are low cover you can crouch behind.
+
 ### Map layouts reworked
 - Depot: each flag now stands between two crate stacks, one hiding the pole from the site doors and one from the A stairs or B ramp.
 - Depot: the two corner stacks behind the flags are gone, so rounds are fought on the flags.
@@ -489,6 +531,9 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Woodland: two spruce thickets on the Ford's east bank, with a short ramp up to Hut row.
 - Woodland: a log stack beside flag B.
 - Woodland: the middle knock-out now comes from closer, and each lane plays at its own range: the road close, the Clearing mid-range, the north lane over the bridge long.
+- Subway: flag B moved from the stair landing to the north platform, so each platform holds a flag.
+- Subway: bots ride the lifts and take the escalators, and no longer use the spiral stair.
+- Subway: rounds now run about 50 seconds, and Elimination is more even.
 
 ### Attachments and magazines look like what they're made of
 - Red dots, scopes, silencers and the Weapon Torch look like anodised aluminium, in any colour scheme, in your hands and on Customise.
@@ -515,9 +560,28 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - It unlocks at level 10. Some bots carry it in a new Clearer kit with a Red Dot and two flashes, on indoor fields.
 - The Loadout sheet shows its rate as "1.7 × 3" and a Pattern row.
 
+### Subway tunnels arch like the trains
+- On Subway, the running tunnels east of the platforms have straight sides up to head height, then a round arch over the train.
+- The arch rings every 6 m and opens straight onto each platform's curved ceiling.
+- The train car in the south tunnel has its roof stepped in at the edges to fit under the arch.
+- On High and Ultra, the tunnel wall lamps now light the curve of the arch.
+- On Low and Medium, the arch stays dark above the walls.
+- BBs and grenades stop on the arch where you can see it.
+
+### More detail in Subway's interiors
+- Subway's halls, passages and plant rooms have more detail: a dark skirting, a green tile band at waist height and a frieze over the posters.
+- Cable conduit and pipes run under the ceilings, with access hatches in the ceilings and vents high on the tall rooms' walls.
+- Drains run along the halls' walls, and each plant room has a grey-green service door.
+- Yellow tactile strips mark the top and bottom of each escalator and stair.
+- None of the new detail covers a sign or poster. It is for looks only and doesn't stop BBs or players.
+
 ### A plain hall floor
 - The halls' floor is now plain, smooth pale grey in place of the speckled terrazzo.
 - The passages keep their small tiles.
+
+### Subway's works models
+- The works wagons and trolleys stand on the train rails. Squeeze past them on either side; bots climb out onto the platform instead.
+- The train track has no sleepers now. Its rails are a little thicker, taller and light grey, so they're easy to see in the dark.
 
 ### Cyber Pistol has a new grip
 - The Cyber Pistol has a new grip, rounded like the GBB Pistol's, with finger grooves on the front and a rounded base pad under the foot.
@@ -531,8 +595,26 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Its hop-up dial has a shorter range and comes set at 75 %. Tuned as far as it goes, the pistol reaches about as far as before (37 m), still short of the Cyber Pistol.
 - It is still a sidearm: single shots, a hard kick, a wide spread and 18 BBs a magazine.
 
+### Subway's ceilings on Ultra
+- On Ultra, the Subway's ceilings and shade now pick up the lamps' bounced light, so they read dark grey instead of black.
+- High and the other maps look the same as before.
+
+### Subway lit as underground
+- The Subway no longer takes a cold blue cast from the outdoor sky on Low and High, so it feels underground.
+- On Medium, the Subway platforms and halls get real light and shade instead of one flat grey.
+- Running on the Subway kicks up grey dust instead of white.
+
+### Subway ticket hall and concourse look real
+- The ticket hall and concourse have real models in place of grey boxes.
+- A line of 14 slim ticket gates, each lane only one person wide, with a paddle door on each side.
+- The paddles swing open as you walk up and shut behind you. They are look only, so BBs and players pass as before.
+- Ticket machines, two shuttered newsagent kiosks, a closed ticket office and a walnut booking counter.
+- Help points with maps, steel benches and crowd barriers.
+- The station's crates and lockers now use the Depot models.
+
 ### Shooting checked against real airsoft
 - Wind blows only on open fields: Woodland and the Range keep a breeze of 0.3 to 1.8 m/s, new every match.
+- Each field has its own air: Depot and the Range 20 °C, Woodland 16 °C by day and 8 °C at night, Subway 14 °C.
 - Cold air is a little thicker, so BBs slow slightly sooner.
 - Gas replicas shoot softer in the cold, about 1.2 % less energy for each degree below 20 °C. Electric and spring replicas are unaffected.
 - The GBB Pistol holds its aim line about 2 m less far on Woodland at night than at 20 °C.
@@ -575,10 +657,48 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Customise shows "Heard from" on the spring cards.
 - Customise's cards show the new figures: "from the hip" on the laser, "moving" on the grips and "draw" on the optics.
 
+### Subway platforms like the Tube, and Morrin Street
+- Each platform now shares a deep tunnel with its track, under a curved white-tiled arched ceiling with dark rings every 6 m.
+- The yellow line is only at the platform edges, with a pale edge and MIND THE GAP painted in white.
+- The wall across the track is white tiles now, not black.
+- Tiles across the station are white and grey under a cool white light.
+- Platform floors are smooth grey concrete, and the track bed is near black.
+- A dark tiled band runs under the curve, with cables along the wall across the track and a dark face on each platform edge.
+- The station is called Morrin Street on its name boards, line map and information panel.
+- The name boards are orange, the same as the stripe on the trains.
+- Departure boards hang on rods from the curved ceiling.
+- BBs and grenades can now fly over the roof of a standing train.
+
+### Subway gets signs and posters in every room
+- Rows of small posters run down both walls of the escalators.
+- "Way out" and "Platforms" signs hang over the escalators and the stairs.
+- Departure boards hang over the platforms, and the line's map runs along the platform walls.
+- Information panels, "Hold the handrail", "No smoking" and "CCTV in use" notices dot the station.
+- More posters in the lower hall, the passages and the lift landing.
+
+### Subway station gets lamps and dressing
+- Every station ceiling now has a caged industrial strip lamp in place of the plain glowing panels.
+- The running tunnels have black caged bulkhead lamps with glowing glass on their walls.
+- The station is called Morrin Street on its orange name boards.
+- Hanging way-out signs read "Way out" one way and "Platforms" the other.
+- Thirteen posters, from "Call your hits" and "Goggles on" to adverts for a lido, a tea, a lemonade and a jazz club.
+- Huge 6 x 3 m posters hang on the walls across the tracks.
+- Clocks, CCTV cameras, fire extinguishers and litter bins fill the station.
+- "Stay behind the yellow line" marks the platform edges.
+- The new props are for looks only: nothing blocks you, a bot or a BB.
+
+### Subway shots echo
+- On Subway, every replica's shot is a little louder and rings off the tiles with a short underground echo.
+- The echo is light and fades in well under a second, and bots' shots echo the same way as yours.
+- Silenced shots stay muffled, and every other map sounds exactly as before.
+
 ### Real sounds for steps, landings and the lift
 - Footsteps and jump landings on soil and metal now use real recordings.
 - Wading through Woodland's stream now uses a real recording.
 - The lift chime, button and buzzer and the BB landing in water are still computer-made.
+
+### Map pictures
+- The map pictures on the Match page, the loading screen and the menu backdrop are rendered again: Woodland's far trees are green, Depot shows its worn lamps, and Subway shows its tiled station instead of a grey box.
 
 ### Balance: parts as trade-offs, the Sniper and SMG, bots and flashes
 - The 11.1 V LiPo battery now kicks 10 % harder as well as firing 15 % faster.
@@ -593,6 +713,16 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - The neck stays tucked inside the collar when a figure aims up, down or with its cheek on the stock.
 - The sand scarf worn with the boonie hat now sits on the collar like a neck gaiter.
 
+### Climbing and Subway's lifts
+- Jump climbs only onto floors and platforms: Depot's desks and sofa, Subway's benches and the Range's long crate can
+  no longer be climbed from an end.
+- A full lift no longer waits forever for a bot left on the landing (it pressed the button every moment, beeping); the
+  car leaves and comes back for it.
+- Bots riding a lift stand in its corners, so none is pushed into the doorway holding the doors open.
+- Hit while riding a lift, you wait for the doors before walking off, and walk off from the floor you arrived at.
+- A smoke or flash bomb dropped in a lift rides with the car instead of floating in the shaft.
+- Bots call a contact in a lift car "Lift".
+
 ### Fixes from the preliminary Dev 3 pass
 - Door frames on Depot and Woodland now sit in their walls; before, each one stood about a hand's width proud of the
   wall face the door hangs on.
@@ -602,6 +732,8 @@ Being built, and not in the public game yet: these show only with **Settings ›
   Compact SMG's sheet shows its quicker pace and its steadier spread on the move.
 - Rebinding a replica key from the pause menu now relabels the weapon rail at once.
 - A button pressed twice quickly with Reduced motion turned on in between no longer stays shrunk.
+- Woodland's lanterns and campfires no longer compile their shaders again on every loading screen, flickering lamps
+  stop updating every frame during a flicker, and a raised scope's glass keeps every lamp's shadow on Depot and Subway.
 
 ### Depot hall lit by its lamps alone
 - On High and Ultra, Depot's hall floor and walls no longer glow with sun bouncing in; Low and Medium keep it.
@@ -650,6 +782,9 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Crates and props are still only vaulted.
 - Bots climb up onto platforms and drop back down the same way.
 - Bots lean in with high knees going up stairs and sit back on softer steps going down.
+
+### In development: Subway
+- Subway's steps at the ends of the track pits are gone; you climb out over the platform edge instead.
 
 ### Compact SMG has its own model
 - The Compact SMG no longer borrows the AEG Rifle's look. It is a classic-style compact SMG with a stamped receiver and a curved steel magazine.
@@ -721,6 +856,37 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - On High and Ultra, no sunlight gets into Depot's hall any more: every roof lamp lights the whole hall, wide and soft, blending into one even light with no visible cone.
 - Shadows under racking, crates and players stay dark, but you can still make out what and who is in them, even inside the tunnels through the racking.
 - Low and Medium look as before.
+
+### Subway's working lifts
+- Press G at a lift door in Subway to call the car.
+- Inside, look at a floor's button and press G to ride there. The HUD names the floor.
+- One car waits in the ticket hall, the other at the platforms.
+- A car takes 4 people. Its doors open in 1.5 s, and it rides 4 s a floor.
+- The car stops on the way at floors someone called, and holds its doors open for 2 s at each stop.
+- Doors won't shut on someone in the doorway or while a hit player is aboard.
+- A fifth rider sounds the buzzer.
+- Bots ride the lifts when that is quicker than the stairs, and step back out of an over-full car.
+- Walk-offs always take the stairs.
+- Lit buttons glow warm white.
+- The chime, doors, motor, button beep and buzzer are placeholder sounds until a real lift is recorded.
+
+### Subway dressed in materials
+- Subway's station is no longer grey boxes: white tiled walls, terrazzo and quarry-tile floors, light concrete ceilings.
+- Platforms have concrete, a pale coping stone and a yellow tactile strip at each edge.
+- Both tracks have ballast, concrete sleepers and rails. They are scenery: you walk straight over them.
+- Escalators have ribbed tread. Running tunnels are sooty concrete. Train floors are rubber, and the walls are painted steel.
+- The cover is painted steel, planks, boards, corrugated shutters and rust.
+- Lift shafts are tiled like each hall's walls. Grime gathers at the foot of the walls.
+- Cover, collision and sight lines are the same as before.
+- Low graphics draws the materials without their surface relief.
+- The materials are CC0 from ambientCG, credited in the game's notices.
+- Subway no longer borrows Depot's container and crate models.
+
+### Subway in development
+- A stair and ramps lead down to two platforms beside abandoned trains, where the Tunnel team comes out from the running tunnels.
+- Close quarters above, with one long 58 m line along the south platform.
+- In Attack / Defend, flag A is inside the south train and flag B is on the stair's half landing. The flag poles are shorter to fit inside the train.
+- Strip lamps light every level on High and Ultra. Medium draws the station in flat shade.
 
 ### Lamps that really light the room
 - New graphics setting, **Lamp light**: an indoor hall's roof lamps become real lights, each casting its own shadow. Players, crates and racking throw shadows out from under the lamps, light pools on the floor under each lamp, and on Ultra the lamps light the haze.
@@ -854,26 +1020,6 @@ Being built, and not in the public game yet: these show only with **Settings ›
 #### Highlights
 - Subway, a third map in an abandoned metro station, is in development: switch on Settings › Dev › Dev content to play it.
 
-#### Bot fixes
-- Bots waiting for or riding a Subway lift no longer turn to stare one fixed way.
-
-#### Saves and loading
-- Subway and Depot matches load faster.
-
-#### Sound and bots
-- Steel lockers on Depot and Subway clank and ring when you run into them or shoot them.
-- Bots squeeze past the works wagons on Subway's track, as you can, and no longer climb onto the platform to get by.
-- A bot riding a Subway lift that stops somewhere unexpected plans its way again.
-
-#### Shooting
-- Subway lifts: a BB passes through an ajar doorway where no door leaf stands.
-
-#### Graphics
-- Subway's plant room: the fan housings and switch cabinet no longer draw black on their sides. Their lamps moved about 2 m.
-- Riding a Subway lift with Reflections on no longer redraws the car's reflections every frame.
-- Subway's running tunnels on Low and Medium: the arch overhead glows a little of its own colour instead of drawing near black.
-- Subway's platform vaults glow a little of their own colour on every preset, so they no longer read darker and cooler than the walls.
-
 #### Stockade
 - New map Stockade, shown only with Dev content switched on in the Dev tab.
 - A plywood village inside a log fort, 104 by 76 metres. Attackers start in the west camp by its tents, defenders in the east camp.
@@ -889,70 +1035,15 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - Day and night: three fires and lanterns light it at night.
 - Its picture shows on the Match page and the loading screen.
 
-#### Plant The Bomb
-- New mode on the Match page, third card after Attack / Defend and Elimination, on Depot, Woodland and Subway.
-
-#### Subway trains are real metro cars
-- Both Subway trains are now metro cars: clean white with an orange stripe under the windows and a curved roof.
-- Doors are tall and curve into the roof; windows are deep and rounded.
-- Inside, seats line the walls with padded backs, and poles and grab rails hang in the aisle.
-- Cool white lamp strips light the cars, a few of them flicker, and white lamps sit on the cab fronts.
-- Gangways are open between cars, and a tool cart sits in the south train's aisle.
-- Wheels and bogies show under each end of both trains.
-- The platform side's windows and door glass are see-through: you and the bots see in and out, but BBs, bodies and grenades stop on it.
-- The south train's open cab is the way out onto the track: drop down, and press Jump to climb back up.
-- Each cab stands in its tunnel, and the tunnel carries on past its corners.
-- The seats are low cover you can crouch behind.
-
-#### Map layouts reworked
-- Subway: flag B moved from the stair landing to the north platform, so each platform holds a flag.
-- Subway: bots ride the lifts and take the escalators, and no longer use the spiral stair.
-- Subway: rounds now run about 50 seconds, and Elimination is more even.
-
-#### Subway tunnels arch like the trains
-- On Subway, the running tunnels east of the platforms have straight sides up to head height, then a round arch over the train.
-- The arch rings every 6 m and opens straight onto each platform's curved ceiling.
-- The train car in the south tunnel has its roof stepped in at the edges to fit under the arch.
-- On High and Ultra, the tunnel wall lamps now light the curve of the arch.
-- On Low and Medium, the arch stays dark above the walls.
-- BBs and grenades stop on the arch where you can see it.
-
-#### More detail in Subway's interiors
-- Subway's halls, passages and plant rooms have more detail: a dark skirting, a green tile band at waist height and a frieze over the posters.
-- Cable conduit and pipes run under the ceilings, with access hatches in the ceilings and vents high on the tall rooms' walls.
-- Drains run along the halls' walls, and each plant room has a grey-green service door.
-- Yellow tactile strips mark the top and bottom of each escalator and stair.
-- None of the new detail covers a sign or poster. It is for looks only and doesn't stop BBs or players.
-
 #### Subway's works models
 - Subway's tracks, platforms and plant room now have models in place of grey boxes (Dev content).
 - Spoil skip wagons, a ballast wagon pair and an engineering wagon loaded with concrete sleepers under a tarp (Dev content).
 - Three platelayers' trolleys, yellow buffer stops at the dead west end, cable drums and stacked tunnel lining segments (Dev content).
 - Signal cabinets, five new ones trackside beside the wagons, and staff booths with their blinds down, facing the platform edge (Dev content).
 - Works hoardings with a padlocked gate, two big ventilation fan housings and switch cabinets (Dev content).
-- The works wagons and trolleys stand on the train rails. Squeeze past them on either side; bots climb out onto the platform instead.
-- The train track has no sleepers now. Its rails are a little thicker, taller and light grey, so they're easy to see in the dark.
-
-#### Subway's ceilings on Ultra
-- On Ultra, the Subway's ceilings and shade now pick up the lamps' bounced light, so they read dark grey instead of black.
-- High and the other maps look the same as before.
-
-#### Subway lit as underground
-- The Subway no longer takes a cold blue cast from the outdoor sky on Low and High, so it feels underground.
-- On Medium, the Subway platforms and halls get real light and shade instead of one flat grey.
-- Running on the Subway kicks up grey dust instead of white.
-
-#### Subway ticket hall and concourse look real
-- The ticket hall and concourse have real models in place of grey boxes.
-- A line of 14 slim ticket gates, each lane only one person wide, with a paddle door on each side.
-- The paddles swing open as you walk up and shut behind you. They are look only, so BBs and players pass as before.
-- Ticket machines, two shuttered newsagent kiosks, a closed ticket office and a walnut booking counter.
-- Help points with maps, steel benches and crowd barriers.
-- The station's crates and lockers now use the Depot models.
 
 #### Shooting checked against real airsoft
 - Depot and Subway (Dev content) are indoors and still, so BBs fly straight.
-- Each field has its own air: Depot and the Range 20 °C, Woodland 16 °C by day and 8 °C at night, Subway 14 °C.
 
 #### Subway's escalators, lifts and stairs
 - Escalators run in banks of two, two people wide, with ribbed steps, bright safety-yellow edges and black handrails.
@@ -963,97 +1054,13 @@ Being built, and not in the public game yet: these show only with **Settings ›
 - The spiral stair and platform stair have ribbed yellow nosings and steel handrails.
 - The railing round the spiral stair's hole now sits exactly where its bars stop BBs.
 
-#### Subway platforms like the Tube, and Morrin Street
-- Each platform now shares a deep tunnel with its track, under a curved white-tiled arched ceiling with dark rings every 6 m.
-- The yellow line is only at the platform edges, with a pale edge and MIND THE GAP painted in white.
-- The wall across the track is white tiles now, not black.
-- Tiles across the station are white and grey under a cool white light.
-- Platform floors are smooth grey concrete, and the track bed is near black.
-- A dark tiled band runs under the curve, with cables along the wall across the track and a dark face on each platform edge.
-- The station is called Morrin Street on its name boards, line map and information panel.
-- The name boards are orange, the same as the stripe on the trains.
-- Departure boards hang on rods from the curved ceiling.
-- BBs and grenades can now fly over the roof of a standing train.
-
-#### Subway gets signs and posters in every room
-- Rows of small posters run down both walls of the escalators.
-- "Way out" and "Platforms" signs hang over the escalators and the stairs.
-- Departure boards hang over the platforms, and the line's map runs along the platform walls.
-- Information panels, "Hold the handrail", "No smoking" and "CCTV in use" notices dot the station.
-- More posters in the lower hall, the passages and the lift landing.
-
-#### Subway station gets lamps and dressing
-- Every station ceiling now has a caged industrial strip lamp in place of the plain glowing panels.
-- The running tunnels have black caged bulkhead lamps with glowing glass on their walls.
-- The station is called Morrin Street on its orange name boards.
-- Hanging way-out signs read "Way out" one way and "Platforms" the other.
-- Thirteen posters, from "Call your hits" and "Goggles on" to adverts for a lido, a tea, a lemonade and a jazz club.
-- Huge 6 x 3 m posters hang on the walls across the tracks.
-- Clocks, CCTV cameras, fire extinguishers and litter bins fill the station.
-- "Stay behind the yellow line" marks the platform edges.
-- The new props are for looks only: nothing blocks you, a bot or a BB.
-
-#### Subway shots echo
-- On Subway, every replica's shot is a little louder and rings off the tiles with a short underground echo.
-- The echo is light and fades in well under a second, and bots' shots echo the same way as yours.
-- Silenced shots stay muffled, and every other map sounds exactly as before.
-
 #### Real sounds for steps, landings and the lift
 - Subway's lift doors and the lift setting off now use a real lift (Dev content).
 - Subway has its own background, a recorded tunnel (Dev content).
 - The Compact SMG's motor buzz has a little electric toothbrush whir under it (Dev content).
 
-#### Map pictures
-- The map pictures on the Match page, the loading screen and the menu backdrop are rendered again: Woodland's far trees are green, Depot shows its worn lamps, and Subway shows its tiled station instead of a grey box.
-
-#### Climbing and Subway's lifts
-- Jump climbs only onto floors and platforms: Depot's desks and sofa, Subway's benches and the Range's long crate can
-  no longer be climbed from an end.
-- A full lift no longer waits forever for a bot left on the landing (it pressed the button every moment, beeping); the
-  car leaves and comes back for it.
-- Bots riding a lift stand in its corners, so none is pushed into the doorway holding the doors open.
-- Hit while riding a lift, you wait for the doors before walking off, and walk off from the floor you arrived at.
-- A smoke or flash bomb dropped in a lift rides with the car instead of floating in the shaft.
-- Bots call a contact in a lift car "Lift".
-
-#### Fixes from the preliminary Dev 3 pass
-- Woodland's lanterns and campfires no longer compile their shaders again on every loading screen, flickering lamps
-  stop updating every frame during a flicker, and a raised scope's glass keeps every lamp's shadow on Depot and Subway.
-
-#### In development: Subway
-- Subway's steps at the ends of the track pits are gone; you climb out over the platform edge instead.
-
-#### Subway's working lifts
-- Press G at a lift door in Subway to call the car.
-- Inside, look at a floor's button and press G to ride there. The HUD names the floor.
-- One car waits in the ticket hall, the other at the platforms.
-- A car takes 4 people. Its doors open in 1.5 s, and it rides 4 s a floor.
-- The car stops on the way at floors someone called, and holds its doors open for 2 s at each stop.
-- Doors won't shut on someone in the doorway or while a hit player is aboard.
-- A fifth rider sounds the buzzer.
-- Bots ride the lifts when that is quicker than the stairs, and step back out of an over-full car.
-- Walk-offs always take the stairs.
-- Lit buttons glow warm white.
-- The chime, doors, motor, button beep and buzzer are placeholder sounds until a real lift is recorded.
-
-#### Subway dressed in materials
-- Subway's station is no longer grey boxes: white tiled walls, terrazzo and quarry-tile floors, light concrete ceilings.
-- Platforms have concrete, a pale coping stone and a yellow tactile strip at each edge.
-- Both tracks have ballast, concrete sleepers and rails. They are scenery: you walk straight over them.
-- Escalators have ribbed tread. Running tunnels are sooty concrete. Train floors are rubber, and the walls are painted steel.
-- The cover is painted steel, planks, boards, corrugated shutters and rust.
-- Lift shafts are tiled like each hall's walls. Grime gathers at the foot of the walls.
-- Cover, collision and sight lines are the same as before.
-- Low graphics draws the materials without their surface relief.
-- The materials are CC0 from ambientCG, credited in the game's notices.
-- Subway no longer borrows Depot's container and crate models.
-
 #### Subway in development
 - A new map is in development: Subway, an abandoned metro station on three levels, in Settings › Dev › Dev content.
-- A stair and ramps lead down to two platforms beside abandoned trains, where the Tunnel team comes out from the running tunnels.
-- Close quarters above, with one long 58 m line along the south platform.
-- In Attack / Defend, flag A is inside the south train and flag B is on the stair's half landing. The flag poles are shorter to fit inside the train.
-- Strip lamps light every level on High and Ultra. Medium draws the station in flat shade.
 
 ## 0.1 Dev 2 (2026-11-09)
 
