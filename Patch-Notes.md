@@ -6,6 +6,9 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Subway has a secret
+- Subway has a small secret: listen out when you're near the trains.
+
 ### Subway for everyone
 - Subway is now a public map, open to everyone.
 
