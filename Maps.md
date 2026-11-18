@@ -7,7 +7,7 @@ Fields list: each one shows a small picture taken at a player's eye height and a
 | Map | Kind | Team sizes | Round | Flag raise | Bomb fuse | Selectors start on | About |
 |---|---|---|---|---|---|---|---|
 | **[Depot](Maps#depot)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | 7 s | 24 s | Burst (no full auto) | An indoor airsoft hall: five lanes, two dark tunnels. |
-| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | 9 s | 25 s | As they come | A big open wood round a shallow stream, by day or night. |
+| **[Woodland](Maps#woodland)** | Field | 5v5 to 8v8 (usual 6v6) | 3:00 | 9 s | 26 s | As they come | A big open wood round a shallow stream, by day or night. |
 | **[Subway](Maps#subway)** | Field | 5v5 to 8v8 (usual 6v6) | 2:30 | 7 s | 22 s | Burst (no full auto) | A closed metro station on two levels, from the ticket hall and concourse down to the trains. |
 | **[Range](Maps#range)** | Practice range | solo | – | – | – | As they come | Targets 10 to 60 m. No bots, no score. |
 
@@ -122,7 +122,8 @@ stacks. Bots use all six. Attackers start in the west camp and defenders in the 
   the Culvert, and two spruce thickets on the Ford's east bank break the long lines. Nothing stands on the road
   itself: its woodpiles and its one fallen tree are on the verges. The road is close work through the bend and a
   longer look from the Culvert up to Log stacks, the Clearing a mid-range fight, with a fallen tree in its
-  middle and the Ford and its ramp, 5 m wide, up to Hut row, and the north lane over the bridge is the long one.
+  middle, a stack of tyres at its west edge for the west team coming in, and the Ford and its ramp, 5 m wide, up
+  to Hut row, and the north lane over the bridge is the long one.
 - **Few walls:** cover is fallen logs, wind-thrown trees torn out by their roots, woodpiles, stacks of tractor tyres,
   wooden crates, the violet pickup wreck and the trunks of the trees themselves, and the camps and the field's edge are
   walled by a log palisade of sharpened stakes; each stops a BB about where you see it, a round trunk by its bark. The

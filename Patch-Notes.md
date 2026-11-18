@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland's west end has cover
+- The lone tyre at the west edge of the Clearing on Woodland is now a stack of tyres you can stand behind.
+- The west team has cover going into the Clearing, so the west end wins more Elimination rounds against the east.
+- On Woodland an armed bomb now takes 26 seconds to go off instead of 25, giving defenders a little longer to reach it.
+- In Plant The Bomb, attacking bots near a dropped bomb no longer pass the job of fetching it back and forth; the bot sent for it now keeps going and picks it up.
+
 ### Respawn fixes and loadout menu
 - A round your team wins while you wait to come back now counts for you: your XP and the scoreboard's rounds won.
 - Coming back, you face the way your spawn faces, with toggled aim and crouch let go.
