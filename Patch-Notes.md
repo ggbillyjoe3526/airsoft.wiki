@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Depot's bomb defenders wait longer against Hard bots
+- On Depot in Plant The Bomb against Hard bots, a defender who is hit now waits 8 seconds to come back, up from 5.
+- Attackers now win about half of Depot's rounds against Hard bots, up from about a third.
+- Easy and Normal, and Woodland and Subway at every level, still wait 5 seconds.
+
 ### Woodland's west end has cover
 - The lone tyre at the west edge of the Clearing on Woodland is now a stack of tyres you can stand behind.
 - The west team has cover going into the Clearing, so the west end wins more Elimination rounds against the east.
