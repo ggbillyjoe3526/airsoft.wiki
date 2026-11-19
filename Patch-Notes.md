@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Faster interface colour change
+- Picking a new interface colour in Settings › Display › Interface › Colour now shows in about a fifth of a second, not most of a second.
+- The menus come back a little quicker after a match, because the Match page no longer re-checks every map file each time it opens.
+
 ### Bot personalities take jobs in Attack / Defend and Plant The Bomb
 - When the defenders send one of their own well up a lane, it is a Rusher. Rushers are first back when the flag goes up or the bomb is armed.
 - Rushers leave the bomb to others, and mostly come back at a forward spawn.
