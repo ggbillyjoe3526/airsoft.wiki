@@ -6,6 +6,11 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland runs faster
+- Woodland runs smoother on every preset with the same look, since the tree leaves now waste less drawing work.
+- Trees, spruces, ferns, bushes, shadows, cover and hit boxes are all unchanged.
+- Measured 6 to 18 % less graphics time a frame on Low in a cloud test (relative figures only).
+
 ### Lift sounds heard from inside
 - Pressing a lift button from just inside the doorway now shuts the doors straight away, heard right after the beep, and you ease back from the doors as they shut. Before, the doors waited silently until you stepped further in.
 - Pressing another floor while the doors are still opening shuts them again at once.
