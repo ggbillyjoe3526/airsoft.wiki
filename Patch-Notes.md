@@ -6,6 +6,20 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Subway station props look more like the real thing
+- The ticket gates are brushed stainless up to a dark reader head, with the screen posts standing over the paddles.
+- The help point is a crimson map totem with recessed windows: a network map, a street map, a timetable and a help panel with speaker and buttons.
+- The crowd barriers have bridge feet, interlock hooks and a cover sheet tied on.
+- The benches are perforated steel with arm rests.
+- The staff booths are cream with grey-framed glass and a deep roof edge.
+- The works hoardings and signal and switch cabinets show their posts, braces, doors, hinges and vents.
+- The skip wagon has a deep riveted tub of rubble.
+- The ballast and engineering wagons, the buffer stop, the platelayer's trolleys and the cable drums show their frames, ribs and bolts.
+- The tunnel segment stacks are clearly arched with bolt pockets.
+- The fan housing and the tunnel grille are more detailed.
+- Up close, the props show what they are made of: satin paint, brushed steel, glass and rubber.
+- Prop sizes, cover and layout are unchanged.
+
 ### Subway trains look more like the real thing
 - Subway trains have gloss white paint, orange poles and grab rails, and dark glass far-side windows that catch the lamps.
 - Seats are padded in a grey woven pattern with a few orange rings. The floor is charcoal with faint flecks.
