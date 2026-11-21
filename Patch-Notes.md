@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Subway trains look more like the real thing
+- Subway trains have gloss white paint, orange poles and grab rails, and dark glass far-side windows that catch the lamps.
+- Seats are padded in a grey woven pattern with a few orange rings. The floor is charcoal with faint flecks.
+- The ceiling is smooth, with two light lines along its edges. Glass draft screens stand beside the doors.
+- Adverts run along the curved coves, and next-stop screens sit over the doors.
+- Grilles and warning labels show on the outside of the cars.
+- The light strips on the cab fronts are shorter, as on the real trains.
+- Train sizes, doors, cover and sight lines are unchanged.
+
 ### Thickets and walk-offs
 - Woodland's spruce thickets now stop BBs, sight and Spotted where the drawn trees are: a shot or a Spotted tap past the boughs reaches the body behind.
 - Hit players now always fade off the field before they come back, so a respawn no longer makes them blink out mid walk-off; while someone can see them they walk on first (up to 3 s more) and fade out of sight where they can.
