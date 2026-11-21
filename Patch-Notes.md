@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Walk-offs leave on time, Remove question centred
+- A hit player whose respawn is due walks on while someone can see them; thick leaves or a smoke cloud between now hide them, so the player fades and comes back on time, not up to 3 seconds late.
+- The Remove question beside a loadout's right-click menu has its Remove and Keep buttons centred in its panel.
+
 ### Subway station entrance
 - The ticket hall has a station entrance right behind the street team's start.
 - A doorway in the west wall shows a stair and an escalator up to a daylit street, with shop fronts, a railing and a lamp post.
