@@ -6,6 +6,15 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Bots spread out and Normal locks on more slowly
+- Bots no longer bunch up on one spot: a noise, a teammate's call or gunfire draws at most two of them, and the rest keep to their own route.
+- Bots hunting you pick different spots, and a whole team pushing down one route together is now rare.
+- Defenders still gather at what they defend, and everyone still gathers at the flag pole and the bomb site.
+- Normal bots take longer to lock on: they react as Easy bots do and their aim settles more slowly, so you have about 1.5 to 2 s in their sights before they hit indoors.
+- Easy bots are unchanged. Hard bots keep their edge on the angles they hold, but are no quicker than Normal when surprised.
+- On Subway in Plant The Bomb, a defender who is hit comes back after 3 s (was 5 s) against Easy and Normal bots, so the sites fall less often; against Hard bots it stays 5 s.
+- Two bots crawling side by side through Woodland's Badger run no longer get stuck under its logs.
+
 ### Woodland trees and thickets stop shots where you see them
 - On Woodland, shots and Spotted taps no longer stop on empty air beside the spruce thickets and trees by the stream's east bank.
 - Each spruce in a thicket stops BBs and sight round its own shape, so a shot through the gap between two tops flies on.
