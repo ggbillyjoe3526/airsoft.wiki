@@ -6,6 +6,12 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Woodland trees and thickets stop shots where you see them
+- On Woodland, shots and Spotted taps no longer stop on empty air beside the spruce thickets and trees by the stream's east bank.
+- Each spruce in a thicket stops BBs and sight round its own shape, so a shot through the gap between two tops flies on.
+- Tree trunks stop BBs at the bark, thick at the foot and thinner as they rise.
+- The west camp's front palisade is taller, so its spawns stay hidden from the high ground.
+
 ### Map pictures show the fields as they look now
 - The Subway picture shows its train beside the north platform.
 - The Depot picture looks into Chrono hall past a pillar.
