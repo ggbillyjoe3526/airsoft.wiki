@@ -166,10 +166,6 @@ Already built and on its way in the next download:
 - A lift's doors are now heard a moment before they start to shut. The car still leaves at the same time.
 - An arriving lift is now heard opening, with its chime. Its doors used to slide open silently.
 
-### Subway defenders wait longer against Hard bots
-- On Subway in Attack / Defend, defenders now wait about 15 seconds to come back against Hard bots, up from about 13.
-- Hard defenders held the poles too well there. Easy and Normal are unchanged.
-
 ### Bots keep their jobs
 - On Subway in Plant The Bomb, a defender guarding the far site keeps guarding it after being hit and coming back.
 - Bots told to Regroup or Follow Me try again after a blocked route, instead of standing still for good.
