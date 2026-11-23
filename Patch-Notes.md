@@ -6,6 +6,13 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Lift motor starts on the button
+- In Subway, pressing a lift button now starts the lift's motor at once, on a landing or inside the car, instead of a beep.
+- Inside the car, the motor rides with you, and the car makes no separate sound as it sets off.
+- Pressing the button again restarts the motor rather than playing two at once.
+- The button beep and the lift's second motor sound are gone.
+- Doors, chime and arrival still play only inside the car. Bots hear lifts as before.
+
 ### Crouch holds when you sprint on the spot
 - With crouch on toggle, pressing Alt while standing still no longer stands you up, so Alt+Tab or Alt+Enter behind cover keeps you crouched.
 - Running forward with Alt still stands you up.
@@ -87,10 +94,10 @@ Already built and on its way in the next download:
 - Measured 6 to 18 % less graphics time a frame on Low in a cloud test (relative figures only).
 
 ### Lift sounds heard from inside
-- Pressing a lift button from just inside the doorway now shuts the doors straight away, heard right after the beep, and you ease back from the doors as they shut. Before, the doors waited silently until you stepped further in.
+- Pressing a lift button from just inside the doorway now shuts the doors straight away, heard right after the press, and you ease back from the doors as they shut. Before, the doors waited silently until you stepped further in.
 - Pressing another floor while the doors are still opening shuts them again at once.
-- A lift's doors, motor, chime and buzzer are now heard only from inside its car.
-- Outside, you hear only the lift's button beeps, and the minimap and sound cues show only those beeps.
+- A lift's doors, chime and buzzer are now heard only from inside its car.
+- Outside, you hear only the lift's buttons being pressed, and the minimap and sound cues show only those presses.
 
 ### Walk-offs leave on time, Remove question centred
 - A hit player whose respawn is due walks on while someone can see them; thick leaves or a smoke cloud between now hide them, so the player fades and comes back on time, not up to 3 seconds late.
