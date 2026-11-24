@@ -2,7 +2,7 @@
 
 What changed in each version, newest first, in plain words. Downloads are on the [Releases page](https://github.com/ggbillyjoe3526/airsoft/releases), and what's planned next is on the [Roadmap](Roadmap). These notes are written from the same files as each release's notes.
 
-## Coming in 0.1 Beta 2
+## Coming in 0.1 Beta 3
 
 Already built and on its way in the next download:
 
