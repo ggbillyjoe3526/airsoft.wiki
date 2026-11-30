@@ -9,7 +9,7 @@ Airsoft is single player against bots, and stays that way: there is no multiplay
 
 The game is built in **Dev** builds (0.1 Dev 1, Dev 2 and on), then **Beta** builds for balance, fixes and polish,
 then **0.1**, which opens **Early Access**. Each build is posted on the
-[Releases page](https://github.com/ggbillyjoe3526/airsoft/releases) with its patch notes. The latest download is **0.1 Beta 2 (2026-11-24)**.
+[Releases page](https://github.com/ggbillyjoe3526/airsoft/releases) with its patch notes. The latest download is **0.1 Beta 3 (2026-11-30)**.
 
 ### Built
 
@@ -27,7 +27,7 @@ The rest of this wiki describes all of it.
 
 ### Next
 
-- **0.1 Beta 3:** fixes, balance, speed and polish from the playtests of 0.1 Beta 2. The Beta builds add no new
+- **The next build:** fixes, balance, speed and polish from the playtests of 0.1 Beta 3. The Beta builds add no new
   systems; they lead up to 0.1 and Early Access.
 
 ## Early Access: the themed updates

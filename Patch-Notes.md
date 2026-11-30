@@ -6,9 +6,16 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
-### Defenders' waits against Hard bots retuned on Woodland and Subway
-- On Woodland, Attack / Defend defenders come back after 13 s against Hard bots instead of about 21 s, so Hard attackers win fewer rounds there.
-- On Subway, Plant The Bomb defenders wait 8 s against Hard bots instead of 5 s, so fewer rounds run out the clock.
+Nothing yet.
+
+## 0.1 Beta 3 (2026-11-30)
+
+### Highlights
+- 0.1 Beta 3 is a fixing and balance build, made from playtesting Beta 2 and one more full pass of the whole game.
+- Subway's bomb sites move: A into the south train's first car, B down onto the north track bed, and defenders spread out to posts round both.
+- Hold Alt and right click to aim while you run.
+- One tap of Z spots any enemy bot under your crosshair, out to 250 m by day and about 125 m at night.
+- Against Hard bots, defenders on Woodland and Subway come back after waits retuned so both sides win about half the rounds.
 
 ### Subway's bomb sites move
 - Site A is now inside the south train's first car, just past flag A. Site B is down on the north track bed by the works wagon.
@@ -28,6 +35,10 @@ Already built and on its way in the next download:
 - Legs, arms, gaps in a bush and close range all count, as far as you can see: 250 m by day, past a ping's 120 m; at night until the haze hides them, about 125 m, or as far as by day when their torch is lit.
 - At night a bot just off the middle but inside your crosshair is spotted too; a tap well beside a bot in the dark marks nobody.
 - A wall, thick smoke, a teammate in front or a flash in your eyes still hide them.
+
+### Defenders' waits against Hard bots retuned on Woodland and Subway
+- On Woodland, Attack / Defend defenders come back after 13 s against Hard bots instead of about 21 s, so Hard attackers win fewer rounds there.
+- On Subway, Plant The Bomb defenders wait 8 s against Hard bots instead of 5 s, so fewer rounds run out the clock.
 
 ## 0.1 Beta 2 (2026-11-24)
 
