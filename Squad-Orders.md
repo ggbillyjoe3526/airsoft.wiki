@@ -50,12 +50,17 @@ All the keys can be rebound in Settings › Controls ([Controls](Controls)).
 
 ## Spotted
 
-**Tap Z** (press and let go within 0.3 s), or let go of the wheel with the dot in its middle, to
-spot the opponent under your crosshair. You have to be able to see them, but you don't need perfect aim: the crate or tree they are peeking past can be
-under your crosshair. A small yellow
-arrow hangs over their head for 10 seconds, following them and showing through
-walls and cover. It fades out over the last second, and it goes when they are out or the round ends. Spotting them
-again starts the time over. Only your team sees it, and a soft pip says your spot went out.
+**Tap Z** (press and let go within 0.3 s), or
+let go of the wheel with the dot in its middle, to spot the opponent under your crosshair. Any part of them in your
+crosshair spots them, a leg or an arm too, by day or at night, through the gaps in a bush, as far as you can see
+(250 m by day, at night 125
+m, where the haze hides them, or as far as by day when their torch is lit); only a wall, thick smoke, a teammate in front of them or a flash in your eyes hides
+them. You don't need perfect aim either: if you see them, the crate or tree they are peeking past can be under your
+crosshair. At night anyone inside your crosshair as you see it (a cross out to its arm tips, a ring to its edge, at
+least a degree of your screen's view) is spotted too; a dynamic crosshair opens as you move, and so does what it
+spots. A small yellow arrow hangs over their head for 10 seconds, following
+them and showing through walls and cover. It fades out over the last second, and it goes when they are out or the
+round ends. Spotting them again starts the time over. Only your team sees it, and a soft pip says your spot went out.
 
 While they are spotted, your bot teammates within 30 m of them hear
 where they are, at once and again every second. Each one goes after them or watches them from its post, the way it
