@@ -6,6 +6,10 @@ What changed in each version, newest first, in plain words. Downloads are on the
 
 Already built and on its way in the next download:
 
+### Defenders' waits against Hard bots retuned on Woodland and Subway
+- On Woodland, Attack / Defend defenders come back after 13 s against Hard bots instead of about 21 s, so Hard attackers win fewer rounds there.
+- On Subway, Plant The Bomb defenders wait 8 s against Hard bots instead of 5 s, so fewer rounds run out the clock.
+
 ### Subway's bomb sites move
 - Site A is now inside the south train's first car, just past flag A. Site B is down on the north track bed by the works wagon.
 - The old sites on the platforms are gone, and their rings no longer spill over the edge.
