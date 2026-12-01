@@ -2,11 +2,13 @@
 
 What changed in each version, newest first, in plain words. Downloads are on the [Releases page](https://github.com/ggbillyjoe3526/airsoft/releases), and what's planned next is on the [Roadmap](Roadmap). These notes are written from the same files as each release's notes.
 
-## Coming in 0.1 Beta 3
+## Coming in 1.0 RC 1
 
 Already built and on its way in the next download:
 
-Nothing yet.
+### Next build is 1.0 RC 1
+- The build after 0.1 Beta 3 is 1.0 RC 1, the first release candidate for 1.0.
+- Settings › About shows the new name. There is no Beta 4 and no separate 0.1 release.
 
 ## 0.1 Beta 3 (2026-11-30)
 
