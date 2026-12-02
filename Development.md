@@ -79,7 +79,7 @@ _Nothing is dev content today._
 ## Versions and releases
 
 Versions run 0.1 Dev 1, Dev 2 … then 0.1 Beta 1 to Beta 3, then **0.1**, the first public release, followed by themed
-updates up to 1.0, the full launch. The current version in the code is **0.1**. Only the owner creates
+updates up to 1.0, the full launch. The current version in the code is **0.1.1**. Only the owner creates
 release tags; a tag starts the release workflow, which exports Windows and Linux, builds the Windows installer, runs the
 smoke tests and publishes a GitHub release with notes from the changelog.
 
